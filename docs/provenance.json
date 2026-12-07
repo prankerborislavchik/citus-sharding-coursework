@@ -4391,8 +4391,10 @@
       "path": "evidence/chapter/benchmark-analysis.md",
       "source": "practical-chapter/evidence/benchmark-analysis.md",
       "source_sha256": "a1b4274fd3886277e0bce467236d9e7c039e8fd27f1f49815ecd25e981f3d871",
-      "sha256": "a1b4274fd3886277e0bce467236d9e7c039e8fd27f1f49815ecd25e981f3d871",
-      "transforms": []
+      "sha256": "d132037878e5ab07ab6eae7c4e3aee5eeaf2ec5c53875e4e3739fb5b90a85cf4",
+      "transforms": [
+        "rebind or mark unavailable historical links"
+      ]
     },
     {
       "path": "evidence/chapter/benchmark-comparison.json",
@@ -4456,9 +4458,10 @@
       "path": "evidence/chapter/failure-result.md",
       "source": "practical-chapter/evidence/failure-result.md",
       "source_sha256": "7053ec0b7a92abd4a6664f465c90a82101b65fda43edea282213255bf19ba465",
-      "sha256": "acf71269467903fa30035313c327f99cbd8480997b3ae32fe834698c5da1c76b",
+      "sha256": "3dc8926bd328d26e5cc1ffe07925e9b22820359cf1c8c923a569a3e181828b4e",
       "transforms": [
-        "remove local paths and usernames"
+        "remove local paths and usernames",
+        "rebind or mark unavailable historical links"
       ]
     },
     {
@@ -4474,8 +4477,10 @@
       "path": "evidence/chapter/integrated-README.md",
       "source": "practical-chapter/evidence/integrated-README.md",
       "source_sha256": "0dbd66c4c4d1f73b504b1533ce9c123ef7e808d42487f2d9a4bbe7cefa384e0b",
-      "sha256": "0dbd66c4c4d1f73b504b1533ce9c123ef7e808d42487f2d9a4bbe7cefa384e0b",
-      "transforms": []
+      "sha256": "82407a36828d4e87fa2aa35152762d5aeba2a063a9b3c5dcc1bab95410ee1bd8",
+      "transforms": [
+        "rebind or mark unavailable historical links"
+      ]
     },
     {
       "path": "evidence/chapter/integrated-audit.json",
@@ -4553,18 +4558,20 @@
       "path": "evidence/chapter/observation-result.md",
       "source": "practical-chapter/evidence/observation-result.md",
       "source_sha256": "656c72d1d867d096e7b915d4793852a03a0d8b19145157825839a80b9dfeb250",
-      "sha256": "0030f752e2f213ef071bd4c4488051b1f4ae1392aa710222834fccdf776978d8",
+      "sha256": "d337128860fe34640584f9492566874228c52fd9d6eea55d4e98fd4b35dd9409",
       "transforms": [
-        "remove local paths and usernames"
+        "remove local paths and usernames",
+        "rebind or mark unavailable historical links"
       ]
     },
     {
       "path": "evidence/chapter/operations-result.md",
       "source": "practical-chapter/evidence/operations-result.md",
       "source_sha256": "e6f03bc27abb36c1b25ecb59cac4e90927d13b10c6f196ee0c59d2a66a0b9a60",
-      "sha256": "87a6da658b84f2834b4e5e9bccfccec6de1e5618048813f90abb604a44acd9fd",
+      "sha256": "280ceeec9dfe3a4edba1a030d3c2c8549f9e65315c9d22f1da454bc572168687",
       "transforms": [
-        "remove local paths and usernames"
+        "remove local paths and usernames",
+        "rebind or mark unavailable historical links"
       ]
     },
     {
@@ -4608,9 +4615,10 @@
       "path": "evidence/chapter/web-result.md",
       "source": "practical-chapter/evidence/web-result.md",
       "source_sha256": "261930d2f3d2c212823cf18b1148dcc99e10922979a0310be6d4edd3a2e939fa",
-      "sha256": "5eb307ca93bd60c5b8cc23a4f55065e6a3a4f8d73dafb1aae161fa759c751ade",
+      "sha256": "f9ca2720b0a51f5e3a546f6d0ca87b9d75977f2280ef3270a866b94d04716528",
       "transforms": [
-        "remove local paths and usernames"
+        "remove local paths and usernames",
+        "rebind or mark unavailable historical links"
       ]
     },
     {
@@ -4803,11 +4811,13 @@
       ]
     },
     {
-      "path": "evidence/integrated/integration/clone-20261023T113742Z/clone.json",
+      "path": "evidence/integrated/integration/clone-20261023t113742z/clone.json",
       "source": "integrated-20261023/evidence.zip!integration/clone-20261023T113742Z/clone.json",
       "source_sha256": "85f69b8f633fd15772a4d4e393cd9bb93930386da266b7de6e82dbd39b3eaecc",
       "sha256": "85f69b8f633fd15772a4d4e393cd9bb93930386da266b7de6e82dbd39b3eaecc",
-      "transforms": []
+      "transforms": [
+        "normalise local historical directory name"
+      ]
     },
     {
       "path": "evidence/integrated/integration/final-after.json",
@@ -4838,141 +4848,177 @@
       "transforms": []
     },
     {
-      "path": "evidence/integrated/integration/integrated-20261023T114557Z/before.json",
+      "path": "evidence/integrated/integration/integrated-20261023t114557z/before.json",
       "source": "integrated-20261023/evidence.zip!integration/integrated-20261023T114557Z/before.json",
       "source_sha256": "efa522c5088706a384f7c94f6498356a4e8ad9b4a2847ca70d8a1f937f5fb876",
       "sha256": "efa522c5088706a384f7c94f6498356a4e8ad9b4a2847ca70d8a1f937f5fb876",
-      "transforms": []
+      "transforms": [
+        "normalise local historical directory name"
+      ]
     },
     {
-      "path": "evidence/integrated/integration/integrated-20261023T114557Z/report.json",
+      "path": "evidence/integrated/integration/integrated-20261023t114557z/report.json",
       "source": "integrated-20261023/evidence.zip!integration/integrated-20261023T114557Z/report.json",
       "source_sha256": "d04c4e1b21963851da8d5c0d53e7da0721665fa8a0a34d9883e90f2e8f4e6524",
       "sha256": "d04c4e1b21963851da8d5c0d53e7da0721665fa8a0a34d9883e90f2e8f4e6524",
-      "transforms": []
+      "transforms": [
+        "normalise local historical directory name"
+      ]
     },
     {
-      "path": "evidence/integrated/integration/integrated-20261023T114557Z/shop.log",
+      "path": "evidence/integrated/integration/integrated-20261023t114557z/shop.log",
       "source": "integrated-20261023/evidence.zip!integration/integrated-20261023T114557Z/shop.log",
       "source_sha256": "0013cc4b4ae460948372d0ab96ec9419ea73cd799491f7965ee5589d70fbd608",
       "sha256": "0013cc4b4ae460948372d0ab96ec9419ea73cd799491f7965ee5589d70fbd608",
-      "transforms": []
+      "transforms": [
+        "normalise local historical directory name"
+      ]
     },
     {
-      "path": "evidence/integrated/integration/integrated-20261023T114921Z/before.json",
+      "path": "evidence/integrated/integration/integrated-20261023t114921z/before.json",
       "source": "integrated-20261023/evidence.zip!integration/integrated-20261023T114921Z/before.json",
       "source_sha256": "2bbde18159b538a98b5802b07d627b695db9c04adad9ca2fa8b62ea8a6636117",
       "sha256": "2bbde18159b538a98b5802b07d627b695db9c04adad9ca2fa8b62ea8a6636117",
-      "transforms": []
+      "transforms": [
+        "normalise local historical directory name"
+      ]
     },
     {
-      "path": "evidence/integrated/integration/integrated-20261023T114921Z/report.json",
+      "path": "evidence/integrated/integration/integrated-20261023t114921z/report.json",
       "source": "integrated-20261023/evidence.zip!integration/integrated-20261023T114921Z/report.json",
       "source_sha256": "8ee81843c10569ce55997037de1d09822bf0346733da7261eb6f42a3377686e1",
       "sha256": "8ee81843c10569ce55997037de1d09822bf0346733da7261eb6f42a3377686e1",
-      "transforms": []
+      "transforms": [
+        "normalise local historical directory name"
+      ]
     },
     {
-      "path": "evidence/integrated/integration/integrated-20261023T114921Z/shop.log",
+      "path": "evidence/integrated/integration/integrated-20261023t114921z/shop.log",
       "source": "integrated-20261023/evidence.zip!integration/integrated-20261023T114921Z/shop.log",
       "source_sha256": "6f84485290e956bf15ef433d4254d2927986b980aff2c57efc3a8f6b201e36f7",
       "sha256": "c6758ab841d35fcc90dbcf563c40ec8c893dfcbe8ec9535b67698a015c1baa8e",
       "transforms": [
-        "remove local paths and usernames"
+        "remove local paths and usernames",
+        "normalise local historical directory name"
       ]
     },
     {
-      "path": "evidence/integrated/integration/integrated-20261023T115636Z/after.json",
+      "path": "evidence/integrated/integration/integrated-20261023t115636z/after.json",
       "source": "integrated-20261023/evidence.zip!integration/integrated-20261023T115636Z/after.json",
       "source_sha256": "6695068dd45bdf5e6937ad560a3a6b91bc6f1ea0d7fe20c28579b70cde070036",
       "sha256": "6695068dd45bdf5e6937ad560a3a6b91bc6f1ea0d7fe20c28579b70cde070036",
-      "transforms": []
+      "transforms": [
+        "normalise local historical directory name"
+      ]
     },
     {
-      "path": "evidence/integrated/integration/integrated-20261023T115636Z/before.json",
+      "path": "evidence/integrated/integration/integrated-20261023t115636z/before.json",
       "source": "integrated-20261023/evidence.zip!integration/integrated-20261023T115636Z/before.json",
       "source_sha256": "2bbde18159b538a98b5802b07d627b695db9c04adad9ca2fa8b62ea8a6636117",
       "sha256": "2bbde18159b538a98b5802b07d627b695db9c04adad9ca2fa8b62ea8a6636117",
-      "transforms": []
+      "transforms": [
+        "normalise local historical directory name"
+      ]
     },
     {
-      "path": "evidence/integrated/integration/integrated-20261023T115636Z/fault-before.json",
+      "path": "evidence/integrated/integration/integrated-20261023t115636z/fault-before.json",
       "source": "integrated-20261023/evidence.zip!integration/integrated-20261023T115636Z/fault-before.json",
       "source_sha256": "fcb8e5e0f35d95a86d29506bb232aacd3dc5927c62d0ea880d3b204beaeb2a2a",
       "sha256": "fcb8e5e0f35d95a86d29506bb232aacd3dc5927c62d0ea880d3b204beaeb2a2a",
-      "transforms": []
+      "transforms": [
+        "normalise local historical directory name"
+      ]
     },
     {
-      "path": "evidence/integrated/integration/integrated-20261023T115636Z/integration-audit-attempt2.json",
+      "path": "evidence/integrated/integration/integrated-20261023t115636z/integration-audit-attempt2.json",
       "source": "integrated-20261023/evidence.zip!integration/integrated-20261023T115636Z/integration-audit-attempt2.json",
       "source_sha256": "01e5c46a16e0d73d6869ea7a3afd240152ef62e105f995c4d1b19cf7fa5e8511",
       "sha256": "01e5c46a16e0d73d6869ea7a3afd240152ef62e105f995c4d1b19cf7fa5e8511",
-      "transforms": []
+      "transforms": [
+        "normalise local historical directory name"
+      ]
     },
     {
-      "path": "evidence/integrated/integration/integrated-20261023T115636Z/integration-audit-attempt3.json",
+      "path": "evidence/integrated/integration/integrated-20261023t115636z/integration-audit-attempt3.json",
       "source": "integrated-20261023/evidence.zip!integration/integrated-20261023T115636Z/integration-audit-attempt3.json",
       "source_sha256": "3bf215e9c0b93b55aa3ef3a0e92208315dea829255e161392bcfc81e40227659",
       "sha256": "3bf215e9c0b93b55aa3ef3a0e92208315dea829255e161392bcfc81e40227659",
-      "transforms": []
+      "transforms": [
+        "normalise local historical directory name"
+      ]
     },
     {
-      "path": "evidence/integrated/integration/integrated-20261023T115636Z/integration-audit-attempt4.json",
+      "path": "evidence/integrated/integration/integrated-20261023t115636z/integration-audit-attempt4.json",
       "source": "integrated-20261023/evidence.zip!integration/integrated-20261023T115636Z/integration-audit-attempt4.json",
       "source_sha256": "3c863ac2ea9567c411efb42fffdc1f6d744df86f20200518200dd0f470570e3c",
       "sha256": "3c863ac2ea9567c411efb42fffdc1f6d744df86f20200518200dd0f470570e3c",
-      "transforms": []
+      "transforms": [
+        "normalise local historical directory name"
+      ]
     },
     {
-      "path": "evidence/integrated/integration/integrated-20261023T115636Z/integration-audit.json",
+      "path": "evidence/integrated/integration/integrated-20261023t115636z/integration-audit.json",
       "source": "integrated-20261023/evidence.zip!integration/integrated-20261023T115636Z/integration-audit.json",
       "source_sha256": "2c9ab6aac492144fd3f0ff930c1aad498aec88b0c657ace0206abc95f104b5be",
       "sha256": "2c9ab6aac492144fd3f0ff930c1aad498aec88b0c657ace0206abc95f104b5be",
-      "transforms": []
+      "transforms": [
+        "normalise local historical directory name"
+      ]
     },
     {
-      "path": "evidence/integrated/integration/integrated-20261023T115636Z/report.json",
+      "path": "evidence/integrated/integration/integrated-20261023t115636z/report.json",
       "source": "integrated-20261023/evidence.zip!integration/integrated-20261023T115636Z/report.json",
       "source_sha256": "c7ceb5d6853f0aef088448c0bd4e31abc22dcf4fb9e4d121ea70323f96c399c2",
       "sha256": "cf1a7460c715ab7ecf979ce6482c94be7f70732e4cd57b0ac12a6691cb58e874",
       "transforms": [
-        "remove local paths and usernames"
+        "remove local paths and usernames",
+        "normalise local historical directory name"
       ]
     },
     {
-      "path": "evidence/integrated/integration/integrated-20261023T115636Z/root-commit-window.json",
+      "path": "evidence/integrated/integration/integrated-20261023t115636z/root-commit-window.json",
       "source": "integrated-20261023/evidence.zip!integration/integrated-20261023T115636Z/root-commit-window.json",
       "source_sha256": "fb11ad4e4d7bd882dabdec48aab126ddd2fda54aeb36082690f02208dfd1068f",
       "sha256": "fb11ad4e4d7bd882dabdec48aab126ddd2fda54aeb36082690f02208dfd1068f",
-      "transforms": []
+      "transforms": [
+        "normalise local historical directory name"
+      ]
     },
     {
-      "path": "evidence/integrated/integration/integrated-20261023T115636Z/root-http-commit-window.json",
+      "path": "evidence/integrated/integration/integrated-20261023t115636z/root-http-commit-window.json",
       "source": "integrated-20261023/evidence.zip!integration/integrated-20261023T115636Z/root-http-commit-window.json",
       "source_sha256": "9f7e087a1f73868ad2b383a62513f687401d3cf60253526be135c1e6a9f7ebd6",
       "sha256": "9f7e087a1f73868ad2b383a62513f687401d3cf60253526be135c1e6a9f7ebd6",
-      "transforms": []
+      "transforms": [
+        "normalise local historical directory name"
+      ]
     },
     {
-      "path": "evidence/integrated/integration/integrated-20261023T115636Z/run-http-records.json",
+      "path": "evidence/integrated/integration/integrated-20261023t115636z/run-http-records.json",
       "source": "integrated-20261023/evidence.zip!integration/integrated-20261023T115636Z/run-http-records.json",
       "source_sha256": "c65a70b0bea924a30ae3549a1c75d62e5b607a8ed7e67f78703c8313255eb9cf",
       "sha256": "c65a70b0bea924a30ae3549a1c75d62e5b607a8ed7e67f78703c8313255eb9cf",
-      "transforms": []
+      "transforms": [
+        "normalise local historical directory name"
+      ]
     },
     {
-      "path": "evidence/integrated/integration/integrated-20261023T115636Z/shop.log",
+      "path": "evidence/integrated/integration/integrated-20261023t115636z/shop.log",
       "source": "integrated-20261023/evidence.zip!integration/integrated-20261023T115636Z/shop.log",
       "source_sha256": "77c38f462951b96633acee3cbbe5d425203bcc4dd0a0429ed03d3c3cb3e4847b",
       "sha256": "77c38f462951b96633acee3cbbe5d425203bcc4dd0a0429ed03d3c3cb3e4847b",
-      "transforms": []
+      "transforms": [
+        "normalise local historical directory name"
+      ]
     },
     {
-      "path": "evidence/integrated/integration/integrated-20261023T115636Z/source-after.json",
+      "path": "evidence/integrated/integration/integrated-20261023t115636z/source-after.json",
       "source": "integrated-20261023/evidence.zip!integration/integrated-20261023T115636Z/source-after.json",
       "source_sha256": "b375e6bfd1c2abde426ef4c674587d369282fed62088eb5b6b09abf119a49cde",
       "sha256": "b375e6bfd1c2abde426ef4c674587d369282fed62088eb5b6b09abf119a49cde",
-      "transforms": []
+      "transforms": [
+        "normalise local historical directory name"
+      ]
     },
     {
       "path": "evidence/integrated/integration/interval-export-verification.json",
@@ -5142,11 +5188,14 @@
       "transforms": []
     },
     {
-      "path": "source/benchmark/README.md",
+      "path": "source/benchmark/README.archive.md",
       "source": "benchmark-20261023/raw-and-code.zip!result/citus-benchmark/README.md",
       "source_sha256": "836766a91dfe1c22f53b75529041909f437121b683c4762f88d64e02ee17085e",
-      "sha256": "836766a91dfe1c22f53b75529041909f437121b683c4762f88d64e02ee17085e",
-      "transforms": []
+      "sha256": "6a5726aa5bbbd66105064be64fb7a695860694b78fac144126ba9a1002074ef9",
+      "transforms": [
+        "label incomplete historical benchmark instructions",
+        "rebind or mark unavailable historical links"
+      ]
     },
     {
       "path": "source/benchmark/bench.py",
@@ -5266,8 +5315,10 @@
       "path": "source/bootstrap/citus-pilot/README.md",
       "source": "full-defense-20261203/bootstrap-source.zip!citus-pilot/README.md",
       "source_sha256": "a42ef2f65cb069fb513e747107090360a535baaeb95f10fc48bd75496891ba74",
-      "sha256": "a42ef2f65cb069fb513e747107090360a535baaeb95f10fc48bd75496891ba74",
-      "transforms": []
+      "sha256": "a96c45bd86b574241bd3d4f499a091b6539f24b34459245fb0ec35a690524203",
+      "transforms": [
+        "rebind or mark unavailable historical links"
+      ]
     },
     {
       "path": "source/bootstrap/citus-pilot/compose.yaml",
@@ -5310,9 +5361,10 @@
       "path": "source/bootstrap/citus-shop/README.md",
       "source": "full-defense-20261203/bootstrap-source.zip!citus-shop/README.md",
       "source_sha256": "9e8a7cbecf7ef07eb412847399f8b155dd92ff3a739872ec560c587da01fac21",
-      "sha256": "8d0f9dc0fe25f62d15ada75cadf99b97993b9b38e90b08828fae92b1d7bc18d7",
+      "sha256": "3ed719164a750398311cdac93db0ddd8865ef915576c5a51ddce6b6cd5d06773",
       "transforms": [
-        "remove local path"
+        "remove local path",
+        "rebind or mark unavailable historical links"
       ]
     },
     {
@@ -5524,8 +5576,10 @@
       "path": "source/integrated/citus-observability/compose.yaml",
       "source": "full-defense-20261203/integrated-source.zip!citus-observability/compose.yaml",
       "source_sha256": "56fdf8641ddec9fbd686cb538ec428183403a5eeccb416a106f9622118bfdf92",
-      "sha256": "56fdf8641ddec9fbd686cb538ec428183403a5eeccb416a106f9622118bfdf92",
-      "transforms": []
+      "sha256": "4d58953c4e15e4644ce5d5eef3b70eac2c7b3245152f49034b86ba941ff03fdc",
+      "transforms": [
+        "check history PostgreSQL over TCP to avoid temporary init-server readiness"
+      ]
     },
     {
       "path": "source/integrated/citus-observability/grafana/dashboards/citus-observation.json",

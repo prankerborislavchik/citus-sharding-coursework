@@ -1,15 +1,17 @@
 # История наблюдений Citus — результат задачи 05
 
+> Исторический документ: часть ссылок в исходнике вела на материалы вне этого комплекта; они оставлены текстом. Происхождение и хеши перенесённых копий указаны в манифесте.
+
 A5 реализована и проверена; завершение учёта — **23 октября 2026**. Основной живой опыт выполнен 22 октября в 23:55–23:57 МСК, финальные регрессионные проверки и снимки завершены после полуночи. Сдача преподавателю не подтверждена.
 
 Код: ветка `codex/citus-observability`, коммит `f19af9c596393c804fd0c0041dcd48d1437a52b5`, база задачи 03 `70695effa81b2569768eaedfbb9ad51a339bf32b`. Worktree: `<HOME>/Documents/obsidian-vault.codex-citus-observability`; приложение находится в `university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-observability`.
 
-- [Проверенный переносимый комплект кода и доказательств](../result/Наблюдение%20Citus%20—%20комплект.zip). Вход — `citus-observability/README.md`; 59 исходных файлов, секреты и виртуальное окружение исключены.
-- [Полный протокол, границы результата и оба ревью](observability-20261022/VERIFICATION.md).
-- [Сводка фактического опыта](observability-20261022/acceptance.json), [43 контрольных HTTP-запроса](observability-20261022/control-final.jsonl), [неизменяемый экспорт интервала](observability-20261022/acceptance-interval.zip).
-- Сырые [HTTP-записи](observability-20261022/requests.jsonl), [измерения](observability-20261022/samples.jsonl), [события](observability-20261022/events.jsonl), [манифест интервала](observability-20261022/manifest.json) и [контрольные суммы](observability-20261022/checksums.json).
-- [Тесты наблюдения: 13/13](observability-20261022/tests-observation.txt), [магазина: 26/26](observability-20261022/tests-shop.txt), [все 14 SQL-запросов Grafana](observability-20261022/grafana-query-check.json).
-- Актуальные [панель](observability-20261022/dashboard-current.json), [compose](observability-20261022/compose-current.yaml), [источники и единицы метрик](observability-20261022/metric-definitions.md).
+- Проверенный переносимый комплект кода и доказательств. Вход — `citus-observability/README.md`; 59 исходных файлов, секреты и виртуальное окружение исключены.
+- [Полный протокол, границы результата и оба ревью](../../source/integrated/citus-observability/VERIFICATION.md).
+- [Сводка фактического опыта](observation-acceptance.json), 43 контрольных HTTP-запроса, неизменяемый экспорт интервала.
+- Сырые HTTP-записи, измерения, события, манифест интервала и контрольные суммы.
+- Тесты наблюдения: 13/13, магазина: 26/26, все 14 SQL-запросов Grafana.
+- Актуальные панель, compose, [источники и единицы метрик](metric-definitions.md).
 
 Проверено: при остановке приложения и координатора Grafana/история остаются доступны, worker проверяется независимо; CPU недоступного узла неизвестен, а не равен нулю. Пауза наблюдателя оставила разрыв 22.382093 с. Все 43 контрольных запроса сопоставлены по ID и HTTP-кодам; ZIP после stop/up совпал побайтно. В экспорте 54 HTTP-записи с health-пробами, 202 измерения и 31 реальное событие. История и выбранные материалы сохранены отдельно от данных магазина.
 
@@ -25,12 +27,12 @@ A5 реализована и проверена; завершение учёта
 
 ## Реальные снимки
 
-![Независимые пробы и разрыв](observability-20261022/grafana-availability.jpg)
+!Независимые пробы и разрыв
 
-![HTTP-нагрузка и задержки](observability-20261022/grafana-workload.jpg)
+!HTTP-нагрузка и задержки
 
-![Ресурсы и размещения узлов](observability-20261022/grafana-resources.jpg)
+!Ресурсы и размещения узлов
 
-![Журнал фактических событий](observability-20261022/grafana-events.jpg)
+!Журнал фактических событий
 
-![Сохранение интервала и ручной заметки](observability-20261022/observation-ui.jpg)
+!Сохранение интервала и ручной заметки

@@ -4,6 +4,17 @@
 
 Нужны Git, Python **3.12** с модулями `venv` и `pip`, работающие Docker Engine и Docker Compose v2 или новее, интернет для первой установки зависимостей и образов, место под образы и тома. На Mac проверяются Python 3.12, Docker 29.8.2 и Compose 5.5.0; на другом устройстве фактические версии и доступные ресурсы нужно проверить. Для исходного и объединённого стендов вместе разумно выделить Docker не менее 6 ГиБ памяти; при нехватке ресурсов остановитесь и увеличьте лимит. Опыты производительности требуют отдельного протокола, а не только этих команд.
 
+Для Windows сначала проверьте установленные дистрибутивы командой `wsl --list --verbose` в PowerShell. Если подходящего Linux нет, доступный список показывает `wsl --list --online`; вариант для отдельной установки — `wsl --install -d Ubuntu-24.04`. Установка WSL может потребовать прав администратора и перезагрузки. Существующий Debian/WSL можно сохранить и использовать, если в нём доступны требуемые версии. Подробности — в [документации Microsoft](https://learn.microsoft.com/windows/wsl/install).
+
+В Ubuntu 24.04 внутри терминала WSL подготовить Python и обычные утилиты можно так:
+
+```sh
+sudo apt update
+sudo apt install python3.12 python3.12-venv git curl
+```
+
+[Ubuntu публикует пакет Python 3.12 venv](https://packages.ubuntu.com/search?keywords=python3.12-venv). В Docker Desktop используйте движок WSL 2 и включите интеграцию выбранного дистрибутива в Settings → Resources → WSL Integration; вариант Docker VMM без Unix-сокета не соответствует проверке контекста ниже. См. [инструкцию Docker](https://docs.docker.com/desktop/features/wsl/). На macOS установите Python 3.12 и Docker Desktop или OrbStack; проверьте команды и версии ниже. Эти шаги для конкретного ASUS ещё не проверены.
+
 Откройте свежий клон на локальной файловой системе Linux в WSL или в каталоге macOS, затем:
 
 ```sh
@@ -20,7 +31,7 @@ python3.12 docs/verify_checksums.py
 ```sh
 citus_safe_env() {
   unset CITUS_DATABASE_URL CITUS_OBSERVATION_LOG POSTGRES_PASSWORD POSTGRES_PORT
-  unset COMPOSE_PROJECT_NAME COMPOSE_PROJECT_DIRECTORY COMPOSE_FILE COMPOSE_ENV_FILES COMPOSE_PROFILES COMPOSE_REMOVE_ORPHANS COMPOSE_DISABLE_ENV_FILE
+  unset COMPOSE_PROJECT_NAME COMPOSE_PROJECT_DIRECTORY COMPOSE_FILE COMPOSE_ENV_FILES COMPOSE_PROFILES COMPOSE_REMOVE_ORPHANS COMPOSE_DISABLE_ENV_FILE DOCKER_DEFAULT_PLATFORM
   unset OBS_DSN OBS_PILOT_ENV OBS_CITUS_PORT OBS_CITUS_PROJECT OBS_SHOP_PORT OBS_SHOP_URL OBS_COLLECTOR OBS_DB_PASSWORD OBS_GRAFANA_PASSWORD GRAFANA_ADMIN_PASSWORD ORDER_REQUEST_TTL_SECONDS
   unset PGHOST PGHOSTADDR PGPORT PGUSER PGDATABASE PGPASSWORD PGSERVICE PGSERVICEFILE PGOPTIONS PGSSLMODE
   if [ -n "${DOCKER_HOST-}" ] || [ -n "${DOCKER_CONTEXT-}" ]; then

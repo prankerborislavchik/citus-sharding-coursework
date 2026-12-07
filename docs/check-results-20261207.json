@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-07",
+  "citus_image": "sha256:410947f51244ba74cb936c32653d3f6d94ac8c7dd0992a96de99c7298cf7d908",
+  "postgres_version": "18.4",
+  "citus_version": "14.2.0",
+  "runs": [
+    {
+      "environment": "macos-arm64",
+      "isolated_resource_names": true,
+      "pilot_fingerprint": {
+        "rows": 10000,
+        "stores": 100,
+        "amount_cents": 471685000,
+        "checksum": "bacbdb25d7935c53b7e3ff92c4c321fe"
+      },
+      "pilot_survived_restart_and_recreate": true,
+      "source_store_tests": {
+        "run": 15,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "source_data_preserved_after_tests": true,
+      "migration_equal": true,
+      "migration_source_read_only": true,
+      "pilot_rows_copied": {
+        "probe": 10000,
+        "persistence_probe": 1
+      }
+    },
+    {
+      "environment": "macos-arm64-with-amd64-containers",
+      "isolated_resource_names": true,
+      "pilot_fingerprint": {
+        "rows": 10000,
+        "stores": 100,
+        "amount_cents": 471685000,
+        "checksum": "bacbdb25d7935c53b7e3ff92c4c321fe"
+      },
+      "pilot_survived_restart_and_recreate": true,
+      "source_store_tests": {
+        "run": 15,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "source_data_preserved_after_tests": true,
+      "migration_equal": true,
+      "migration_source_read_only": true,
+      "pilot_rows_copied": {
+        "probe": 10000,
+        "persistence_probe": 1
+      }
+    },
+    {
+      "environment": "emulated-debian-amd64",
+      "isolated_resource_names": true,
+      "pilot_fingerprint": {
+        "rows": 10000,
+        "stores": 100,
+        "amount_cents": 471685000,
+        "checksum": "bacbdb25d7935c53b7e3ff92c4c321fe"
+      },
+      "pilot_survived_restart_and_recreate": true,
+      "source_store_tests": {
+        "run": 15,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "source_data_preserved_after_tests": true,
+      "migration_equal": true,
+      "migration_source_read_only": true,
+      "pilot_rows_copied": {
+        "probe": 10000,
+        "persistence_probe": 1
+      }
+    }
+  ],
+  "live_smoke": {
+    "macos_arm64": "health 3/3; 32 stores; queue completed; order amount matched",
+    "amd64_containers_on_macos": "health 3/3; 32 stores; queue completed; order amount matched",
+    "debian_amd64_emulated": "health 3/3; 32 stores; queue completed; order amount matched"
+  },
+  "automated_checks": {
+    "integrated_shop_python": 56,
+    "observer_python": 19,
+    "ui_node": 12,
+    "ui_chrome": 6,
+    "mypy_observer_files": 9,
+    "mypy_checksum_scripts": 2
+  },
+  "not_verified": "Actual Windows/WSL and ASUS; deferred by user to task 15."
+}

@@ -1,10 +1,12 @@
 # Веб-заказ Citus — 20 октября 2026
 
+> Исторический документ: часть ссылок в исходнике вела на материалы вне этого комплекта; они оставлены текстом. Происхождение и хеши перенесённых копий указаны в манифесте.
+
 Дата: 20 октября 2026. Основание — успешные `prepare --reset-demo` и `verify`, фактические планы `EXPLAIN ANALYZE`, затем живой браузерный показ и запросы в DBeaver. Это результат A2/A3 задачи 03; полный комплект курсовой и сдача остаются отдельными этапами.
 
 **Задача 03 выполнена по всем восьми критериям:** схема, миграция, API, веб-панель, изоляция, ошибочные операции, аналитика и доказательства. [Открыть работающую панель](http://127.0.0.1:8000/).
 
-Рабочий каталог: `<HOME>/Documents/obsidian-vault.codex-citus-web/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-shop`; ветка интеграции `codex/citus-web`, итоговый коммит `70695ef` (рабочее дерево чистое). [Инструкция запуска](<HOME>/Documents/obsidian-vault.codex-citus-web/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-shop/README.md).
+Рабочий каталог: `<HOME>/Documents/obsidian-vault.codex-citus-web/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-shop`; ветка интеграции `codex/citus-web`, итоговый коммит `70695ef` (рабочее дерево чистое). Инструкция запуска.
 
 ## Данные и происхождение
 
@@ -12,7 +14,7 @@
 
 - Источник: DummyJSON — Muhammad Ovi (Owais), коммит `3d78fed5f35b7f1087db1c162edc412f2a736722`.
 - [Закреплённый исходный JSON](https://raw.githubusercontent.com/Ovi/DummyJSON/3d78fed5f35b7f1087db1c162edc412f2a736722/database/products.json); [MIT-лицензия на том же коммите](https://raw.githubusercontent.com/Ovi/DummyJSON/3d78fed5f35b7f1087db1c162edc412f2a736722/LICENSE).
-- Получение: `2026-10-20T19:24:08.240530+00:00`; [локальное происхождение](<HOME>/Documents/obsidian-vault.codex-citus-web/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-shop/data/provenance.json).
+- Получение: `2026-10-20T19:24:08.240530+00:00`; локальное происхождение.
 - SHA-256 исходного файла: `0df192fe06a36627acb6ffd8cf7d4558557c6bc09c0bd8ee978eb9c1bd2e49a0`.
 - SHA-256 локального очищенного каталога: `69d81887975f88e0c9d11598f358a1cccc805ac63450283a94ad201fdac16b1c`.
 
@@ -88,12 +90,12 @@ python3.12 manage.py setup
 
 ## Файлы доказательств
 
-- [Миграция — полный протокол](web-20261020/migration-20261020T193940.413414Z/migration.json).
-- [Повторяемость подготовки и сохранность пилота](web-20261020/migration-20261020T193940.413414Z/repeatability.json).
-- [Проверка — результаты, снимки до/после и инварианты](web-20261020/verification-20261020T194025.583280Z/verification.json).
-- [Журнал 15 тестов](web-20261020/verification-20261020T194025.583280Z/integration-tests.txt).
-- [План одного магазина — Task Count 1](web-20261020/verification-20261020T194025.583280Z/explain-store-orders.txt).
-- [Общая агрегация — Task Count 16](web-20261020/verification-20261020T194025.583280Z/explain-all-store-revenue.txt).
+- [Миграция — полный протокол](migration.json).
+- Повторяемость подготовки и сохранность пилота.
+- [Проверка — результаты, снимки до/после и инварианты](web-verification.json).
+- Журнал 15 тестов.
+- [План одного магазина — Task Count 1](explain-store-orders.txt).
+- [Общая агрегация — Task Count 16](explain-all-store-revenue.txt).
 
 Канонические протоколы скопированы из локального `evidence/` в `sources/web-20261020` основного хранилища. Снимки настоящие, без подмены данных; оригиналы PNG сохранены. Код остаётся в выделенном рабочем дереве и ветке, указанной выше.
 
@@ -115,23 +117,23 @@ DBeaver 26.2.1 подключён к `citus_pilot` на `127.0.0.1:56432`. Со�
 
 Визуальное QA обнаружило перенос большой суммы между строками. Размер шрифта привязан к ширине карточки, исправленный вид переснят. Подпись состояния БД уточнена: индикатор проверяет распределённый запрос; флаг «Активен в Citus» показывает метаданные, а не самостоятельную проверку доступности каждого узла.
 
-- [Протокол браузерной проверки](web-20261020/ui-check.md).
-- [Финальная read-only сверка API и восьми SQL-запросов](web-20261020/live-acceptance.json).
-- [SQL для повторного показа](web-20261020/showcase.sql).
+- Протокол браузерной проверки.
+- [Финальная read-only сверка API и восьми SQL-запросов](live-acceptance.json).
+- [SQL для повторного показа](showcase.sql).
 
 | Снимок | Что подтверждает |
 |---|---|
-| [01 — подключение DBeaver](web-20261020/screenshots/01-dbeaver-connection.png) | Реальная БД и версии |
-| [02 — созданный веб-заказ](web-20261020/screenshots/02-web-order-created.png) | UUID, две позиции, сумма |
-| [03 — аналитика магазина](web-20261020/screenshots/03-web-analytics-store.png) | 301 заказ и выручка магазина |
-| [04 — общая аналитика](web-20261020/screenshots/04-web-analytics-all.png) | 9601 заказ, 1600 покупателей и общая выручка |
-| [05 — узлы](web-20261020/screenshots/05-web-cluster.png) | Координатор и два worker |
-| [06 — распределение в DBeaver](web-20261020/screenshots/06-dbeaver-distribution.png) | Типы таблиц, ключ, колокация, шарды |
-| [07 — обычный исходник](web-20261020/screenshots/07-dbeaver-baseline.png) | Семь обычных таблиц baseline |
-| [08 — тот же заказ в DBeaver](web-20261020/screenshots/08-dbeaver-web-order.png) | Сохранённые цена/количество и сумма 39.97 |
-| [09 — размещения](web-20261020/screenshots/09-dbeaver-placements.png) | Шарды двух worker и reference-копии |
-| [10 — SQL-аналитика](web-20261020/screenshots/10-dbeaver-analytics.png) | Совпадение результатов SQL и UI |
-| [11 — распределение в панели](web-20261020/screenshots/11-web-distribution.png) | Семь прикладных таблиц и группы колокации |
+| 01 — подключение DBeaver | Реальная БД и версии |
+| 02 — созданный веб-заказ | UUID, две позиции, сумма |
+| 03 — аналитика магазина | 301 заказ и выручка магазина |
+| 04 — общая аналитика | 9601 заказ, 1600 покупателей и общая выручка |
+| 05 — узлы | Координатор и два worker |
+| 06 — распределение в DBeaver | Типы таблиц, ключ, колокация, шарды |
+| 07 — обычный исходник | Семь обычных таблиц baseline |
+| 08 — тот же заказ в DBeaver | Сохранённые цена/количество и сумма 39.97 |
+| 09 — размещения | Шарды двух worker и reference-копии |
+| 10 — SQL-аналитика | Совпадение результатов SQL и UI |
+| 11 — распределение в панели | Семь прикладных таблиц и группы колокации |
 
 ## Основа описания для практического раздела
 
