@@ -209,6 +209,69 @@
       "transforms": []
     },
     {
+      "path": "docs/report-draft/assets/architecture.png",
+      "source": "full-report-20261207/assets/architecture.png",
+      "source_sha256": "4bac37b8e6a3ca851689cdee25af0de0083b336c19def733daee02ff6f1227c6",
+      "sha256": "4bac37b8e6a3ca851689cdee25af0de0083b336c19def733daee02ff6f1227c6",
+      "transforms": []
+    },
+    {
+      "path": "docs/report-draft/assets/benchmark-ratios.png",
+      "source": "full-report-20261207/assets/benchmark-ratios.png",
+      "source_sha256": "33f129ee01fb4193e05583d8f3bc7da639420f33c2d201beec7ee3aaefda698b",
+      "sha256": "33f129ee01fb4193e05583d8f3bc7da639420f33c2d201beec7ee3aaefda698b",
+      "transforms": []
+    },
+    {
+      "path": "docs/report-draft/assets/dbeaver-integrated-crop.png",
+      "source": "full-report-20261207/assets/dbeaver-integrated-crop.png",
+      "source_sha256": "bb0a9f7eac78f64ba027f78fbdbd2e25da272ac31bc71f2d29c00bdd1d2765d0",
+      "sha256": "bb0a9f7eac78f64ba027f78fbdbd2e25da272ac31bc71f2d29c00bdd1d2765d0",
+      "transforms": []
+    },
+    {
+      "path": "docs/report-draft/assets/figure-1-1.png",
+      "source": "full-report-20261207/assets/figure-1-1.png",
+      "source_sha256": "38408279bf4982080bc6471676577af9add6544aeaab1f57d3ec0d07a4b540f1",
+      "sha256": "38408279bf4982080bc6471676577af9add6544aeaab1f57d3ec0d07a4b540f1",
+      "transforms": []
+    },
+    {
+      "path": "docs/report-draft/assets/integrated-grafana-crop.png",
+      "source": "full-report-20261207/assets/integrated-grafana-crop.png",
+      "source_sha256": "99601fafb7cd2a25d56148402a05dae2ec9c5838cfa88e2fef58cfad09f7c5c8",
+      "sha256": "99601fafb7cd2a25d56148402a05dae2ec9c5838cfa88e2fef58cfad09f7c5c8",
+      "transforms": []
+    },
+    {
+      "path": "docs/report-draft/assets/integrated-receipt-crop.png",
+      "source": "full-report-20261207/assets/integrated-receipt-crop.png",
+      "source_sha256": "e17fa6816873726dae0be202dac6b0c799427746ed76bd3586ae6eebd2e3335b",
+      "sha256": "e17fa6816873726dae0be202dac6b0c799427746ed76bd3586ae6eebd2e3335b",
+      "transforms": []
+    },
+    {
+      "path": "docs/report-draft/coursework-draft.docx",
+      "source": "full-report-20261207/Отчёт.docx",
+      "source_sha256": "f1c40c2bb2c889882c57c9b80d1dbcc65ce0d43d8dc7b32bd555aa59f5350a6d",
+      "sha256": "f1c40c2bb2c889882c57c9b80d1dbcc65ce0d43d8dc7b32bd555aa59f5350a6d",
+      "transforms": []
+    },
+    {
+      "path": "docs/report-draft/coursework-draft.pdf",
+      "source": "full-report-20261207/Отчёт.pdf",
+      "source_sha256": "6983bd9a6666df60f6df6ba115b2f1b73812c7f90c62357dd7b342b560a65667",
+      "sha256": "6983bd9a6666df60f6df6ba115b2f1b73812c7f90c62357dd7b342b560a65667",
+      "transforms": []
+    },
+    {
+      "path": "docs/report-draft/report.md",
+      "source": "full-report-20261207/report.md",
+      "source_sha256": "4046cb90794bb41c36da1756bbdea1c7ce6c26a109dddc0fb8421c071bc24a9e",
+      "sha256": "4046cb90794bb41c36da1756bbdea1c7ce6c26a109dddc0fb8421c071bc24a9e",
+      "transforms": []
+    },
+    {
       "path": "evidence/benchmark/NOTE.md",
       "source": "benchmark-20261023/raw-and-code.zip!result/citus-benchmark/results/final-process-20261023/NOTE.md",
       "source_sha256": "571b78298d81d45ad9bcfe710807c74c5b6838c1ffa861fcdda46114b78e6c38",
@@ -6150,7 +6213,7 @@
     }
   ],
   "omissions": [
-    "The individual full report is deferred to task 11 after task 09.",
+    "The signed final individual report remains deferred to task 11 after task 09; an explicitly labelled draft is included.",
     "integrated evidence nested observation export: requires separate privacy review",
     "DBeaver screenshot: unrelated connection tabs",
     "benchmark investigation into other host services and matplotlib cache"
