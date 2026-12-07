@@ -1,0 +1,21 @@
+apiVersion: 1
+datasources:
+  - name: История наблюдений
+    uid: observation-postgres
+    type: postgres
+    access: proxy
+    url: history:5432
+    user: grafana_reader
+    isDefault: true
+    editable: false
+    jsonData:
+      database: observations
+      sslmode: disable
+      postgresVersion: 1700
+      timescaledb: false
+      timeInterval: 5s
+      maxOpenConns: 5
+      maxIdleConns: 2
+      connMaxLifetime: 14400
+    secureJsonData:
+      password: $OBS_GRAFANA_PASSWORD

@@ -1,0 +1,1442 @@
+{
+  "health": {
+    "status": "ok"
+  },
+  "order": {
+    "store_id": 1,
+    "order_id": "ef931510-4247-43e0-9d41-020a0ca3ac87",
+    "customer_id": 1,
+    "customer_name": "Покупатель 01 · магазин 01",
+    "status": "new",
+    "created_at": "2026-10-20T19:47:35.798838+00:00",
+    "items": [
+      {
+        "line_no": 1,
+        "product_id": 1,
+        "title": "Essence Mascara Lash Princess",
+        "quantity": 2,
+        "unit_price": "9.99",
+        "line_total": "19.98"
+      },
+      {
+        "line_no": 2,
+        "product_id": 2,
+        "title": "Eyeshadow Palette with Mirror",
+        "quantity": 1,
+        "unit_price": "19.99",
+        "line_total": "19.99"
+      }
+    ],
+    "total": "39.97"
+  },
+  "analytics_store": {
+    "scope": "store",
+    "store_id": 1,
+    "order_count": 301,
+    "customer_count": 50,
+    "revenue": "2151839.07",
+    "average_order": "7148.97",
+    "stores": [
+      {
+        "store_id": 1,
+        "name": "Магазин №01",
+        "order_count": 301,
+        "revenue": "2151839.07"
+      }
+    ]
+  },
+  "analytics_all": {
+    "scope": "all",
+    "store_id": null,
+    "order_count": 9601,
+    "customer_count": 1600,
+    "revenue": "75488636.37",
+    "average_order": "7862.58",
+    "stores": [
+      {
+        "store_id": 1,
+        "name": "Магазин №01",
+        "order_count": 301,
+        "revenue": "2151839.07"
+      },
+      {
+        "store_id": 2,
+        "name": "Магазин №02",
+        "order_count": 300,
+        "revenue": "2334041.30"
+      },
+      {
+        "store_id": 3,
+        "name": "Магазин №03",
+        "order_count": 300,
+        "revenue": "2562313.50"
+      },
+      {
+        "store_id": 4,
+        "name": "Магазин №04",
+        "order_count": 300,
+        "revenue": "2564017.20"
+      },
+      {
+        "store_id": 5,
+        "name": "Магазин №05",
+        "order_count": 300,
+        "revenue": "2515042.20"
+      },
+      {
+        "store_id": 6,
+        "name": "Магазин №06",
+        "order_count": 300,
+        "revenue": "2240046.00"
+      },
+      {
+        "store_id": 7,
+        "name": "Магазин №07",
+        "order_count": 300,
+        "revenue": "2330331.20"
+      },
+      {
+        "store_id": 8,
+        "name": "Магазин №08",
+        "order_count": 300,
+        "revenue": "2298346.90"
+      },
+      {
+        "store_id": 9,
+        "name": "Магазин №09",
+        "order_count": 300,
+        "revenue": "2477526.40"
+      },
+      {
+        "store_id": 10,
+        "name": "Магазин №10",
+        "order_count": 300,
+        "revenue": "2217163.80"
+      },
+      {
+        "store_id": 11,
+        "name": "Магазин №11",
+        "order_count": 300,
+        "revenue": "2209245.60"
+      },
+      {
+        "store_id": 12,
+        "name": "Магазин №12",
+        "order_count": 300,
+        "revenue": "2089205.70"
+      },
+      {
+        "store_id": 13,
+        "name": "Магазин №13",
+        "order_count": 300,
+        "revenue": "2396720.20"
+      },
+      {
+        "store_id": 14,
+        "name": "Магазин №14",
+        "order_count": 300,
+        "revenue": "2582634.10"
+      },
+      {
+        "store_id": 15,
+        "name": "Магазин №15",
+        "order_count": 300,
+        "revenue": "2588279.70"
+      },
+      {
+        "store_id": 16,
+        "name": "Магазин №16",
+        "order_count": 300,
+        "revenue": "2389622.30"
+      },
+      {
+        "store_id": 17,
+        "name": "Магазин №17",
+        "order_count": 300,
+        "revenue": "2430927.10"
+      },
+      {
+        "store_id": 18,
+        "name": "Магазин №18",
+        "order_count": 300,
+        "revenue": "2308484.30"
+      },
+      {
+        "store_id": 19,
+        "name": "Магазин №19",
+        "order_count": 300,
+        "revenue": "2446234.00"
+      },
+      {
+        "store_id": 20,
+        "name": "Магазин №20",
+        "order_count": 300,
+        "revenue": "2327907.40"
+      },
+      {
+        "store_id": 21,
+        "name": "Магазин №21",
+        "order_count": 300,
+        "revenue": "2218259.10"
+      },
+      {
+        "store_id": 22,
+        "name": "Магазин №22",
+        "order_count": 300,
+        "revenue": "2248895.90"
+      },
+      {
+        "store_id": 23,
+        "name": "Магазин №23",
+        "order_count": 300,
+        "revenue": "2253051.50"
+      },
+      {
+        "store_id": 24,
+        "name": "Магазин №24",
+        "order_count": 300,
+        "revenue": "2071785.70"
+      },
+      {
+        "store_id": 25,
+        "name": "Магазин №25",
+        "order_count": 300,
+        "revenue": "2524625.50"
+      },
+      {
+        "store_id": 26,
+        "name": "Магазин №26",
+        "order_count": 300,
+        "revenue": "2414988.30"
+      },
+      {
+        "store_id": 27,
+        "name": "Магазин №27",
+        "order_count": 300,
+        "revenue": "2662763.90"
+      },
+      {
+        "store_id": 28,
+        "name": "Магазин №28",
+        "order_count": 300,
+        "revenue": "2410790.90"
+      },
+      {
+        "store_id": 29,
+        "name": "Магазин №29",
+        "order_count": 300,
+        "revenue": "2339797.80"
+      },
+      {
+        "store_id": 30,
+        "name": "Магазин №30",
+        "order_count": 300,
+        "revenue": "2454306.10"
+      },
+      {
+        "store_id": 31,
+        "name": "Магазин №31",
+        "order_count": 300,
+        "revenue": "2189357.70"
+      },
+      {
+        "store_id": 32,
+        "name": "Магазин №32",
+        "order_count": 300,
+        "revenue": "2240086.00"
+      }
+    ]
+  },
+  "topology": {
+    "nodes": [
+      {
+        "node_id": 1,
+        "host": "coordinator",
+        "port": 5432,
+        "role": "coordinator",
+        "active": true,
+        "shard_count": 2
+      },
+      {
+        "node_id": 2,
+        "host": "worker-1",
+        "port": 5432,
+        "role": "worker",
+        "active": true,
+        "shard_count": 42
+      },
+      {
+        "node_id": 3,
+        "host": "worker-2",
+        "port": 5432,
+        "role": "worker",
+        "active": true,
+        "shard_count": 42
+      }
+    ],
+    "tables": [
+      {
+        "name": "shop.customers",
+        "type": "distributed",
+        "distribution_column": "store_id",
+        "colocation_id": 12,
+        "shard_count": 16
+      },
+      {
+        "name": "shop.order_items",
+        "type": "distributed",
+        "distribution_column": "store_id",
+        "colocation_id": 12,
+        "shard_count": 16
+      },
+      {
+        "name": "shop.order_statuses",
+        "type": "reference",
+        "distribution_column": null,
+        "colocation_id": 11,
+        "shard_count": 1
+      },
+      {
+        "name": "shop.orders",
+        "type": "distributed",
+        "distribution_column": "store_id",
+        "colocation_id": 12,
+        "shard_count": 16
+      },
+      {
+        "name": "shop.product_categories",
+        "type": "reference",
+        "distribution_column": null,
+        "colocation_id": 11,
+        "shard_count": 1
+      },
+      {
+        "name": "shop.products",
+        "type": "distributed",
+        "distribution_column": "store_id",
+        "colocation_id": 12,
+        "shard_count": 16
+      },
+      {
+        "name": "shop.stores",
+        "type": "distributed",
+        "distribution_column": "store_id",
+        "colocation_id": 12,
+        "shard_count": 16
+      }
+    ],
+    "placements": [
+      {
+        "node": "coordinator",
+        "table": "shop.order_statuses",
+        "shard_count": 1
+      },
+      {
+        "node": "coordinator",
+        "table": "shop.product_categories",
+        "shard_count": 1
+      },
+      {
+        "node": "worker-1",
+        "table": "shop.customers",
+        "shard_count": 8
+      },
+      {
+        "node": "worker-1",
+        "table": "shop.order_items",
+        "shard_count": 8
+      },
+      {
+        "node": "worker-1",
+        "table": "shop.order_statuses",
+        "shard_count": 1
+      },
+      {
+        "node": "worker-1",
+        "table": "shop.orders",
+        "shard_count": 8
+      },
+      {
+        "node": "worker-1",
+        "table": "shop.product_categories",
+        "shard_count": 1
+      },
+      {
+        "node": "worker-1",
+        "table": "shop.products",
+        "shard_count": 8
+      },
+      {
+        "node": "worker-1",
+        "table": "shop.stores",
+        "shard_count": 8
+      },
+      {
+        "node": "worker-2",
+        "table": "shop.customers",
+        "shard_count": 8
+      },
+      {
+        "node": "worker-2",
+        "table": "shop.order_items",
+        "shard_count": 8
+      },
+      {
+        "node": "worker-2",
+        "table": "shop.order_statuses",
+        "shard_count": 1
+      },
+      {
+        "node": "worker-2",
+        "table": "shop.orders",
+        "shard_count": 8
+      },
+      {
+        "node": "worker-2",
+        "table": "shop.product_categories",
+        "shard_count": 1
+      },
+      {
+        "node": "worker-2",
+        "table": "shop.products",
+        "shard_count": 8
+      },
+      {
+        "node": "worker-2",
+        "table": "shop.stores",
+        "shard_count": 8
+      }
+    ]
+  },
+  "cross_store_order_status": 404,
+  "showcase_queries": [
+    {
+      "sql": "-- DBeaver: citus_pilot at 127.0.0.1:56432. Execute one selected block at a time.\n-- 1. Distribution and colocation of the application tables.\nSELECT table_name, citus_table_type, distribution_column, colocation_id, shard_count\nFROM citus_tables\nWHERE table_name::text LIKE 'shop.%'\nORDER BY table_name::text",
+      "rows": [
+        {
+          "table_name": "shop.customers",
+          "citus_table_type": "distributed",
+          "distribution_column": "store_id",
+          "colocation_id": 12,
+          "shard_count": 16
+        },
+        {
+          "table_name": "shop.order_items",
+          "citus_table_type": "distributed",
+          "distribution_column": "store_id",
+          "colocation_id": 12,
+          "shard_count": 16
+        },
+        {
+          "table_name": "shop.order_statuses",
+          "citus_table_type": "reference",
+          "distribution_column": "<none>",
+          "colocation_id": 11,
+          "shard_count": 1
+        },
+        {
+          "table_name": "shop.orders",
+          "citus_table_type": "distributed",
+          "distribution_column": "store_id",
+          "colocation_id": 12,
+          "shard_count": 16
+        },
+        {
+          "table_name": "shop.product_categories",
+          "citus_table_type": "reference",
+          "distribution_column": "<none>",
+          "colocation_id": 11,
+          "shard_count": 1
+        },
+        {
+          "table_name": "shop.products",
+          "citus_table_type": "distributed",
+          "distribution_column": "store_id",
+          "colocation_id": 12,
+          "shard_count": 16
+        },
+        {
+          "table_name": "shop.stores",
+          "citus_table_type": "distributed",
+          "distribution_column": "store_id",
+          "colocation_id": 12,
+          "shard_count": 16
+        }
+      ]
+    },
+    {
+      "sql": "-- 2. The original baseline remains ordinary PostgreSQL tables.\nSELECT c.relname AS table_name,\n       CASE WHEN p.logicalrelid IS NULL THEN 'ordinary' ELSE 'Citus-managed' END AS storage\nFROM pg_class c JOIN pg_namespace n ON n.oid=c.relnamespace\nLEFT JOIN pg_dist_partition p ON p.logicalrelid=c.oid\nWHERE n.nspname='baseline' AND c.relkind='r'\nORDER BY c.relname",
+      "rows": [
+        {
+          "table_name": "customers",
+          "storage": "ordinary"
+        },
+        {
+          "table_name": "order_items",
+          "storage": "ordinary"
+        },
+        {
+          "table_name": "order_statuses",
+          "storage": "ordinary"
+        },
+        {
+          "table_name": "orders",
+          "storage": "ordinary"
+        },
+        {
+          "table_name": "product_categories",
+          "storage": "ordinary"
+        },
+        {
+          "table_name": "products",
+          "storage": "ordinary"
+        },
+        {
+          "table_name": "stores",
+          "storage": "ordinary"
+        }
+      ]
+    },
+    {
+      "sql": "-- 3. Read the latest order of store 1, including the saved price and total.\n-- After the browser demo, replace the subquery with its UUID for an exact replay.\nSELECT o.store_id, o.order_id, c.name AS customer,\n       i.line_no, i.title, i.quantity, i.unit_price,\n       i.quantity*i.unit_price AS line_total,\n       sum(i.quantity*i.unit_price) OVER () AS order_total\nFROM shop.orders o JOIN shop.customers c USING (store_id,customer_id)\nJOIN shop.order_items i USING (store_id,order_id)\nWHERE o.store_id=1 AND o.order_id=(\n    SELECT order_id FROM shop.orders WHERE store_id=1\n    ORDER BY created_at DESC,order_id LIMIT 1)\nORDER BY i.line_no",
+      "rows": [
+        {
+          "store_id": 1,
+          "order_id": "ef931510-4247-43e0-9d41-020a0ca3ac87",
+          "customer": "Покупатель 01 · магазин 01",
+          "line_no": 1,
+          "title": "Essence Mascara Lash Princess",
+          "quantity": 2,
+          "unit_price": "9.99",
+          "line_total": "19.98",
+          "order_total": "39.97"
+        },
+        {
+          "store_id": 1,
+          "order_id": "ef931510-4247-43e0-9d41-020a0ca3ac87",
+          "customer": "Покупатель 01 · магазин 01",
+          "line_no": 2,
+          "title": "Eyeshadow Palette with Mirror",
+          "quantity": 1,
+          "unit_price": "19.99",
+          "line_total": "19.99",
+          "order_total": "39.97"
+        }
+      ]
+    },
+    {
+      "sql": "-- 4. Independent aggregation: count each order once.\nWITH per_order AS (\n    SELECT store_id,order_id,sum(quantity*unit_price) AS total\n    FROM shop.order_items GROUP BY store_id,order_id\n)\nSELECT store_id,count(*) AS orders,sum(total) AS revenue,\n       round(avg(total),2) AS average_order\nFROM per_order GROUP BY store_id ORDER BY store_id",
+      "rows": [
+        {
+          "store_id": 1,
+          "orders": 301,
+          "revenue": "2151839.07",
+          "average_order": "7148.97"
+        },
+        {
+          "store_id": 2,
+          "orders": 300,
+          "revenue": "2334041.30",
+          "average_order": "7780.14"
+        },
+        {
+          "store_id": 3,
+          "orders": 300,
+          "revenue": "2562313.50",
+          "average_order": "8541.05"
+        },
+        {
+          "store_id": 4,
+          "orders": 300,
+          "revenue": "2564017.20",
+          "average_order": "8546.72"
+        },
+        {
+          "store_id": 5,
+          "orders": 300,
+          "revenue": "2515042.20",
+          "average_order": "8383.47"
+        },
+        {
+          "store_id": 6,
+          "orders": 300,
+          "revenue": "2240046.00",
+          "average_order": "7466.82"
+        },
+        {
+          "store_id": 7,
+          "orders": 300,
+          "revenue": "2330331.20",
+          "average_order": "7767.77"
+        },
+        {
+          "store_id": 8,
+          "orders": 300,
+          "revenue": "2298346.90",
+          "average_order": "7661.16"
+        },
+        {
+          "store_id": 9,
+          "orders": 300,
+          "revenue": "2477526.40",
+          "average_order": "8258.42"
+        },
+        {
+          "store_id": 10,
+          "orders": 300,
+          "revenue": "2217163.80",
+          "average_order": "7390.55"
+        },
+        {
+          "store_id": 11,
+          "orders": 300,
+          "revenue": "2209245.60",
+          "average_order": "7364.15"
+        },
+        {
+          "store_id": 12,
+          "orders": 300,
+          "revenue": "2089205.70",
+          "average_order": "6964.02"
+        },
+        {
+          "store_id": 13,
+          "orders": 300,
+          "revenue": "2396720.20",
+          "average_order": "7989.07"
+        },
+        {
+          "store_id": 14,
+          "orders": 300,
+          "revenue": "2582634.10",
+          "average_order": "8608.78"
+        },
+        {
+          "store_id": 15,
+          "orders": 300,
+          "revenue": "2588279.70",
+          "average_order": "8627.60"
+        },
+        {
+          "store_id": 16,
+          "orders": 300,
+          "revenue": "2389622.30",
+          "average_order": "7965.41"
+        },
+        {
+          "store_id": 17,
+          "orders": 300,
+          "revenue": "2430927.10",
+          "average_order": "8103.09"
+        },
+        {
+          "store_id": 18,
+          "orders": 300,
+          "revenue": "2308484.30",
+          "average_order": "7694.95"
+        },
+        {
+          "store_id": 19,
+          "orders": 300,
+          "revenue": "2446234.00",
+          "average_order": "8154.11"
+        },
+        {
+          "store_id": 20,
+          "orders": 300,
+          "revenue": "2327907.40",
+          "average_order": "7759.69"
+        },
+        {
+          "store_id": 21,
+          "orders": 300,
+          "revenue": "2218259.10",
+          "average_order": "7394.20"
+        },
+        {
+          "store_id": 22,
+          "orders": 300,
+          "revenue": "2248895.90",
+          "average_order": "7496.32"
+        },
+        {
+          "store_id": 23,
+          "orders": 300,
+          "revenue": "2253051.50",
+          "average_order": "7510.17"
+        },
+        {
+          "store_id": 24,
+          "orders": 300,
+          "revenue": "2071785.70",
+          "average_order": "6905.95"
+        },
+        {
+          "store_id": 25,
+          "orders": 300,
+          "revenue": "2524625.50",
+          "average_order": "8415.42"
+        },
+        {
+          "store_id": 26,
+          "orders": 300,
+          "revenue": "2414988.30",
+          "average_order": "8049.96"
+        },
+        {
+          "store_id": 27,
+          "orders": 300,
+          "revenue": "2662763.90",
+          "average_order": "8875.88"
+        },
+        {
+          "store_id": 28,
+          "orders": 300,
+          "revenue": "2410790.90",
+          "average_order": "8035.97"
+        },
+        {
+          "store_id": 29,
+          "orders": 300,
+          "revenue": "2339797.80",
+          "average_order": "7799.33"
+        },
+        {
+          "store_id": 30,
+          "orders": 300,
+          "revenue": "2454306.10",
+          "average_order": "8181.02"
+        },
+        {
+          "store_id": 31,
+          "orders": 300,
+          "revenue": "2189357.70",
+          "average_order": "7297.86"
+        },
+        {
+          "store_id": 32,
+          "orders": 300,
+          "revenue": "2240086.00",
+          "average_order": "7466.95"
+        }
+      ]
+    },
+    {
+      "sql": "-- 5. Physical shard placements and reference copies.\nSELECT n.nodename AS worker,c.relname AS table_name,\n       count(*) AS placements\nFROM pg_dist_placement p JOIN pg_dist_shard s USING (shardid)\nJOIN pg_dist_node n USING (groupid)\nJOIN pg_class c ON c.oid=s.logicalrelid\nJOIN pg_namespace ns ON ns.oid=c.relnamespace\nWHERE ns.nspname='shop' AND n.noderole='primary'\nGROUP BY n.nodename,c.relname ORDER BY c.relname,n.nodename",
+      "rows": [
+        {
+          "worker": "worker-1",
+          "table_name": "customers",
+          "placements": 8
+        },
+        {
+          "worker": "worker-2",
+          "table_name": "customers",
+          "placements": 8
+        },
+        {
+          "worker": "worker-1",
+          "table_name": "order_items",
+          "placements": 8
+        },
+        {
+          "worker": "worker-2",
+          "table_name": "order_items",
+          "placements": 8
+        },
+        {
+          "worker": "coordinator",
+          "table_name": "order_statuses",
+          "placements": 1
+        },
+        {
+          "worker": "worker-1",
+          "table_name": "order_statuses",
+          "placements": 1
+        },
+        {
+          "worker": "worker-2",
+          "table_name": "order_statuses",
+          "placements": 1
+        },
+        {
+          "worker": "worker-1",
+          "table_name": "orders",
+          "placements": 8
+        },
+        {
+          "worker": "worker-2",
+          "table_name": "orders",
+          "placements": 8
+        },
+        {
+          "worker": "coordinator",
+          "table_name": "product_categories",
+          "placements": 1
+        },
+        {
+          "worker": "worker-1",
+          "table_name": "product_categories",
+          "placements": 1
+        },
+        {
+          "worker": "worker-2",
+          "table_name": "product_categories",
+          "placements": 1
+        },
+        {
+          "worker": "worker-1",
+          "table_name": "products",
+          "placements": 8
+        },
+        {
+          "worker": "worker-2",
+          "table_name": "products",
+          "placements": 8
+        },
+        {
+          "worker": "worker-1",
+          "table_name": "stores",
+          "placements": 8
+        },
+        {
+          "worker": "worker-2",
+          "table_name": "stores",
+          "placements": 8
+        }
+      ]
+    },
+    {
+      "sql": "-- 6. Real execution: a colocated one-store join versus all stores.\nEXPLAIN (ANALYZE,VERBOSE,COSTS OFF)\nSELECT o.store_id,count(DISTINCT o.order_id) AS orders,\n       sum(i.quantity*i.unit_price) AS revenue\nFROM shop.orders o JOIN shop.order_items i USING (store_id,order_id)\nWHERE o.store_id=1 GROUP BY o.store_id",
+      "rows": [
+        {
+          "QUERY PLAN": "Custom Scan (Citus Adaptive) (actual time=2.545..2.546 rows=1.00 loops=1)"
+        },
+        {
+          "QUERY PLAN": "  Output: remote_scan.store_id, remote_scan.orders, remote_scan.revenue"
+        },
+        {
+          "QUERY PLAN": "  Task Count: 1"
+        },
+        {
+          "QUERY PLAN": "  Tuple data received from nodes: 26 bytes"
+        },
+        {
+          "QUERY PLAN": "  Tasks Shown: All"
+        },
+        {
+          "QUERY PLAN": "  ->  Task"
+        },
+        {
+          "QUERY PLAN": "        Query: SELECT o.store_id, count(DISTINCT o.order_id) AS orders, sum(((i.quantity)::numeric OPERATOR(pg_catalog.*) i.unit_price)) AS revenue FROM (shop.orders_102419 o(store_id, order_id, customer_id, status, created_at) JOIN shop.order_items_102435 i(store_id, order_id, line_no, product_id, title, quantity, unit_price) USING (store_id, order_id)) WHERE (o.store_id OPERATOR(pg_catalog.=) 1) GROUP BY o.store_id"
+        },
+        {
+          "QUERY PLAN": "        Tuple data received from node: 26 bytes"
+        },
+        {
+          "QUERY PLAN": "        Node: host=worker-1 port=5432 dbname=citus_pilot"
+        },
+        {
+          "QUERY PLAN": "        ->  GroupAggregate (actual time=0.514..0.514 rows=1.00 loops=1)"
+        },
+        {
+          "QUERY PLAN": "              Output: o.store_id, count(DISTINCT o.order_id), sum(((i.quantity)::numeric * i.unit_price))"
+        },
+        {
+          "QUERY PLAN": "              Buffers: shared hit=20"
+        },
+        {
+          "QUERY PLAN": "              ->  Merge Join (actual time=0.274..0.412 rows=602.00 loops=1)"
+        },
+        {
+          "QUERY PLAN": "                    Output: o.store_id, o.order_id, i.quantity, i.unit_price"
+        },
+        {
+          "QUERY PLAN": "                    Merge Cond: (o.order_id = i.order_id)"
+        },
+        {
+          "QUERY PLAN": "                    Buffers: shared hit=20"
+        },
+        {
+          "QUERY PLAN": "                    ->  Index Only Scan using orders_pkey_102419 on shop.orders_102419 o (actual time=0.034..0.060 rows=301.00 loops=1)"
+        },
+        {
+          "QUERY PLAN": "                          Output: o.store_id, o.order_id"
+        },
+        {
+          "QUERY PLAN": "                          Index Cond: (o.store_id = 1)"
+        },
+        {
+          "QUERY PLAN": "                          Heap Fetches: 1"
+        },
+        {
+          "QUERY PLAN": "                          Index Searches: 1"
+        },
+        {
+          "QUERY PLAN": "                          Buffers: shared hit=6"
+        },
+        {
+          "QUERY PLAN": "                    ->  Sort (actual time=0.236..0.258 rows=602.00 loops=1)"
+        },
+        {
+          "QUERY PLAN": "                          Output: i.quantity, i.unit_price, i.store_id, i.order_id"
+        },
+        {
+          "QUERY PLAN": "                          Sort Key: i.order_id"
+        },
+        {
+          "QUERY PLAN": "                          Sort Method: quicksort  Memory: 53kB"
+        },
+        {
+          "QUERY PLAN": "                          Buffers: shared hit=14"
+        },
+        {
+          "QUERY PLAN": "                          ->  Bitmap Heap Scan on shop.order_items_102435 i (actual time=0.066..0.116 rows=602.00 loops=1)"
+        },
+        {
+          "QUERY PLAN": "                                Output: i.quantity, i.unit_price, i.store_id, i.order_id"
+        },
+        {
+          "QUERY PLAN": "                                Recheck Cond: (i.store_id = 1)"
+        },
+        {
+          "QUERY PLAN": "                                Heap Blocks: exact=8"
+        },
+        {
+          "QUERY PLAN": "                                Buffers: shared hit=14"
+        },
+        {
+          "QUERY PLAN": "                                ->  Bitmap Index Scan on order_items_pkey_102435 (actual time=0.042..0.042 rows=602.00 loops=1)"
+        },
+        {
+          "QUERY PLAN": "                                      Index Cond: (i.store_id = 1)"
+        },
+        {
+          "QUERY PLAN": "                                      Index Searches: 1"
+        },
+        {
+          "QUERY PLAN": "                                      Buffers: shared hit=6"
+        },
+        {
+          "QUERY PLAN": "            Planning:"
+        },
+        {
+          "QUERY PLAN": "              Buffers: shared hit=15"
+        },
+        {
+          "QUERY PLAN": "            Planning Time: 0.366 ms"
+        },
+        {
+          "QUERY PLAN": "            Execution Time: 0.595 ms"
+        },
+        {
+          "QUERY PLAN": "Planning:"
+        },
+        {
+          "QUERY PLAN": "  Buffers: shared hit=15"
+        },
+        {
+          "QUERY PLAN": "Planning Time: 0.371 ms"
+        },
+        {
+          "QUERY PLAN": "Execution Time: 2.563 ms"
+        }
+      ]
+    },
+    {
+      "sql": "EXPLAIN (ANALYZE,VERBOSE,COSTS OFF)\nSELECT o.store_id,count(DISTINCT o.order_id) AS orders,\n       sum(i.quantity*i.unit_price) AS revenue\nFROM shop.orders o JOIN shop.order_items i USING (store_id,order_id)\nGROUP BY o.store_id",
+      "rows": [
+        {
+          "QUERY PLAN": "Custom Scan (Citus Adaptive) (actual time=13.030..13.032 rows=32.00 loops=1)"
+        },
+        {
+          "QUERY PLAN": "  Output: remote_scan.store_id, remote_scan.orders, remote_scan.revenue"
+        },
+        {
+          "QUERY PLAN": "  Task Count: 16"
+        },
+        {
+          "QUERY PLAN": "  Tuple data received from nodes: 826 bytes"
+        },
+        {
+          "QUERY PLAN": "  Tasks Shown: One of 16"
+        },
+        {
+          "QUERY PLAN": "  ->  Task"
+        },
+        {
+          "QUERY PLAN": "        Query: SELECT o.store_id, count(DISTINCT o.order_id) AS orders, sum(((i.quantity)::numeric OPERATOR(pg_catalog.*) i.unit_price)) AS revenue FROM (shop.orders_102419 o JOIN shop.order_items_102435 i ON (((o.store_id OPERATOR(pg_catalog.=) i.store_id) AND (o.order_id OPERATOR(pg_catalog.=) i.order_id)))) WHERE true GROUP BY o.store_id"
+        },
+        {
+          "QUERY PLAN": "        Tuple data received from node: 130 bytes"
+        },
+        {
+          "QUERY PLAN": "        Node: host=worker-1 port=5432 dbname=citus_pilot"
+        },
+        {
+          "QUERY PLAN": "        ->  GroupAggregate (actual time=2.338..2.983 rows=5.00 loops=1)"
+        },
+        {
+          "QUERY PLAN": "              Output: o.store_id, count(DISTINCT o.order_id), sum(((i.quantity)::numeric * i.unit_price))"
+        },
+        {
+          "QUERY PLAN": "              Group Key: o.store_id"
+        },
+        {
+          "QUERY PLAN": "              Buffers: shared hit=54"
+        },
+        {
+          "QUERY PLAN": "              ->  Sort (actual time=2.184..2.305 rows=3002.00 loops=1)"
+        },
+        {
+          "QUERY PLAN": "                    Output: o.store_id, o.order_id, i.quantity, i.unit_price"
+        },
+        {
+          "QUERY PLAN": "                    Sort Key: o.store_id, o.order_id"
+        },
+        {
+          "QUERY PLAN": "                    Sort Method: quicksort  Memory: 239kB"
+        },
+        {
+          "QUERY PLAN": "                    Buffers: shared hit=54"
+        },
+        {
+          "QUERY PLAN": "                    ->  Hash Join (actual time=0.414..1.229 rows=3002.00 loops=1)"
+        },
+        {
+          "QUERY PLAN": "                          Output: o.store_id, o.order_id, i.quantity, i.unit_price"
+        },
+        {
+          "QUERY PLAN": "                          Inner Unique: true"
+        },
+        {
+          "QUERY PLAN": "                          Hash Cond: ((i.store_id = o.store_id) AND (i.order_id = o.order_id))"
+        },
+        {
+          "QUERY PLAN": "                          Buffers: shared hit=51"
+        },
+        {
+          "QUERY PLAN": "                          ->  Seq Scan on shop.order_items_102435 i (actual time=0.010..0.156 rows=3002.00 loops=1)"
+        },
+        {
+          "QUERY PLAN": "                                Output: i.store_id, i.order_id, i.line_no, i.product_id, i.title, i.quantity, i.unit_price"
+        },
+        {
+          "QUERY PLAN": "                                Buffers: shared hit=35"
+        },
+        {
+          "QUERY PLAN": "                          ->  Hash (actual time=0.395..0.395 rows=1501.00 loops=1)"
+        },
+        {
+          "QUERY PLAN": "                                Output: o.store_id, o.order_id"
+        },
+        {
+          "QUERY PLAN": "                                Buckets: 2048  Batches: 1  Memory Usage: 93kB"
+        },
+        {
+          "QUERY PLAN": "                                Buffers: shared hit=16"
+        },
+        {
+          "QUERY PLAN": "                                ->  Seq Scan on shop.orders_102419 o (actual time=0.009..0.191 rows=1501.00 loops=1)"
+        },
+        {
+          "QUERY PLAN": "                                      Output: o.store_id, o.order_id"
+        },
+        {
+          "QUERY PLAN": "                                      Buffers: shared hit=16"
+        },
+        {
+          "QUERY PLAN": "            Planning:"
+        },
+        {
+          "QUERY PLAN": "              Buffers: shared hit=9"
+        },
+        {
+          "QUERY PLAN": "            Planning Time: 0.228 ms"
+        },
+        {
+          "QUERY PLAN": "            Execution Time: 3.070 ms"
+        },
+        {
+          "QUERY PLAN": "Planning:"
+        },
+        {
+          "QUERY PLAN": "  Buffers: shared hit=3"
+        },
+        {
+          "QUERY PLAN": "Planning Time: 0.834 ms"
+        },
+        {
+          "QUERY PLAN": "Execution Time: 13.094 ms"
+        }
+      ]
+    },
+    {
+      "sql": "-- 7. Constraints enforced by PostgreSQL/Citus, including cross-store FK boundaries.\nSELECT conrelid::regclass AS table_name,conname,\n       pg_get_constraintdef(oid) AS definition,convalidated\nFROM pg_constraint WHERE connamespace='shop'::regnamespace\nORDER BY conrelid::regclass::text,conname",
+      "rows": [
+        {
+          "table_name": "shop.customers",
+          "conname": "customers_customer_id_check",
+          "definition": "CHECK ((customer_id > 0))",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.customers",
+          "conname": "customers_customer_id_not_null",
+          "definition": "NOT NULL customer_id",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.customers",
+          "conname": "customers_name_check",
+          "definition": "CHECK ((length(name) > 0))",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.customers",
+          "conname": "customers_name_not_null",
+          "definition": "NOT NULL name",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.customers",
+          "conname": "customers_pkey",
+          "definition": "PRIMARY KEY (store_id, customer_id)",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.customers",
+          "conname": "customers_store_fk",
+          "definition": "FOREIGN KEY (store_id) REFERENCES shop.stores(store_id)",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.customers",
+          "conname": "customers_store_id_not_null",
+          "definition": "NOT NULL store_id",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.order_items",
+          "conname": "items_order_fk",
+          "definition": "FOREIGN KEY (store_id, order_id) REFERENCES shop.orders(store_id, order_id)",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.order_items",
+          "conname": "items_product_fk",
+          "definition": "FOREIGN KEY (store_id, product_id) REFERENCES shop.products(store_id, product_id)",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.order_items",
+          "conname": "order_items_line_no_check",
+          "definition": "CHECK (((line_no >= 1) AND (line_no <= 100)))",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.order_items",
+          "conname": "order_items_line_no_not_null",
+          "definition": "NOT NULL line_no",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.order_items",
+          "conname": "order_items_order_id_not_null",
+          "definition": "NOT NULL order_id",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.order_items",
+          "conname": "order_items_pkey",
+          "definition": "PRIMARY KEY (store_id, order_id, line_no)",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.order_items",
+          "conname": "order_items_product_id_not_null",
+          "definition": "NOT NULL product_id",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.order_items",
+          "conname": "order_items_quantity_check",
+          "definition": "CHECK (((quantity >= 1) AND (quantity <= 1000)))",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.order_items",
+          "conname": "order_items_quantity_not_null",
+          "definition": "NOT NULL quantity",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.order_items",
+          "conname": "order_items_store_id_not_null",
+          "definition": "NOT NULL store_id",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.order_items",
+          "conname": "order_items_store_id_order_id_product_id_key",
+          "definition": "UNIQUE (store_id, order_id, product_id)",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.order_items",
+          "conname": "order_items_title_check",
+          "definition": "CHECK ((length(title) > 0))",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.order_items",
+          "conname": "order_items_title_not_null",
+          "definition": "NOT NULL title",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.order_items",
+          "conname": "order_items_unit_price_check",
+          "definition": "CHECK ((unit_price > (0)::numeric))",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.order_items",
+          "conname": "order_items_unit_price_not_null",
+          "definition": "NOT NULL unit_price",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.order_statuses",
+          "conname": "order_statuses_code_not_null",
+          "definition": "NOT NULL code",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.order_statuses",
+          "conname": "order_statuses_label_not_null",
+          "definition": "NOT NULL label",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.order_statuses",
+          "conname": "order_statuses_pkey",
+          "definition": "PRIMARY KEY (code)",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.order_statuses_102369",
+          "conname": "order_statuses_102369_code_not_null",
+          "definition": "NOT NULL code",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.order_statuses_102369",
+          "conname": "order_statuses_102369_label_not_null",
+          "definition": "NOT NULL label",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.order_statuses_102369",
+          "conname": "order_statuses_pkey_102369",
+          "definition": "PRIMARY KEY (code)",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.orders",
+          "conname": "orders_created_at_not_null",
+          "definition": "NOT NULL created_at",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.orders",
+          "conname": "orders_customer_fk",
+          "definition": "FOREIGN KEY (store_id, customer_id) REFERENCES shop.customers(store_id, customer_id)",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.orders",
+          "conname": "orders_customer_id_not_null",
+          "definition": "NOT NULL customer_id",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.orders",
+          "conname": "orders_order_id_not_null",
+          "definition": "NOT NULL order_id",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.orders",
+          "conname": "orders_pkey",
+          "definition": "PRIMARY KEY (store_id, order_id)",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.orders",
+          "conname": "orders_status_fk",
+          "definition": "FOREIGN KEY (status) REFERENCES shop.order_statuses(code)",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.orders",
+          "conname": "orders_status_not_null",
+          "definition": "NOT NULL status",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.orders",
+          "conname": "orders_store_fk",
+          "definition": "FOREIGN KEY (store_id) REFERENCES shop.stores(store_id)",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.orders",
+          "conname": "orders_store_id_not_null",
+          "definition": "NOT NULL store_id",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.product_categories",
+          "conname": "product_categories_code_not_null",
+          "definition": "NOT NULL code",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.product_categories",
+          "conname": "product_categories_label_not_null",
+          "definition": "NOT NULL label",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.product_categories",
+          "conname": "product_categories_pkey",
+          "definition": "PRIMARY KEY (code)",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.product_categories_102370",
+          "conname": "product_categories_102370_code_not_null",
+          "definition": "NOT NULL code",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.product_categories_102370",
+          "conname": "product_categories_102370_label_not_null",
+          "definition": "NOT NULL label",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.product_categories_102370",
+          "conname": "product_categories_pkey_102370",
+          "definition": "PRIMARY KEY (code)",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.products",
+          "conname": "products_category_fk",
+          "definition": "FOREIGN KEY (category) REFERENCES shop.product_categories(code)",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.products",
+          "conname": "products_category_not_null",
+          "definition": "NOT NULL category",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.products",
+          "conname": "products_description_not_null",
+          "definition": "NOT NULL description",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.products",
+          "conname": "products_pkey",
+          "definition": "PRIMARY KEY (store_id, product_id)",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.products",
+          "conname": "products_product_id_check",
+          "definition": "CHECK ((product_id > 0))",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.products",
+          "conname": "products_product_id_not_null",
+          "definition": "NOT NULL product_id",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.products",
+          "conname": "products_store_fk",
+          "definition": "FOREIGN KEY (store_id) REFERENCES shop.stores(store_id)",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.products",
+          "conname": "products_store_id_not_null",
+          "definition": "NOT NULL store_id",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.products",
+          "conname": "products_title_check",
+          "definition": "CHECK ((length(title) > 0))",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.products",
+          "conname": "products_title_not_null",
+          "definition": "NOT NULL title",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.products",
+          "conname": "products_unit_price_check",
+          "definition": "CHECK ((unit_price > (0)::numeric))",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.products",
+          "conname": "products_unit_price_not_null",
+          "definition": "NOT NULL unit_price",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.stores",
+          "conname": "stores_name_check",
+          "definition": "CHECK ((length(name) > 0))",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.stores",
+          "conname": "stores_name_not_null",
+          "definition": "NOT NULL name",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.stores",
+          "conname": "stores_pkey",
+          "definition": "PRIMARY KEY (store_id)",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.stores",
+          "conname": "stores_store_id_check",
+          "definition": "CHECK ((store_id > 0))",
+          "convalidated": true
+        },
+        {
+          "table_name": "shop.stores",
+          "conname": "stores_store_id_not_null",
+          "definition": "NOT NULL store_id",
+          "convalidated": true
+        }
+      ]
+    }
+  ],
+  "baseline_order_count": 9600,
+  "current_item_count": 19202
+}

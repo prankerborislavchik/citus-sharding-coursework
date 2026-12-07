@@ -1,0 +1,204 @@
+{
+  "run_id": "citus-96000-1-recent-r2",
+  "backend": "citus",
+  "orders": 96000,
+  "clients": 1,
+  "workload": "recent",
+  "repeat": 2,
+  "phase": "measured",
+  "operations": 1280,
+  "warmup_operations": 32,
+  "generator_protocol": "spawn-per-client/v1",
+  "samples_file": "citus-96000-1-recent-r2.csv",
+  "status": "complete",
+  "validation": {
+    "ok": true,
+    "invariants": {
+      "orders_without_customer": 0,
+      "items_without_order": 0,
+      "items_without_product": 0,
+      "empty_orders": 0
+    },
+    "original_fingerprint_equal": true,
+    "committed_orders_equal": true,
+    "final_orders": 96000,
+    "final_items": 192000,
+    "read_responses_equal": true
+  },
+  "started_utc": "2026-10-23T00:06:59.145284+00:00",
+  "resources": [
+    {
+      "utc": "2026-10-23T00:07:12.841814+00:00",
+      "load": [
+        3.94921875,
+        3.37255859375,
+        3.28125
+      ],
+      "cpu_count": 10,
+      "swap": "vm.swapusage: total = 7168.00M  used = 6209.75M  free = 958.25M  (encrypted)",
+      "vm_stat": "Mach Virtual Memory Statistics: (page size of 16384 bytes)\nPages free:                                     9348.\nPages active:                                 184009.\nPages inactive:                               182354.\nPages speculative:                               691.\nPages throttled:                                   0.\nPages wired down:                             195594.\nPages purgeable:                                   2.\n\"Translation faults\":                     3526147007.\nPages copy-on-write:                        33860137.\nPages zero filled:                        1752402654.\nPages reactivated:                        1875355164.\nPages purged:                              100807103.\nFile-backed pages:                            125370.\nAnonymous pages:                              241684.\nPages stored in compressor:                   882061.\nPages occupied by compressor:                 436837.\nDecompressions:                           1936536009.\nCompressions:                             2026209366.\nPageins:                                   103875177.\nPageouts:                                     392317.\nSwapins:                                    25084230.\nSwapouts:                                   27966544.",
+      "containers": [
+        {
+          "BlockIO": "11.5MB / 84.2MB",
+          "CPUPerc": "0.69%",
+          "Container": "dd393ff612dae2407bc58ef99dec6c76132fbda29e039a78d4b88a22f12ceb34",
+          "ID": "dd393ff612da",
+          "MemPerc": "20.58%",
+          "MemUsage": "105.4MiB / 512MiB",
+          "Name": "coursework-citus-benchmark-bench-worker-1-1",
+          "NetIO": "31.6MB / 52.8MB",
+          "PIDs": "14"
+        },
+        {
+          "BlockIO": "61.5MB / 1.17MB",
+          "CPUPerc": "0.02%",
+          "Container": "89e7a9e2ae8143a3201fea2dfc92a6b1426cbc06300fbdbdaa4995fa2f21a17c",
+          "ID": "89e7a9e2ae81",
+          "MemPerc": "17.87%",
+          "MemUsage": "91.5MiB / 512MiB",
+          "Name": "coursework-citus-benchmark-bench-coordinator-1",
+          "NetIO": "86.5MB / 203MB",
+          "PIDs": "14"
+        },
+        {
+          "BlockIO": "10.4MB / 44.2MB",
+          "CPUPerc": "0.07%",
+          "Container": "31ddb3f4318b7dac61fea21fc87227851fdf98430de71d5964e958c7371211e6",
+          "ID": "31ddb3f4318b",
+          "MemPerc": "19.01%",
+          "MemUsage": "97.32MiB / 512MiB",
+          "Name": "coursework-citus-benchmark-bench-worker-2-1",
+          "NetIO": "18.8MB / 31.7MB",
+          "PIDs": "14"
+        }
+      ],
+      "background_cpu_percent": 0,
+      "docker_stats_available": true
+    },
+    {
+      "utc": "2026-10-23T00:07:19.926133+00:00",
+      "load": [
+        3.56884765625,
+        3.310546875,
+        3.259765625
+      ],
+      "cpu_count": 10,
+      "swap": "vm.swapusage: total = 7168.00M  used = 6209.75M  free = 958.25M  (encrypted)",
+      "vm_stat": "Mach Virtual Memory Statistics: (page size of 16384 bytes)\nPages free:                                     9114.\nPages active:                                 183341.\nPages inactive:                               180936.\nPages speculative:                              1268.\nPages throttled:                                   0.\nPages wired down:                             202543.\nPages purgeable:                                   2.\n\"Translation faults\":                     3526354598.\nPages copy-on-write:                        33866521.\nPages zero filled:                        1752519642.\nPages reactivated:                        1875422093.\nPages purged:                              100808981.\nFile-backed pages:                            127063.\nAnonymous pages:                              238482.\nPages stored in compressor:                   871939.\nPages occupied by compressor:                 431631.\nDecompressions:                           1936613727.\nCompressions:                             2026287517.\nPageins:                                   103891865.\nPageouts:                                     392317.\nSwapins:                                    25084234.\nSwapouts:                                   27966544.",
+      "containers": [
+        {
+          "BlockIO": "12.7MB / 90.4MB",
+          "CPUPerc": "16.93%",
+          "Container": "dd393ff612dae2407bc58ef99dec6c76132fbda29e039a78d4b88a22f12ceb34",
+          "ID": "dd393ff612da",
+          "MemPerc": "21.08%",
+          "MemUsage": "107.9MiB / 512MiB",
+          "Name": "coursework-citus-benchmark-bench-worker-1-1",
+          "NetIO": "32.2MB / 54.1MB",
+          "PIDs": "15"
+        },
+        {
+          "BlockIO": "62.5MB / 1.36MB",
+          "CPUPerc": "7.62%",
+          "Container": "89e7a9e2ae8143a3201fea2dfc92a6b1426cbc06300fbdbdaa4995fa2f21a17c",
+          "ID": "89e7a9e2ae81",
+          "MemPerc": "17.96%",
+          "MemUsage": "91.98MiB / 512MiB",
+          "Name": "coursework-citus-benchmark-bench-coordinator-1",
+          "NetIO": "89.2MB / 206MB",
+          "PIDs": "14"
+        },
+        {
+          "BlockIO": "10.4MB / 44.2MB",
+          "CPUPerc": "16.61%",
+          "Container": "31ddb3f4318b7dac61fea21fc87227851fdf98430de71d5964e958c7371211e6",
+          "ID": "31ddb3f4318b",
+          "MemPerc": "19.03%",
+          "MemUsage": "97.46MiB / 512MiB",
+          "Name": "coursework-citus-benchmark-bench-worker-2-1",
+          "NetIO": "19.2MB / 32.5MB",
+          "PIDs": "14"
+        }
+      ],
+      "background_cpu_percent": 0,
+      "docker_stats_available": true
+    },
+    {
+      "utc": "2026-10-23T00:07:21.947019+00:00",
+      "load": [
+        3.56884765625,
+        3.310546875,
+        3.259765625
+      ],
+      "cpu_count": 10,
+      "swap": "vm.swapusage: total = 7168.00M  used = 6209.75M  free = 958.25M  (encrypted)",
+      "vm_stat": "Mach Virtual Memory Statistics: (page size of 16384 bytes)\nPages free:                                     3432.\nPages active:                                 185462.\nPages inactive:                               181367.\nPages speculative:                              2661.\nPages throttled:                                   0.\nPages wired down:                             204347.\nPages purgeable:                                   0.\n\"Translation faults\":                     3526399802.\nPages copy-on-write:                        33867989.\nPages zero filled:                        1752532977.\nPages reactivated:                        1875443277.\nPages purged:                              100809731.\nFile-backed pages:                            128049.\nAnonymous pages:                              241441.\nPages stored in compressor:                   866636.\nPages occupied by compressor:                 431563.\nDecompressions:                           1936627597.\nCompressions:                             2026296211.\nPageins:                                   103897162.\nPageouts:                                     392317.\nSwapins:                                    25084246.\nSwapouts:                                   27966544.",
+      "containers": [
+        {
+          "BlockIO": "13.4MB / 94.5MB",
+          "CPUPerc": "4.17%",
+          "Container": "dd393ff612dae2407bc58ef99dec6c76132fbda29e039a78d4b88a22f12ceb34",
+          "ID": "dd393ff612da",
+          "MemPerc": "20.67%",
+          "MemUsage": "105.8MiB / 512MiB",
+          "Name": "coursework-citus-benchmark-bench-worker-1-1",
+          "NetIO": "32.2MB / 54.1MB",
+          "PIDs": "14"
+        },
+        {
+          "BlockIO": "62.5MB / 1.36MB",
+          "CPUPerc": "3.83%",
+          "Container": "89e7a9e2ae8143a3201fea2dfc92a6b1426cbc06300fbdbdaa4995fa2f21a17c",
+          "ID": "89e7a9e2ae81",
+          "MemPerc": "17.95%",
+          "MemUsage": "91.89MiB / 512MiB",
+          "Name": "coursework-citus-benchmark-bench-coordinator-1",
+          "NetIO": "89.2MB / 206MB",
+          "PIDs": "14"
+        },
+        {
+          "BlockIO": "11.8MB / 45.7MB",
+          "CPUPerc": "4.19%",
+          "Container": "31ddb3f4318b7dac61fea21fc87227851fdf98430de71d5964e958c7371211e6",
+          "ID": "31ddb3f4318b",
+          "MemPerc": "19.00%",
+          "MemUsage": "97.3MiB / 512MiB",
+          "Name": "coursework-citus-benchmark-bench-worker-2-1",
+          "NetIO": "19.2MB / 32.5MB",
+          "PIDs": "14"
+        }
+      ],
+      "background_cpu_percent": 0,
+      "docker_stats_available": true
+    }
+  ],
+  "swap_pages_per_second": 1.7557867920656365,
+  "environment_ok": true,
+  "controlled": true,
+  "client_cpu_metrics": [
+    {
+      "client_id": 0,
+      "pid": 60529,
+      "backend_pid": 179,
+      "started_perf": 220816.337035,
+      "finished_perf": 220821.92842425,
+      "cpu_seconds": 0.232402,
+      "elapsed_seconds": 5.591389250010252,
+      "cpu_ratio": 0.041564267771122154
+    }
+  ],
+  "started_perf": 220816.3370055,
+  "connection_backend_pids": [
+    179
+  ],
+  "elapsed_seconds": 5.591418750002049,
+  "client_cpu_seconds": 0.232402,
+  "generator_cpu_ratio": 0.041564267771122154,
+  "parent_cpu_seconds": 0.009158999999996809,
+  "parent_cpu_ratio": 0.0016380458000920522,
+  "parent_cpu_ok": true,
+  "generator_cpu_ok": true,
+  "measured_started_utc": "2026-10-23T00:07:12.859981+00:00",
+  "measured_finished_utc": "2026-10-23T00:07:18.451400+00:00",
+  "configuration_id": "f08be6b3856a0a8ecfb29043e2efe303668687f35de1bcabf5572ab07ed374ff"
+}

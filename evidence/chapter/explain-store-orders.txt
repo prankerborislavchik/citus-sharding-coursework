@@ -1,0 +1,39 @@
+Custom Scan (Citus Adaptive) (actual time=1.410..1.411 rows=10.00 loops=1)
+  Output: remote_scan.order_id, remote_scan.total
+  Task Count: 1
+  Tuple data received from nodes: 284 bytes
+  Tasks Shown: All
+  ->  Task
+        Query: SELECT o.order_id, sum(((i.quantity)::numeric OPERATOR(pg_catalog.*) i.unit_price)) AS total FROM (shop.orders_102419 o(store_id, order_id, customer_id, status, created_at) JOIN shop.order_items_102435 i(store_id, order_id, line_no, product_id, title, quantity, unit_price) USING (store_id, order_id)) WHERE (o.store_id OPERATOR(pg_catalog.=) 1) GROUP BY o.store_id, o.order_id ORDER BY o.order_id LIMIT 10
+        Tuple data received from node: 284 bytes
+        Node: host=worker-1 port=5432 dbname=citus_pilot
+        ->  Limit (actual time=0.068..0.084 rows=10.00 loops=1)
+              Output: o.order_id, (sum(((i.quantity)::numeric * i.unit_price))), o.store_id
+              Buffers: shared hit=14
+              ->  GroupAggregate (actual time=0.067..0.083 rows=10.00 loops=1)
+                    Output: o.order_id, sum(((i.quantity)::numeric * i.unit_price)), o.store_id
+                    Group Key: o.order_id
+                    Buffers: shared hit=14
+                    ->  Merge Join (actual time=0.052..0.065 rows=23.00 loops=1)
+                          Output: o.order_id, i.quantity, i.unit_price, o.store_id
+                          Merge Cond: (o.order_id = i.order_id)
+                          Buffers: shared hit=14
+                          ->  Index Only Scan using orders_pkey_102419 on shop.orders_102419 o (actual time=0.030..0.031 rows=11.00 loops=1)
+                                Output: o.store_id, o.order_id
+                                Index Cond: (o.store_id = 1)
+                                Heap Fetches: 0
+                                Index Searches: 1
+                                Buffers: shared hit=3
+                          ->  Index Scan using order_items_pkey_102435 on shop.order_items_102435 i (actual time=0.017..0.024 rows=23.00 loops=1)
+                                Output: i.store_id, i.order_id, i.line_no, i.product_id, i.title, i.quantity, i.unit_price
+                                Index Cond: (i.store_id = 1)
+                                Index Searches: 1
+                                Buffers: shared hit=11
+            Planning:
+              Buffers: shared hit=19
+            Planning Time: 0.215 ms
+            Execution Time: 0.153 ms
+Planning:
+  Buffers: shared hit=16
+Planning Time: 0.334 ms
+Execution Time: 1.435 ms

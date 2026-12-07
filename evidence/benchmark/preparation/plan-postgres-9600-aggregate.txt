@@ -1,0 +1,44 @@
+Sort (actual time=8.476..8.477 rows=32.00 loops=1)
+  Output: s.store_id, s.name, (count(o.order_id)), (COALESCE(sum((sum((i.unit_price * (i.quantity)::numeric)))), '0'::numeric))
+  Sort Key: s.store_id
+  Sort Method: quicksort  Memory: 27kB
+  Buffers: shared hit=317
+  ->  HashAggregate (actual time=8.467..8.470 rows=32.00 loops=1)
+        Output: s.store_id, s.name, count(o.order_id), COALESCE(sum((sum((i.unit_price * (i.quantity)::numeric)))), '0'::numeric)
+        Group Key: s.store_id
+        Batches: 1  Memory Usage: 40kB
+        Buffers: shared hit=317
+        ->  Hash Right Join (actual time=6.093..7.832 rows=9600.00 loops=1)
+              Output: s.store_id, s.name, o.order_id, (sum((i.unit_price * (i.quantity)::numeric)))
+              Inner Unique: true
+              Hash Cond: (o.store_id = s.store_id)
+              Buffers: shared hit=317
+              ->  HashAggregate (actual time=6.086..7.230 rows=9600.00 loops=1)
+                    Output: o.store_id, o.order_id, sum((i.unit_price * (i.quantity)::numeric))
+                    Group Key: o.store_id, o.order_id
+                    Batches: 1  Memory Usage: 4113kB
+                    Buffers: shared hit=316
+                    ->  Hash Join (actual time=0.870..3.137 rows=19200.00 loops=1)
+                          Output: o.store_id, o.order_id, i.unit_price, i.quantity
+                          Inner Unique: true
+                          Hash Cond: ((i.store_id = o.store_id) AND (i.order_id = o.order_id))
+                          Buffers: shared hit=316
+                          ->  Seq Scan on shop.order_items i (actual time=0.001..0.580 rows=19200.00 loops=1)
+                                Output: i.store_id, i.order_id, i.line_no, i.product_id, i.title, i.quantity, i.unit_price
+                                Buffers: shared hit=220
+                          ->  Hash (actual time=0.858..0.858 rows=9600.00 loops=1)
+                                Output: o.store_id, o.order_id
+                                Buckets: 16384  Batches: 1  Memory Usage: 616kB
+                                Buffers: shared hit=96
+                                ->  Seq Scan on shop.orders o (actual time=0.002..0.396 rows=9600.00 loops=1)
+                                      Output: o.store_id, o.order_id
+                                      Buffers: shared hit=96
+              ->  Hash (actual time=0.006..0.006 rows=32.00 loops=1)
+                    Output: s.store_id, s.name
+                    Buckets: 1024  Batches: 1  Memory Usage: 10kB
+                    Buffers: shared hit=1
+                    ->  Seq Scan on shop.stores s (actual time=0.002..0.002 rows=32.00 loops=1)
+                          Output: s.store_id, s.name
+                          Buffers: shared hit=1
+Planning Time: 0.092 ms
+Execution Time: 8.623 ms

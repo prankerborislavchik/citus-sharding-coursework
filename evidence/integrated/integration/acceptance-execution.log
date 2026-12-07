@@ -1,0 +1,20 @@
+PASS isolated port
+PASS coordinator health contract
+PASS queue completes normal order
+PASS receipt replay preserves one order
+PASS different intent cannot reuse key
+PASS operation idempotency start
+Traceback (most recent call last):
+  File "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-shop/verify_integrated.py", line 183, in <module>
+    try:main()
+        ^^^^^^
+  File "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-shop/verify_integrated.py", line 108, in main
+    wait_operation(operation('start','worker-3'));wait_operation(operation('add','worker-3'))
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-shop/verify_integrated.py", line 64, in wait_operation
+    row=call('GET','/api/cluster/operations/'+op['id'])
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-shop/verify_integrated.py", line 39, in call
+    if response.status_code!=expected: raise RuntimeError(f'{method} {path}: HTTP {response.status_code} {response.text[:300]}')
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: GET /api/cluster/operations/46eed97d-82d2-4d5c-a3ce-67ae788d44a2: HTTP 503 {"error":{"code":"database_unavailable","message":"Эта операция с данными временно недоступна. Другие магазины могут работать."}}

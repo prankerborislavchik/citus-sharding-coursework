@@ -1,0 +1,68 @@
+{
+  "9600/insert": {
+    "operations": 1632,
+    "probe_operations": 64,
+    "probe_seconds": [
+      0.1987484580022283,
+      0.28266179098864086
+    ],
+    "target_seconds_faster_single_client": 5.0,
+    "cap": 8192,
+    "warmup_operations": 32
+  },
+  "9600/recent": {
+    "operations": 4832,
+    "probe_operations": 64,
+    "probe_seconds": [
+      0.06630545799271204,
+      0.13194766599917784
+    ],
+    "target_seconds_faster_single_client": 5.0,
+    "cap": 8192,
+    "warmup_operations": 32
+  },
+  "9600/aggregate": {
+    "operations": 672,
+    "probe_operations": 64,
+    "probe_seconds": [
+      0.5509282919811085,
+      0.497423875000095
+    ],
+    "target_seconds_faster_single_client": 5.0,
+    "cap": 1024,
+    "warmup_operations": 32
+  },
+  "96000/insert": {
+    "operations": 2336,
+    "probe_operations": 64,
+    "probe_seconds": [
+      0.13732779200654477,
+      0.19839725000201724
+    ],
+    "target_seconds_faster_single_client": 5.0,
+    "cap": 8192,
+    "warmup_operations": 32
+  },
+  "96000/recent": {
+    "operations": 1280,
+    "probe_operations": 64,
+    "probe_seconds": [
+      0.25252125001861714,
+      0.3255305420025252
+    ],
+    "target_seconds_faster_single_client": 5.0,
+    "cap": 8192,
+    "warmup_operations": 32
+  },
+  "96000/aggregate": {
+    "operations": 64,
+    "probe_operations": 64,
+    "probe_seconds": [
+      5.514353667007526,
+      5.8715649580117315
+    ],
+    "target_seconds_faster_single_client": 5.0,
+    "cap": 1024,
+    "warmup_operations": 32
+  }
+}

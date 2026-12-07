@@ -1,0 +1,59 @@
+Limit (actual time=3.615..3.619 rows=10.00 loops=1)
+  Output: o.order_id, c.name, o.status, o.created_at, (sum((i.unit_price * (i.quantity)::numeric))), (count(*)), o.store_id
+  Buffers: shared hit=148
+  ->  Sort (actual time=3.615..3.618 rows=10.00 loops=1)
+        Output: o.order_id, c.name, o.status, o.created_at, (sum((i.unit_price * (i.quantity)::numeric))), (count(*)), o.store_id
+        Sort Key: o.created_at DESC, o.order_id
+        Sort Method: top-N heapsort  Memory: 26kB
+        Buffers: shared hit=148
+        ->  HashAggregate (actual time=2.922..3.425 rows=3000.00 loops=1)
+              Output: o.order_id, c.name, o.status, o.created_at, sum((i.unit_price * (i.quantity)::numeric)), count(*), o.store_id
+              Group Key: o.order_id, c.name
+              Batches: 1  Memory Usage: 1681kB
+              Buffers: shared hit=148
+              ->  Hash Join (actual time=0.764..1.609 rows=6000.00 loops=1)
+                    Output: o.order_id, c.name, o.status, o.created_at, i.unit_price, i.quantity, o.store_id
+                    Hash Cond: (i.order_id = o.order_id)
+                    Buffers: shared hit=148
+                    ->  Bitmap Heap Scan on shop.order_items i (actual time=0.121..0.343 rows=6000.00 loops=1)
+                          Output: i.store_id, i.order_id, i.line_no, i.product_id, i.title, i.quantity, i.unit_price
+                          Recheck Cond: (i.store_id = '1'::smallint)
+                          Heap Blocks: exact=69
+                          Buffers: shared hit=109
+                          ->  Bitmap Index Scan on order_items_pkey (actual time=0.109..0.109 rows=6000.00 loops=1)
+                                Index Cond: (i.store_id = '1'::smallint)
+                                Index Searches: 1
+                                Buffers: shared hit=40
+                    ->  Hash (actual time=0.635..0.638 rows=3000.00 loops=1)
+                          Output: o.order_id, o.status, o.created_at, o.store_id, c.name
+                          Buckets: 4096  Batches: 1  Memory Usage: 379kB
+                          Buffers: shared hit=39
+                          ->  Hash Join (actual time=0.051..0.378 rows=3000.00 loops=1)
+                                Output: o.order_id, o.status, o.created_at, o.store_id, c.name
+                                Inner Unique: true
+                                Hash Cond: (o.customer_id = c.customer_id)
+                                Buffers: shared hit=39
+                                ->  Bitmap Heap Scan on shop.orders o (actual time=0.036..0.152 rows=3000.00 loops=1)
+                                      Output: o.store_id, o.order_id, o.customer_id, o.status, o.created_at
+                                      Recheck Cond: (o.store_id = '1'::smallint)
+                                      Heap Blocks: exact=30
+                                      Buffers: shared hit=36
+                                      ->  Bitmap Index Scan on orders_store_id_customer_id_idx (actual time=0.032..0.032 rows=3000.00 loops=1)
+                                            Index Cond: (o.store_id = '1'::smallint)
+                                            Index Searches: 1
+                                            Buffers: shared hit=6
+                                ->  Hash (actual time=0.013..0.015 rows=50.00 loops=1)
+                                      Output: c.name, c.store_id, c.customer_id
+                                      Buckets: 1024  Batches: 1  Memory Usage: 13kB
+                                      Buffers: shared hit=3
+                                      ->  Bitmap Heap Scan on shop.customers c (actual time=0.007..0.009 rows=50.00 loops=1)
+                                            Output: c.name, c.store_id, c.customer_id
+                                            Recheck Cond: (c.store_id = '1'::smallint)
+                                            Heap Blocks: exact=1
+                                            Buffers: shared hit=3
+                                            ->  Bitmap Index Scan on customers_pkey (actual time=0.003..0.004 rows=50.00 loops=1)
+                                                  Index Cond: (c.store_id = '1'::smallint)
+                                                  Index Searches: 1
+                                                  Buffers: shared hit=2
+Planning Time: 0.129 ms
+Execution Time: 3.748 ms

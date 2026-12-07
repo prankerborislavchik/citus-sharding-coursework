@@ -1,0 +1,6882 @@
+{
+  "run": "integrated-20261023T115636Z",
+  "started_at": "2026-10-23T11:49:21.587167+00:00",
+  "checks": [
+    {
+      "name": "isolated port",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "coordinator health contract",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "queue completes normal order",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "receipt replay preserves one order",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "different intent cannot reuse key",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "operation idempotency start",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "operation start worker-3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "operation idempotency add",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "operation add worker-3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "operation idempotency rebalance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "preserved intake c9a83c3d-2a62-4ac2-a88e-430a27dbfe5a",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "preserved intake 71b8738b-bc4e-4358-a969-28b4d8232e53",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "preserved intake 736fae90-e99e-46db-97f7-3a5a50c1c947",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "preserved intake 9a19b05f-bee7-43c5-829d-127386426ec9",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "preserved intake a83125f6-a594-40fd-9e32-b9f48f4692ef",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "preserved intake dcb12094-4296-40ac-b808-955999e73a74",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "prior real rebalance completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "operation idempotency drain",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "real drain running before API restart",
+      "passed": true,
+      "detail": {
+        "job_id": 2,
+        "stage": "moving"
+      }
+    },
+    {
+      "name": "fault refused while drain runs",
+      "passed": true,
+      "detail": {
+        "error": {
+          "code": "topology_operation_in_progress",
+          "message": "Дождитесь завершения операции с узлами перед внезапной остановкой."
+        }
+      }
+    },
+    {
+      "name": "history survives shop process loss",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grafana survives shop process loss",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "operation drain worker-1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "operation idempotency remove",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "operation remove worker-1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "operation idempotency stop",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "operation stop worker-1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "two surviving workers after original node removal",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "accepted receipt remains unresolved during real worker fault",
+      "passed": true,
+      "detail": 5
+    },
+    {
+      "name": "partial outage boundaries",
+      "passed": true,
+      "detail": [
+        {
+          "path": "/api/health",
+          "status": 200,
+          "started_at": "2026-10-23T11:58:32.317649+00:00",
+          "duration_seconds": 0.30736295800306834
+        },
+        {
+          "path": "/api/stores/2/products",
+          "status": 503,
+          "started_at": "2026-10-23T11:58:32.319744+00:00",
+          "duration_seconds": 0.2212057920114603
+        },
+        {
+          "path": "/api/stores/1/products",
+          "status": 200,
+          "started_at": "2026-10-23T11:58:32.321335+00:00",
+          "duration_seconds": 0.4059387089801021
+        },
+        {
+          "path": "/api/analytics",
+          "status": 503,
+          "started_at": "2026-10-23T11:58:32.326097+00:00",
+          "duration_seconds": 0.32558879198040813
+        }
+      ]
+    },
+    {
+      "name": "new topology job refused during worker fault",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unavailable outcome never claims cancellation",
+      "passed": true,
+      "detail": "reconciling"
+    },
+    {
+      "name": "healthy queue completes while other worker is stopped",
+      "passed": true,
+      "detail": {
+        "seconds": 5.518455917015672
+      }
+    },
+    {
+      "name": "independent history available throughout worker outage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "same worker container restored SQL",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "requested cancellation is terminal and creates no order",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "at least one deadline expires without late order",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "recovery cycle 1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "recovery cycle 2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "recovery cycle 3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "all original rows and exact new orders preserved",
+      "passed": true,
+      "detail": {
+        "success": true,
+        "errors": [],
+        "confirmed_order_count": 8,
+        "confirmed_revenue": "79.92"
+      }
+    },
+    {
+      "name": "outage preserves topology and exact rows",
+      "passed": true,
+      "detail": {
+        "success": true,
+        "errors": [],
+        "confirmed_order_count": 2,
+        "confirmed_revenue": "19.98"
+      }
+    },
+    {
+      "name": "local receipts agree with colocated final fences",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "name": "original A3 source unchanged",
+      "passed": true,
+      "detail": {
+        "success": true,
+        "errors": [],
+        "confirmed_order_count": 0,
+        "confirmed_revenue": "0.00"
+      }
+    }
+  ],
+  "receipts": [
+    {
+      "store_id": 1,
+      "id": "c9a83c3d-2a62-4ac2-a88e-430a27dbfe5a",
+      "body": {
+        "idempotency_key": "c9a83c3d-2a62-4ac2-a88e-430a27dbfe5a",
+        "customer_id": 1,
+        "items": [
+          {
+            "product_id": 1,
+            "quantity": 1
+          }
+        ],
+        "expected_total": "9.99"
+      },
+      "accepted": {
+        "request_id": "c9a83c3d-2a62-4ac2-a88e-430a27dbfe5a",
+        "store_id": 1,
+        "customer_id": 1,
+        "status": "queued",
+        "accepted_at": "2026-10-23T11:50:59.875594+00:00",
+        "expires_at": "2026-10-23T11:52:59.875594+00:00",
+        "updated_at": "2026-10-23T11:50:59.875610+00:00",
+        "items": [
+          {
+            "title": "Essence Mascara Lash Princess",
+            "quantity": 1,
+            "line_total": "9.99",
+            "product_id": 1,
+            "unit_price": "9.99"
+          }
+        ],
+        "first_attempt_at": null,
+        "decided_at": null,
+        "resolved_at": null,
+        "total": "9.99",
+        "order_id": null,
+        "attempts": 0,
+        "cancel_requested": false,
+        "terminal": false,
+        "needs_reconciliation": false,
+        "reason": null
+      }
+    },
+    {
+      "store_id": 2,
+      "id": "71b8738b-bc4e-4358-a969-28b4d8232e53",
+      "body": {
+        "idempotency_key": "71b8738b-bc4e-4358-a969-28b4d8232e53",
+        "customer_id": 1,
+        "items": [
+          {
+            "product_id": 1,
+            "quantity": 1
+          }
+        ],
+        "expected_total": "9.99"
+      },
+      "accepted": {
+        "request_id": "71b8738b-bc4e-4358-a969-28b4d8232e53",
+        "store_id": 2,
+        "customer_id": 1,
+        "status": "queued",
+        "accepted_at": "2026-10-23T11:51:59.616920+00:00",
+        "expires_at": "2026-10-23T11:53:59.616920+00:00",
+        "updated_at": "2026-10-23T11:51:59.616923+00:00",
+        "items": [
+          {
+            "title": "Essence Mascara Lash Princess",
+            "quantity": 1,
+            "line_total": "9.99",
+            "product_id": 1,
+            "unit_price": "9.99"
+          }
+        ],
+        "first_attempt_at": null,
+        "decided_at": null,
+        "resolved_at": null,
+        "total": "9.99",
+        "order_id": null,
+        "attempts": 0,
+        "cancel_requested": false,
+        "terminal": false,
+        "needs_reconciliation": false,
+        "reason": null
+      }
+    },
+    {
+      "store_id": 1,
+      "id": "736fae90-e99e-46db-97f7-3a5a50c1c947",
+      "body": {
+        "idempotency_key": "736fae90-e99e-46db-97f7-3a5a50c1c947",
+        "customer_id": 1,
+        "items": [
+          {
+            "product_id": 1,
+            "quantity": 1
+          }
+        ],
+        "expected_total": "9.99"
+      },
+      "accepted": {
+        "request_id": "736fae90-e99e-46db-97f7-3a5a50c1c947",
+        "store_id": 1,
+        "customer_id": 1,
+        "status": "queued",
+        "accepted_at": "2026-10-23T11:51:59.989774+00:00",
+        "expires_at": "2026-10-23T11:53:59.989774+00:00",
+        "updated_at": "2026-10-23T11:51:59.989777+00:00",
+        "items": [
+          {
+            "title": "Essence Mascara Lash Princess",
+            "quantity": 1,
+            "line_total": "9.99",
+            "product_id": 1,
+            "unit_price": "9.99"
+          }
+        ],
+        "first_attempt_at": null,
+        "decided_at": null,
+        "resolved_at": null,
+        "total": "9.99",
+        "order_id": null,
+        "attempts": 0,
+        "cancel_requested": false,
+        "terminal": false,
+        "needs_reconciliation": false,
+        "reason": null
+      }
+    },
+    {
+      "store_id": 3,
+      "id": "9a19b05f-bee7-43c5-829d-127386426ec9",
+      "body": {
+        "idempotency_key": "9a19b05f-bee7-43c5-829d-127386426ec9",
+        "customer_id": 1,
+        "items": [
+          {
+            "product_id": 1,
+            "quantity": 1
+          }
+        ],
+        "expected_total": "9.99"
+      },
+      "accepted": {
+        "request_id": "9a19b05f-bee7-43c5-829d-127386426ec9",
+        "store_id": 3,
+        "customer_id": 1,
+        "status": "queued",
+        "accepted_at": "2026-10-23T11:51:59.993738+00:00",
+        "expires_at": "2026-10-23T11:53:59.993738+00:00",
+        "updated_at": "2026-10-23T11:51:59.993741+00:00",
+        "items": [
+          {
+            "title": "Essence Mascara Lash Princess",
+            "quantity": 1,
+            "line_total": "9.99",
+            "product_id": 1,
+            "unit_price": "9.99"
+          }
+        ],
+        "first_attempt_at": null,
+        "decided_at": null,
+        "resolved_at": null,
+        "total": "9.99",
+        "order_id": null,
+        "attempts": 0,
+        "cancel_requested": false,
+        "terminal": false,
+        "needs_reconciliation": false,
+        "reason": null
+      }
+    },
+    {
+      "store_id": 5,
+      "id": "a83125f6-a594-40fd-9e32-b9f48f4692ef",
+      "body": {
+        "idempotency_key": "a83125f6-a594-40fd-9e32-b9f48f4692ef",
+        "customer_id": 1,
+        "items": [
+          {
+            "product_id": 1,
+            "quantity": 1
+          }
+        ],
+        "expected_total": "9.99"
+      },
+      "accepted": {
+        "request_id": "a83125f6-a594-40fd-9e32-b9f48f4692ef",
+        "store_id": 5,
+        "customer_id": 1,
+        "status": "queued",
+        "accepted_at": "2026-10-23T11:52:14.904555+00:00",
+        "expires_at": "2026-10-23T11:54:14.904555+00:00",
+        "updated_at": "2026-10-23T11:52:14.904559+00:00",
+        "items": [
+          {
+            "title": "Essence Mascara Lash Princess",
+            "quantity": 1,
+            "line_total": "9.99",
+            "product_id": 1,
+            "unit_price": "9.99"
+          }
+        ],
+        "first_attempt_at": null,
+        "decided_at": null,
+        "resolved_at": null,
+        "total": "9.99",
+        "order_id": null,
+        "attempts": 0,
+        "cancel_requested": false,
+        "terminal": false,
+        "needs_reconciliation": false,
+        "reason": null
+      }
+    },
+    {
+      "store_id": 6,
+      "id": "dcb12094-4296-40ac-b808-955999e73a74",
+      "body": {
+        "idempotency_key": "dcb12094-4296-40ac-b808-955999e73a74",
+        "customer_id": 1,
+        "items": [
+          {
+            "product_id": 1,
+            "quantity": 1
+          }
+        ],
+        "expected_total": "9.99"
+      },
+      "accepted": {
+        "request_id": "dcb12094-4296-40ac-b808-955999e73a74",
+        "store_id": 6,
+        "customer_id": 1,
+        "status": "queued",
+        "accepted_at": "2026-10-23T11:52:15.963742+00:00",
+        "expires_at": "2026-10-23T11:54:15.963742+00:00",
+        "updated_at": "2026-10-23T11:52:15.963750+00:00",
+        "items": [
+          {
+            "title": "Essence Mascara Lash Princess",
+            "quantity": 1,
+            "line_total": "9.99",
+            "product_id": 1,
+            "unit_price": "9.99"
+          }
+        ],
+        "first_attempt_at": null,
+        "decided_at": null,
+        "resolved_at": null,
+        "total": "9.99",
+        "order_id": null,
+        "attempts": 0,
+        "cancel_requested": false,
+        "terminal": false,
+        "needs_reconciliation": false,
+        "reason": null
+      }
+    },
+    {
+      "store_id": 2,
+      "id": "d9f163de-d155-4e3e-ad28-fdbff26c72a5",
+      "body": {
+        "idempotency_key": "d9f163de-d155-4e3e-ad28-fdbff26c72a5",
+        "customer_id": 1,
+        "items": [
+          {
+            "product_id": 1,
+            "quantity": 1
+          }
+        ],
+        "expected_total": "9.99"
+      },
+      "accepted": {
+        "request_id": "d9f163de-d155-4e3e-ad28-fdbff26c72a5",
+        "store_id": 2,
+        "customer_id": 1,
+        "status": "queued",
+        "accepted_at": "2026-10-23T11:58:26.396930+00:00",
+        "expires_at": "2026-10-23T12:00:26.396930+00:00",
+        "updated_at": "2026-10-23T11:58:26.396964+00:00",
+        "items": [
+          {
+            "title": "Essence Mascara Lash Princess",
+            "quantity": 1,
+            "line_total": "9.99",
+            "product_id": 1,
+            "unit_price": "9.99"
+          }
+        ],
+        "first_attempt_at": null,
+        "decided_at": null,
+        "resolved_at": null,
+        "total": "9.99",
+        "order_id": null,
+        "attempts": 0,
+        "cancel_requested": false,
+        "terminal": false,
+        "needs_reconciliation": false,
+        "reason": null
+      }
+    },
+    {
+      "store_id": 2,
+      "id": "af899f29-8ce7-4fed-80bf-d284e05e4b73",
+      "body": {
+        "idempotency_key": "af899f29-8ce7-4fed-80bf-d284e05e4b73",
+        "customer_id": 1,
+        "items": [
+          {
+            "product_id": 1,
+            "quantity": 1
+          }
+        ],
+        "expected_total": "9.99"
+      },
+      "accepted": {
+        "request_id": "af899f29-8ce7-4fed-80bf-d284e05e4b73",
+        "store_id": 2,
+        "customer_id": 1,
+        "status": "queued",
+        "accepted_at": "2026-10-23T11:58:26.661960+00:00",
+        "expires_at": "2026-10-23T12:00:26.661960+00:00",
+        "updated_at": "2026-10-23T11:58:26.661964+00:00",
+        "items": [
+          {
+            "title": "Essence Mascara Lash Princess",
+            "quantity": 1,
+            "line_total": "9.99",
+            "product_id": 1,
+            "unit_price": "9.99"
+          }
+        ],
+        "first_attempt_at": null,
+        "decided_at": null,
+        "resolved_at": null,
+        "total": "9.99",
+        "order_id": null,
+        "attempts": 0,
+        "cancel_requested": false,
+        "terminal": false,
+        "needs_reconciliation": false,
+        "reason": null
+      }
+    },
+    {
+      "store_id": 2,
+      "id": "48f09b1c-b5ed-478a-8506-5a5eb6935884",
+      "body": {
+        "idempotency_key": "48f09b1c-b5ed-478a-8506-5a5eb6935884",
+        "customer_id": 1,
+        "items": [
+          {
+            "product_id": 1,
+            "quantity": 1
+          }
+        ],
+        "expected_total": "9.99"
+      },
+      "accepted": {
+        "request_id": "48f09b1c-b5ed-478a-8506-5a5eb6935884",
+        "store_id": 2,
+        "customer_id": 1,
+        "status": "queued",
+        "accepted_at": "2026-10-23T11:58:26.609455+00:00",
+        "expires_at": "2026-10-23T12:00:26.609455+00:00",
+        "updated_at": "2026-10-23T11:58:26.609466+00:00",
+        "items": [
+          {
+            "title": "Essence Mascara Lash Princess",
+            "quantity": 1,
+            "line_total": "9.99",
+            "product_id": 1,
+            "unit_price": "9.99"
+          }
+        ],
+        "first_attempt_at": null,
+        "decided_at": null,
+        "resolved_at": null,
+        "total": "9.99",
+        "order_id": null,
+        "attempts": 0,
+        "cancel_requested": false,
+        "terminal": false,
+        "needs_reconciliation": false,
+        "reason": null
+      }
+    },
+    {
+      "store_id": 2,
+      "id": "29ce9853-e37d-4b84-ab61-3acb2ee28e43",
+      "body": {
+        "idempotency_key": "29ce9853-e37d-4b84-ab61-3acb2ee28e43",
+        "customer_id": 1,
+        "items": [
+          {
+            "product_id": 1,
+            "quantity": 1
+          }
+        ],
+        "expected_total": "9.99"
+      },
+      "accepted": {
+        "request_id": "29ce9853-e37d-4b84-ab61-3acb2ee28e43",
+        "store_id": 2,
+        "customer_id": 1,
+        "status": "queued",
+        "accepted_at": "2026-10-23T11:58:26.744182+00:00",
+        "expires_at": "2026-10-23T12:00:26.744182+00:00",
+        "updated_at": "2026-10-23T11:58:26.744185+00:00",
+        "items": [
+          {
+            "title": "Essence Mascara Lash Princess",
+            "quantity": 1,
+            "line_total": "9.99",
+            "product_id": 1,
+            "unit_price": "9.99"
+          }
+        ],
+        "first_attempt_at": null,
+        "decided_at": null,
+        "resolved_at": null,
+        "total": "9.99",
+        "order_id": null,
+        "attempts": 0,
+        "cancel_requested": false,
+        "terminal": false,
+        "needs_reconciliation": false,
+        "reason": null
+      }
+    },
+    {
+      "store_id": 2,
+      "id": "0c1790dc-555b-4818-b3e4-4d0690d7e240",
+      "body": {
+        "idempotency_key": "0c1790dc-555b-4818-b3e4-4d0690d7e240",
+        "customer_id": 1,
+        "items": [
+          {
+            "product_id": 1,
+            "quantity": 1
+          }
+        ],
+        "expected_total": "9.99"
+      },
+      "accepted": {
+        "request_id": "0c1790dc-555b-4818-b3e4-4d0690d7e240",
+        "store_id": 2,
+        "customer_id": 1,
+        "status": "queued",
+        "accepted_at": "2026-10-23T11:58:26.812292+00:00",
+        "expires_at": "2026-10-23T12:00:26.812292+00:00",
+        "updated_at": "2026-10-23T11:58:26.812296+00:00",
+        "items": [
+          {
+            "title": "Essence Mascara Lash Princess",
+            "quantity": 1,
+            "line_total": "9.99",
+            "product_id": 1,
+            "unit_price": "9.99"
+          }
+        ],
+        "first_attempt_at": null,
+        "decided_at": null,
+        "resolved_at": null,
+        "total": "9.99",
+        "order_id": null,
+        "attempts": 0,
+        "cancel_requested": false,
+        "terminal": false,
+        "needs_reconciliation": false,
+        "reason": null
+      }
+    },
+    {
+      "store_id": 2,
+      "id": "999821cc-ea01-4dbe-a36e-0a2efd2d898a",
+      "body": {
+        "idempotency_key": "999821cc-ea01-4dbe-a36e-0a2efd2d898a",
+        "customer_id": 1,
+        "items": [
+          {
+            "product_id": 1,
+            "quantity": 1
+          }
+        ],
+        "expected_total": "9.99"
+      },
+      "accepted": {
+        "request_id": "999821cc-ea01-4dbe-a36e-0a2efd2d898a",
+        "store_id": 2,
+        "customer_id": 1,
+        "status": "queued",
+        "accepted_at": "2026-10-23T11:58:26.830267+00:00",
+        "expires_at": "2026-10-23T12:00:26.830267+00:00",
+        "updated_at": "2026-10-23T11:58:26.830272+00:00",
+        "items": [
+          {
+            "title": "Essence Mascara Lash Princess",
+            "quantity": 1,
+            "line_total": "9.99",
+            "product_id": 1,
+            "unit_price": "9.99"
+          }
+        ],
+        "first_attempt_at": null,
+        "decided_at": null,
+        "resolved_at": null,
+        "total": "9.99",
+        "order_id": null,
+        "attempts": 0,
+        "cancel_requested": false,
+        "terminal": false,
+        "needs_reconciliation": false,
+        "reason": null
+      }
+    },
+    {
+      "store_id": 1,
+      "id": "9d047273-afbc-473b-a519-b901841abd02",
+      "body": {
+        "idempotency_key": "9d047273-afbc-473b-a519-b901841abd02",
+        "customer_id": 1,
+        "items": [
+          {
+            "product_id": 1,
+            "quantity": 1
+          }
+        ],
+        "expected_total": "9.99"
+      },
+      "accepted": {
+        "request_id": "9d047273-afbc-473b-a519-b901841abd02",
+        "store_id": 1,
+        "customer_id": 1,
+        "status": "queued",
+        "accepted_at": "2026-10-23T11:58:36.984314+00:00",
+        "expires_at": "2026-10-23T12:00:36.984314+00:00",
+        "updated_at": "2026-10-23T11:58:36.984317+00:00",
+        "items": [
+          {
+            "title": "Essence Mascara Lash Princess",
+            "quantity": 1,
+            "line_total": "9.99",
+            "product_id": 1,
+            "unit_price": "9.99"
+          }
+        ],
+        "first_attempt_at": null,
+        "decided_at": null,
+        "resolved_at": null,
+        "total": "9.99",
+        "order_id": null,
+        "attempts": 0,
+        "cancel_requested": false,
+        "terminal": false,
+        "needs_reconciliation": false,
+        "reason": null
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "f67ad122-2d95-43ec-ba7e-33182ffd80d6",
+      "idempotency_key": "b5fbd911-926e-4621-9cae-6e39a1b75f3e",
+      "action": "start",
+      "node": "worker-3",
+      "status": "succeeded",
+      "stage": "finished",
+      "job_id": null,
+      "error": null,
+      "created_at": "2026-10-23T11:51:14.121236+00:00",
+      "updated_at": "2026-10-23T11:51:29.125673+00:00",
+      "events": [
+        {
+          "time": "2026-10-23T11:51:15.871467+00:00",
+          "message": "Начальное размещение сохранено; порядок действий проверен."
+        },
+        {
+          "time": "2026-10-23T11:51:15.908806+00:00",
+          "message": "Запускаем контейнер с прежним томом. Подключение к Citus выполняется отдельно."
+        },
+        {
+          "time": "2026-10-23T11:51:29.125673+00:00",
+          "message": "Операция завершена; итоговое размещение сохранено."
+        }
+      ],
+      "before_state": {
+        "nodes": [
+          {
+            "host": "worker-1",
+            "active": true,
+            "nodeid": 2,
+            "groupid": 1,
+            "should_have_shards": true
+          },
+          {
+            "host": "worker-2",
+            "active": true,
+            "nodeid": 3,
+            "groupid": 2,
+            "should_have_shards": true
+          }
+        ],
+        "placements": [
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "pilot.persistence_probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "pilot.probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.customers",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.order_items",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-1",
+            "table": "shop.order_statuses",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.orders",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-1",
+            "table": "shop.product_categories",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.products",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.request_outcomes",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.stores",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "pilot.persistence_probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "pilot.probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.customers",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.order_items",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-2",
+            "table": "shop.order_statuses",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.orders",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-2",
+            "table": "shop.product_categories",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.products",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.request_outcomes",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.stores",
+            "shard_count": 8
+          }
+        ]
+      },
+      "after_state": {
+        "nodes": [
+          {
+            "host": "worker-1",
+            "active": true,
+            "nodeid": 2,
+            "groupid": 1,
+            "should_have_shards": true
+          },
+          {
+            "host": "worker-2",
+            "active": true,
+            "nodeid": 3,
+            "groupid": 2,
+            "should_have_shards": true
+          }
+        ],
+        "placements": [
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "pilot.persistence_probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "pilot.probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.customers",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.order_items",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-1",
+            "table": "shop.order_statuses",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.orders",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-1",
+            "table": "shop.product_categories",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.products",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.request_outcomes",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.stores",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "pilot.persistence_probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "pilot.probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.customers",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.order_items",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-2",
+            "table": "shop.order_statuses",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.orders",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-2",
+            "table": "shop.product_categories",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.products",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.request_outcomes",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.stores",
+            "shard_count": 8
+          }
+        ]
+      }
+    },
+    {
+      "id": "21f4b0e8-6c48-455c-8716-b88b01af66b9",
+      "idempotency_key": "93c5a1bf-dc0d-4457-b5bd-24e55f5cd82f",
+      "action": "add",
+      "node": "worker-3",
+      "status": "succeeded",
+      "stage": "finished",
+      "job_id": null,
+      "error": null,
+      "created_at": "2026-10-23T11:51:31.696148+00:00",
+      "updated_at": "2026-10-23T11:51:47.397513+00:00",
+      "events": [
+        {
+          "time": "2026-10-23T11:51:35.221666+00:00",
+          "message": "Начальное размещение сохранено; порядок действий проверен."
+        },
+        {
+          "time": "2026-10-23T11:51:47.397513+00:00",
+          "message": "Операция завершена; итоговое размещение сохранено."
+        }
+      ],
+      "before_state": {
+        "nodes": [
+          {
+            "host": "worker-1",
+            "active": true,
+            "nodeid": 2,
+            "groupid": 1,
+            "should_have_shards": true
+          },
+          {
+            "host": "worker-2",
+            "active": true,
+            "nodeid": 3,
+            "groupid": 2,
+            "should_have_shards": true
+          }
+        ],
+        "placements": [
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "pilot.persistence_probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "pilot.probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.customers",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.order_items",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-1",
+            "table": "shop.order_statuses",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.orders",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-1",
+            "table": "shop.product_categories",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.products",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.request_outcomes",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.stores",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "pilot.persistence_probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "pilot.probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.customers",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.order_items",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-2",
+            "table": "shop.order_statuses",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.orders",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-2",
+            "table": "shop.product_categories",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.products",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.request_outcomes",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.stores",
+            "shard_count": 8
+          }
+        ]
+      },
+      "after_state": {
+        "nodes": [
+          {
+            "host": "worker-1",
+            "active": true,
+            "nodeid": 2,
+            "groupid": 1,
+            "should_have_shards": true
+          },
+          {
+            "host": "worker-2",
+            "active": true,
+            "nodeid": 3,
+            "groupid": 2,
+            "should_have_shards": true
+          },
+          {
+            "host": "worker-3",
+            "active": true,
+            "nodeid": 4,
+            "groupid": 3,
+            "should_have_shards": true
+          }
+        ],
+        "placements": [
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "pilot.persistence_probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "pilot.probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.customers",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.order_items",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-1",
+            "table": "shop.order_statuses",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.orders",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-1",
+            "table": "shop.product_categories",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.products",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.request_outcomes",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.stores",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "pilot.persistence_probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "pilot.probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.customers",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.order_items",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-2",
+            "table": "shop.order_statuses",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.orders",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-2",
+            "table": "shop.product_categories",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.products",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.request_outcomes",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.stores",
+            "shard_count": 8
+          }
+        ]
+      }
+    },
+    {
+      "id": "d64f4c69-0826-461c-89cd-adec0e68304f",
+      "idempotency_key": "1d542661-8a1d-4146-8ec8-5fd9c97a6c4b",
+      "action": "rebalance",
+      "node": null,
+      "status": "succeeded",
+      "stage": "finished",
+      "job_id": 1,
+      "error": null,
+      "created_at": "2026-10-23T11:51:54.626090+00:00",
+      "updated_at": "2026-10-23T11:54:03.970080+00:00",
+      "events": [
+        {
+          "time": "2026-10-23T11:51:58.010745+00:00",
+          "message": "Начальное размещение сохранено; порядок действий проверен."
+        },
+        {
+          "time": "2026-10-23T11:51:58.820747+00:00",
+          "message": "Запущен онлайн-перенос Citus; заказы продолжают оформляться."
+        },
+        {
+          "time": "2026-10-23T11:54:03.970080+00:00",
+          "message": "Операция завершена; итоговое размещение сохранено."
+        }
+      ],
+      "before_state": {
+        "nodes": [
+          {
+            "host": "worker-1",
+            "active": true,
+            "nodeid": 2,
+            "groupid": 1,
+            "should_have_shards": true
+          },
+          {
+            "host": "worker-2",
+            "active": true,
+            "nodeid": 3,
+            "groupid": 2,
+            "should_have_shards": true
+          },
+          {
+            "host": "worker-3",
+            "active": true,
+            "nodeid": 4,
+            "groupid": 3,
+            "should_have_shards": true
+          }
+        ],
+        "placements": [
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "pilot.persistence_probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "pilot.probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.customers",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.order_items",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-1",
+            "table": "shop.order_statuses",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.orders",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-1",
+            "table": "shop.product_categories",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.products",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.request_outcomes",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.stores",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "pilot.persistence_probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "pilot.probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.customers",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.order_items",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-2",
+            "table": "shop.order_statuses",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.orders",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-2",
+            "table": "shop.product_categories",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.products",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.request_outcomes",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.stores",
+            "shard_count": 8
+          }
+        ]
+      },
+      "after_state": {
+        "nodes": [
+          {
+            "host": "worker-1",
+            "active": true,
+            "nodeid": 2,
+            "groupid": 1,
+            "should_have_shards": true
+          },
+          {
+            "host": "worker-2",
+            "active": true,
+            "nodeid": 3,
+            "groupid": 2,
+            "should_have_shards": true
+          },
+          {
+            "host": "worker-3",
+            "active": true,
+            "nodeid": 4,
+            "groupid": 3,
+            "should_have_shards": true
+          }
+        ],
+        "placements": [
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "pilot.persistence_probe",
+            "shard_count": 6
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "pilot.probe",
+            "shard_count": 6
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.customers",
+            "shard_count": 6
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.order_items",
+            "shard_count": 6
+          },
+          {
+            "kind": "reference",
+            "node": "worker-1",
+            "table": "shop.order_statuses",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.orders",
+            "shard_count": 6
+          },
+          {
+            "kind": "reference",
+            "node": "worker-1",
+            "table": "shop.product_categories",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.products",
+            "shard_count": 6
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.request_outcomes",
+            "shard_count": 6
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.stores",
+            "shard_count": 6
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "pilot.persistence_probe",
+            "shard_count": 5
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "pilot.probe",
+            "shard_count": 5
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.customers",
+            "shard_count": 5
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.order_items",
+            "shard_count": 5
+          },
+          {
+            "kind": "reference",
+            "node": "worker-2",
+            "table": "shop.order_statuses",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.orders",
+            "shard_count": 5
+          },
+          {
+            "kind": "reference",
+            "node": "worker-2",
+            "table": "shop.product_categories",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.products",
+            "shard_count": 5
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.request_outcomes",
+            "shard_count": 5
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.stores",
+            "shard_count": 5
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "pilot.persistence_probe",
+            "shard_count": 5
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "pilot.probe",
+            "shard_count": 5
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "shop.customers",
+            "shard_count": 5
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "shop.order_items",
+            "shard_count": 5
+          },
+          {
+            "kind": "reference",
+            "node": "worker-3",
+            "table": "shop.order_statuses",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "shop.orders",
+            "shard_count": 5
+          },
+          {
+            "kind": "reference",
+            "node": "worker-3",
+            "table": "shop.product_categories",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "shop.products",
+            "shard_count": 5
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "shop.request_outcomes",
+            "shard_count": 5
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "shop.stores",
+            "shard_count": 5
+          }
+        ]
+      }
+    },
+    {
+      "id": "fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "idempotency_key": "ff67661e-2b6c-4714-9fe3-361c5c48ad71",
+      "action": "drain",
+      "node": "worker-1",
+      "status": "succeeded",
+      "stage": "finished",
+      "job_id": 2,
+      "error": null,
+      "created_at": "2026-10-23T11:56:42.042180+00:00",
+      "updated_at": "2026-10-23T11:58:04.539020+00:00",
+      "events": [
+        {
+          "time": "2026-10-23T11:56:42.587653+00:00",
+          "message": "Начальное размещение сохранено; порядок действий проверен."
+        },
+        {
+          "time": "2026-10-23T11:56:42.999739+00:00",
+          "message": "Запущен онлайн-перенос Citus; заказы продолжают оформляться."
+        },
+        {
+          "time": "2026-10-23T11:58:04.539020+00:00",
+          "message": "Операция завершена; итоговое размещение сохранено."
+        }
+      ],
+      "before_state": {
+        "nodes": [
+          {
+            "host": "worker-1",
+            "active": true,
+            "nodeid": 2,
+            "groupid": 1,
+            "should_have_shards": true
+          },
+          {
+            "host": "worker-2",
+            "active": true,
+            "nodeid": 3,
+            "groupid": 2,
+            "should_have_shards": true
+          },
+          {
+            "host": "worker-3",
+            "active": true,
+            "nodeid": 4,
+            "groupid": 3,
+            "should_have_shards": true
+          }
+        ],
+        "placements": [
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "pilot.persistence_probe",
+            "shard_count": 6
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "pilot.probe",
+            "shard_count": 6
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.customers",
+            "shard_count": 6
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.order_items",
+            "shard_count": 6
+          },
+          {
+            "kind": "reference",
+            "node": "worker-1",
+            "table": "shop.order_statuses",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.orders",
+            "shard_count": 6
+          },
+          {
+            "kind": "reference",
+            "node": "worker-1",
+            "table": "shop.product_categories",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.products",
+            "shard_count": 6
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.request_outcomes",
+            "shard_count": 6
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.stores",
+            "shard_count": 6
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "pilot.persistence_probe",
+            "shard_count": 5
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "pilot.probe",
+            "shard_count": 5
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.customers",
+            "shard_count": 5
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.order_items",
+            "shard_count": 5
+          },
+          {
+            "kind": "reference",
+            "node": "worker-2",
+            "table": "shop.order_statuses",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.orders",
+            "shard_count": 5
+          },
+          {
+            "kind": "reference",
+            "node": "worker-2",
+            "table": "shop.product_categories",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.products",
+            "shard_count": 5
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.request_outcomes",
+            "shard_count": 5
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.stores",
+            "shard_count": 5
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "pilot.persistence_probe",
+            "shard_count": 5
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "pilot.probe",
+            "shard_count": 5
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "shop.customers",
+            "shard_count": 5
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "shop.order_items",
+            "shard_count": 5
+          },
+          {
+            "kind": "reference",
+            "node": "worker-3",
+            "table": "shop.order_statuses",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "shop.orders",
+            "shard_count": 5
+          },
+          {
+            "kind": "reference",
+            "node": "worker-3",
+            "table": "shop.product_categories",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "shop.products",
+            "shard_count": 5
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "shop.request_outcomes",
+            "shard_count": 5
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "shop.stores",
+            "shard_count": 5
+          }
+        ]
+      },
+      "after_state": {
+        "nodes": [
+          {
+            "host": "worker-1",
+            "active": true,
+            "nodeid": 2,
+            "groupid": 1,
+            "should_have_shards": false
+          },
+          {
+            "host": "worker-2",
+            "active": true,
+            "nodeid": 3,
+            "groupid": 2,
+            "should_have_shards": true
+          },
+          {
+            "host": "worker-3",
+            "active": true,
+            "nodeid": 4,
+            "groupid": 3,
+            "should_have_shards": true
+          }
+        ],
+        "placements": [
+          {
+            "kind": "reference",
+            "node": "worker-1",
+            "table": "shop.order_statuses",
+            "shard_count": 1
+          },
+          {
+            "kind": "reference",
+            "node": "worker-1",
+            "table": "shop.product_categories",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "pilot.persistence_probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "pilot.probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.customers",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.order_items",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-2",
+            "table": "shop.order_statuses",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.orders",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-2",
+            "table": "shop.product_categories",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.products",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.request_outcomes",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.stores",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "pilot.persistence_probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "pilot.probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "shop.customers",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "shop.order_items",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-3",
+            "table": "shop.order_statuses",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "shop.orders",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-3",
+            "table": "shop.product_categories",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "shop.products",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "shop.request_outcomes",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "shop.stores",
+            "shard_count": 8
+          }
+        ]
+      }
+    },
+    {
+      "id": "093a1896-9238-4daa-8368-34b0be9341b2",
+      "idempotency_key": "27010d5e-982f-4bb5-ac14-640d690b3112",
+      "action": "remove",
+      "node": "worker-1",
+      "status": "succeeded",
+      "stage": "finished",
+      "job_id": null,
+      "error": null,
+      "created_at": "2026-10-23T11:58:05.639888+00:00",
+      "updated_at": "2026-10-23T11:58:07.789646+00:00",
+      "events": [
+        {
+          "time": "2026-10-23T11:58:05.956270+00:00",
+          "message": "Начальное размещение сохранено; порядок действий проверен."
+        },
+        {
+          "time": "2026-10-23T11:58:06.538308+00:00",
+          "message": "Ждём завершения очистки прежних копий шардов перед исключением узла."
+        },
+        {
+          "time": "2026-10-23T11:58:07.789646+00:00",
+          "message": "Операция завершена; итоговое размещение сохранено."
+        }
+      ],
+      "before_state": {
+        "nodes": [
+          {
+            "host": "worker-1",
+            "active": true,
+            "nodeid": 2,
+            "groupid": 1,
+            "should_have_shards": false
+          },
+          {
+            "host": "worker-2",
+            "active": true,
+            "nodeid": 3,
+            "groupid": 2,
+            "should_have_shards": true
+          },
+          {
+            "host": "worker-3",
+            "active": true,
+            "nodeid": 4,
+            "groupid": 3,
+            "should_have_shards": true
+          }
+        ],
+        "placements": [
+          {
+            "kind": "reference",
+            "node": "worker-1",
+            "table": "shop.order_statuses",
+            "shard_count": 1
+          },
+          {
+            "kind": "reference",
+            "node": "worker-1",
+            "table": "shop.product_categories",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "pilot.persistence_probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "pilot.probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.customers",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.order_items",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-2",
+            "table": "shop.order_statuses",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.orders",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-2",
+            "table": "shop.product_categories",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.products",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.request_outcomes",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.stores",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "pilot.persistence_probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "pilot.probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "shop.customers",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "shop.order_items",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-3",
+            "table": "shop.order_statuses",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "shop.orders",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-3",
+            "table": "shop.product_categories",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "shop.products",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "shop.request_outcomes",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "shop.stores",
+            "shard_count": 8
+          }
+        ]
+      },
+      "after_state": {
+        "nodes": [
+          {
+            "host": "worker-2",
+            "active": true,
+            "nodeid": 3,
+            "groupid": 2,
+            "should_have_shards": true
+          },
+          {
+            "host": "worker-3",
+            "active": true,
+            "nodeid": 4,
+            "groupid": 3,
+            "should_have_shards": true
+          }
+        ],
+        "placements": [
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "pilot.persistence_probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "pilot.probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.customers",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.order_items",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-2",
+            "table": "shop.order_statuses",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.orders",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-2",
+            "table": "shop.product_categories",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.products",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.request_outcomes",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.stores",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "pilot.persistence_probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "pilot.probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "shop.customers",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "shop.order_items",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-3",
+            "table": "shop.order_statuses",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "shop.orders",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-3",
+            "table": "shop.product_categories",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "shop.products",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "shop.request_outcomes",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "shop.stores",
+            "shard_count": 8
+          }
+        ]
+      }
+    },
+    {
+      "id": "5e74bda0-a98d-4fbd-8ee2-54be658b6929",
+      "idempotency_key": "af2ca7d3-0139-412e-b6ad-013e88261b04",
+      "action": "stop",
+      "node": "worker-1",
+      "status": "succeeded",
+      "stage": "finished",
+      "job_id": null,
+      "error": null,
+      "created_at": "2026-10-23T11:58:08.948935+00:00",
+      "updated_at": "2026-10-23T11:58:16.273044+00:00",
+      "events": [
+        {
+          "time": "2026-10-23T11:58:09.507629+00:00",
+          "message": "Начальное размещение сохранено; порядок действий проверен."
+        },
+        {
+          "time": "2026-10-23T11:58:09.521544+00:00",
+          "message": "Останавливаем исключённый контейнер; его том сохраняется."
+        },
+        {
+          "time": "2026-10-23T11:58:16.273044+00:00",
+          "message": "Операция завершена; итоговое размещение сохранено."
+        }
+      ],
+      "before_state": {
+        "nodes": [
+          {
+            "host": "worker-2",
+            "active": true,
+            "nodeid": 3,
+            "groupid": 2,
+            "should_have_shards": true
+          },
+          {
+            "host": "worker-3",
+            "active": true,
+            "nodeid": 4,
+            "groupid": 3,
+            "should_have_shards": true
+          }
+        ],
+        "placements": [
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "pilot.persistence_probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "pilot.probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.customers",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.order_items",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-2",
+            "table": "shop.order_statuses",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.orders",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-2",
+            "table": "shop.product_categories",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.products",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.request_outcomes",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.stores",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "pilot.persistence_probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "pilot.probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "shop.customers",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "shop.order_items",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-3",
+            "table": "shop.order_statuses",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "shop.orders",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-3",
+            "table": "shop.product_categories",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "shop.products",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "shop.request_outcomes",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "shop.stores",
+            "shard_count": 8
+          }
+        ]
+      },
+      "after_state": {
+        "nodes": [
+          {
+            "host": "worker-2",
+            "active": true,
+            "nodeid": 3,
+            "groupid": 2,
+            "should_have_shards": true
+          },
+          {
+            "host": "worker-3",
+            "active": true,
+            "nodeid": 4,
+            "groupid": 3,
+            "should_have_shards": true
+          }
+        ],
+        "placements": [
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "pilot.persistence_probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "pilot.probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.customers",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.order_items",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-2",
+            "table": "shop.order_statuses",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.orders",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-2",
+            "table": "shop.product_categories",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.products",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.request_outcomes",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.stores",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "pilot.persistence_probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "pilot.probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "shop.customers",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "shop.order_items",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-3",
+            "table": "shop.order_statuses",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "shop.orders",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-3",
+            "table": "shop.product_categories",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "shop.products",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "shop.request_outcomes",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-3",
+            "table": "shop.stores",
+            "shard_count": 8
+          }
+        ]
+      }
+    }
+  ],
+  "orders": [
+    {
+      "store_id": 1,
+      "order_id": "c9a83c3d-2a62-4ac2-a88e-430a27dbfe5a",
+      "customer_id": 1,
+      "customer_name": "Покупатель 01 · магазин 01",
+      "status": "new",
+      "created_at": "2026-10-23T11:51:10.190072+00:00",
+      "items": [
+        {
+          "line_no": 1,
+          "product_id": 1,
+          "title": "Essence Mascara Lash Princess",
+          "quantity": 1,
+          "unit_price": "9.99",
+          "line_total": "9.99"
+        }
+      ],
+      "total": "9.99"
+    },
+    {
+      "store_id": 2,
+      "order_id": "71b8738b-bc4e-4358-a969-28b4d8232e53",
+      "customer_id": 1,
+      "customer_name": "Покупатель 01 · магазин 02",
+      "status": "new",
+      "created_at": "2026-10-23T11:52:23.652719+00:00",
+      "items": [
+        {
+          "line_no": 1,
+          "product_id": 1,
+          "title": "Essence Mascara Lash Princess",
+          "quantity": 1,
+          "unit_price": "9.99",
+          "line_total": "9.99"
+        }
+      ],
+      "total": "9.99"
+    },
+    {
+      "store_id": 1,
+      "order_id": "736fae90-e99e-46db-97f7-3a5a50c1c947",
+      "customer_id": 1,
+      "customer_name": "Покупатель 01 · магазин 01",
+      "status": "new",
+      "created_at": "2026-10-23T11:52:15.167731+00:00",
+      "items": [
+        {
+          "line_no": 1,
+          "product_id": 1,
+          "title": "Essence Mascara Lash Princess",
+          "quantity": 1,
+          "unit_price": "9.99",
+          "line_total": "9.99"
+        }
+      ],
+      "total": "9.99"
+    },
+    {
+      "store_id": 3,
+      "order_id": "9a19b05f-bee7-43c5-829d-127386426ec9",
+      "customer_id": 1,
+      "customer_name": "Покупатель 01 · магазин 03",
+      "status": "new",
+      "created_at": "2026-10-23T11:52:18.987651+00:00",
+      "items": [
+        {
+          "line_no": 1,
+          "product_id": 1,
+          "title": "Essence Mascara Lash Princess",
+          "quantity": 1,
+          "unit_price": "9.99",
+          "line_total": "9.99"
+        }
+      ],
+      "total": "9.99"
+    },
+    {
+      "store_id": 5,
+      "order_id": "a83125f6-a594-40fd-9e32-b9f48f4692ef",
+      "customer_id": 1,
+      "customer_name": "Покупатель 01 · магазин 05",
+      "status": "new",
+      "created_at": "2026-10-23T11:52:20.691063+00:00",
+      "items": [
+        {
+          "line_no": 1,
+          "product_id": 1,
+          "title": "Essence Mascara Lash Princess",
+          "quantity": 1,
+          "unit_price": "9.99",
+          "line_total": "9.99"
+        }
+      ],
+      "total": "9.99"
+    },
+    {
+      "store_id": 6,
+      "order_id": "dcb12094-4296-40ac-b808-955999e73a74",
+      "customer_id": 1,
+      "customer_name": "Покупатель 01 · магазин 06",
+      "status": "new",
+      "created_at": "2026-10-23T11:52:25.046858+00:00",
+      "items": [
+        {
+          "line_no": 1,
+          "product_id": 1,
+          "title": "Essence Mascara Lash Princess",
+          "quantity": 1,
+          "unit_price": "9.99",
+          "line_total": "9.99"
+        }
+      ],
+      "total": "9.99"
+    },
+    {
+      "store_id": 1,
+      "order_id": "9d047273-afbc-473b-a519-b901841abd02",
+      "customer_id": 1,
+      "customer_name": "Покупатель 01 · магазин 01",
+      "status": "new",
+      "created_at": "2026-10-23T11:58:40.537667+00:00",
+      "items": [
+        {
+          "line_no": 1,
+          "product_id": 1,
+          "title": "Essence Mascara Lash Princess",
+          "quantity": 1,
+          "unit_price": "9.99",
+          "line_total": "9.99"
+        }
+      ],
+      "total": "9.99"
+    },
+    {
+      "store_id": 2,
+      "order_id": "d9f163de-d155-4e3e-ad28-fdbff26c72a5",
+      "customer_id": 1,
+      "customer_name": "Покупатель 01 · магазин 02",
+      "status": "new",
+      "created_at": "2026-10-23T11:58:27.148476+00:00",
+      "items": [
+        {
+          "line_no": 1,
+          "product_id": 1,
+          "title": "Essence Mascara Lash Princess",
+          "quantity": 1,
+          "unit_price": "9.99",
+          "line_total": "9.99"
+        }
+      ],
+      "total": "9.99"
+    }
+  ],
+  "probes": [
+    {
+      "path": "/api/stores/2/products",
+      "status": 503,
+      "started_at": "2026-10-23T11:58:32.319744+00:00",
+      "duration_seconds": 0.2212057920114603
+    },
+    {
+      "path": "/api/health",
+      "status": 200,
+      "started_at": "2026-10-23T11:58:32.317649+00:00",
+      "duration_seconds": 0.30736295800306834
+    },
+    {
+      "path": "/api/analytics",
+      "status": 503,
+      "started_at": "2026-10-23T11:58:32.326097+00:00",
+      "duration_seconds": 0.32558879198040813
+    },
+    {
+      "path": "/api/stores/1/products",
+      "status": 200,
+      "started_at": "2026-10-23T11:58:32.321335+00:00",
+      "duration_seconds": 0.4059387089801021
+    }
+  ],
+  "transient_reads": [
+    {
+      "path": "/api/stores/6/products?limit=1",
+      "status": 503,
+      "at": "2026-10-23T11:52:08.287360+00:00"
+    }
+  ],
+  "success": true,
+  "continuation_started_at": "2026-10-23T11:56:36.703716+00:00",
+  "prior_attempt": "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-integrated/evidence/integrated-20261023T114921Z/report.json",
+  "prior_error": "POST /api/stores/4/requests: HTTP 503 {\"error\":{\"code\":\"database_unavailable\",\"message\":\"Эта операция с данными временно недоступна. Другие магазины могут работать.\"}}",
+  "http_correlations": [
+    {
+      "id": "f104458c-ba46-48bb-a4e8-45e9b1307814",
+      "method": "GET",
+      "path": "/api/stores/1/requests/c9a83c3d-2a62-4ac2-a88e-430a27dbfe5a",
+      "status": 200
+    },
+    {
+      "id": "f1b5cafb-74f4-46e0-9cf9-7de266cc192f",
+      "method": "GET",
+      "path": "/api/stores/2/requests/71b8738b-bc4e-4358-a969-28b4d8232e53",
+      "status": 200
+    },
+    {
+      "id": "942e3bca-fd2e-42c2-a8b3-7b2e17c6e170",
+      "method": "GET",
+      "path": "/api/stores/2/orders/71b8738b-bc4e-4358-a969-28b4d8232e53",
+      "status": 200
+    },
+    {
+      "id": "98c8377b-ea88-471a-88cb-7408f369eec1",
+      "method": "GET",
+      "path": "/api/stores/1/requests/736fae90-e99e-46db-97f7-3a5a50c1c947",
+      "status": 200
+    },
+    {
+      "id": "16761f59-edb0-42fc-b8f4-33dd0977c8c4",
+      "method": "GET",
+      "path": "/api/stores/1/orders/736fae90-e99e-46db-97f7-3a5a50c1c947",
+      "status": 200
+    },
+    {
+      "id": "4b53f87d-07d0-4eeb-9b87-78f7cfdb84da",
+      "method": "GET",
+      "path": "/api/stores/3/requests/9a19b05f-bee7-43c5-829d-127386426ec9",
+      "status": 200
+    },
+    {
+      "id": "64efee99-b851-4464-9134-2b561352aa8b",
+      "method": "GET",
+      "path": "/api/stores/3/orders/9a19b05f-bee7-43c5-829d-127386426ec9",
+      "status": 200
+    },
+    {
+      "id": "16258cba-c0c3-4c03-b2f2-a932bd0ff269",
+      "method": "GET",
+      "path": "/api/stores/5/requests/a83125f6-a594-40fd-9e32-b9f48f4692ef",
+      "status": 200
+    },
+    {
+      "id": "d04fcdf8-4777-41b1-b385-a3d7719f85f5",
+      "method": "GET",
+      "path": "/api/stores/5/orders/a83125f6-a594-40fd-9e32-b9f48f4692ef",
+      "status": 200
+    },
+    {
+      "id": "9b95ff33-f437-4f84-ae3c-a3d468bc45eb",
+      "method": "GET",
+      "path": "/api/stores/6/requests/dcb12094-4296-40ac-b808-955999e73a74",
+      "status": 200
+    },
+    {
+      "id": "1ef44c23-bdfd-4e7f-bd99-da8f8a9b4c7a",
+      "method": "GET",
+      "path": "/api/stores/6/orders/dcb12094-4296-40ac-b808-955999e73a74",
+      "status": 200
+    },
+    {
+      "id": "f0a88910-d377-4e54-a9ab-b8c03cb0567d",
+      "method": "GET",
+      "path": "/api/cluster",
+      "status": 200
+    },
+    {
+      "id": "15af7959-d26f-4f93-826a-cc13c6e57e64",
+      "method": "POST",
+      "path": "/api/cluster/operations",
+      "status": 202
+    },
+    {
+      "id": "67fdd25d-58f6-4845-bcf5-dc13cafdf1e4",
+      "method": "POST",
+      "path": "/api/cluster/operations",
+      "status": 202
+    },
+    {
+      "id": "9b60f77b-0963-4b84-8f84-2660e09958c6",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "0e9e4ca6-6fbe-4c45-a2ce-8be8889280c3",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "f7f9b335-b278-43d1-a293-7e04d476c927",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "ea270e81-b214-44f6-aec0-07a1adb604bf",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "ac16fc11-ab98-4db8-8684-5b6e967a3315",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "ed1c921a-d6ef-444d-84ad-e969cc23f8ca",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "2a38b345-ac5b-4b47-8e92-55215a973a86",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "e41fdf9a-8150-4111-af80-9274e377d723",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "c213642d-82d4-4167-a3f9-02f555fa5995",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "7cf03600-01d8-443b-8896-d1ebfa28c539",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "c706ee15-de41-43bd-9b3c-db5aba36872a",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "d2d2a9b3-a738-4eef-8321-263df9602525",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "fd9f112e-ec20-4efe-9f5e-06e7b1025669",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "1e0945b3-3d6d-4771-876d-377f34d04200",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "805998c1-1784-4dc3-a0a9-10846173abbd",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "cd05b20f-5873-4fbb-8ab5-bd7fc0167495",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "e4ba75ea-d679-49de-832d-796f6bdbcb2a",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "1697d6e3-1f68-4bcc-8cba-4817479149fc",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "250e652a-01fe-4ff4-bfb6-13e98221e647",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "7eb4d482-b3a4-41d2-bc72-d3bb55bf47bb",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "86ad33a4-974a-451a-b415-3427be481c28",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "0fd09cbd-5683-4f10-837e-d7d963c66294",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "cf42182c-95b8-40ae-a2c5-66609ec37839",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "0721371d-996a-4cca-afcc-d4f106ef23ac",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "1057351b-bdaf-4fe0-872a-0449fde979b6",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "f63bf5ce-c68f-4437-a54c-ddab3184efa8",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "5a62b1b3-2889-47b0-924e-aa20ca55ab4a",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "52568be1-9623-4048-b471-8fdb90bcddd3",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "8d16abc4-b622-41de-963f-675ae17dcc8b",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "7981b3f5-2567-4356-b307-929b65895abf",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "ca47cd8d-58b8-4008-add4-ba54ed984444",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "ad3a21b3-a632-44e0-8027-ba77f2eed643",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "28f500a4-8175-4d17-bdfb-e6bafe4415c2",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "eb6aeb4a-bb87-45d6-8660-5e7d2a4ad2dc",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "a01fa3aa-744b-40df-b922-c52ccb8732a5",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "dfb25c89-fdee-44cd-a5f8-dccaca4eba83",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "028da347-8236-4a3e-accf-22b24dfea5af",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "4a7cdd81-326a-4f98-b50a-366cd6657625",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "afe7febe-94ef-493b-8e0b-e0a157fb016f",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "ccbf0b8f-8b31-4751-8b2e-747015aa219b",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "c53634e7-70fb-48fc-bcc3-5f92b9d3c8fc",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "8583fc01-881f-4d6e-b998-b96ca3d417d9",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "5504c83e-6f14-4fec-a0d2-123c28ed6868",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "52f429ba-c1cd-46db-9c51-dbf1510934a4",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "a3a1e250-e873-4104-abfb-5eca78cf3f69",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "601c1783-9e0d-4db7-b5f6-1c1733dcc8ca",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "cd7acd93-7a20-4ed5-9cab-d67bb5ea117c",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "a48dfa88-492c-46e9-aa1d-02ed594be8f3",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "28433cce-3d9e-4f99-9093-e687913eb408",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "a207a1d1-e265-4afd-bef1-db369031ab64",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "f00a065a-b160-4868-bb5f-ab0c9c341707",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "da1db5cc-dfef-4fd9-af44-e50833a225d1",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "cb0ada63-58bf-49a2-a1a5-d20ee26f8382",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "0e42c1a3-05f4-4a0e-b362-3d28b93d245f",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "42ea9031-ee48-41d8-abe0-9579ac539654",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "656a8eee-eeb2-4024-b629-4efc1a300f37",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "5201b962-9181-44b9-a722-5d09092f1633",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "95f38cc4-9f0d-4354-97b0-3d3ed3e273ff",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "91b5e790-d60b-455a-bee9-ee9c09ed30a5",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "9a6434cd-b2c2-4a8d-ae8a-f14b8104fbd6",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "01f701e2-6b1e-44a7-8704-fe317f9f2098",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "f97ced47-d0ff-4ae7-9f74-1edfe56c8fb6",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "c1acae89-b2c4-4868-a981-8b7ed167b8ac",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "89724102-5fe2-4f1d-babc-b5a03f546d4a",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "8fccb661-4a1d-4d8c-afcd-a0706f603aca",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "bfe3a96a-3ebb-4f79-8d7c-f8bcf51f7408",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "94eefe64-02d0-4d23-a04d-6cf67a43c758",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "36b45e75-1817-4dd7-a43d-10f2b515f3c1",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "f13a9d4d-d2b1-4e50-a907-77fd00f3dc4a",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "212f94e6-da77-4f61-9766-d9bd7c9f9296",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "a71b3e1d-4111-4293-ac10-cf21e7f9fc92",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "9eedfcd1-9e0d-4a8e-b08f-f9bf0dd3e971",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "8cee1166-e8a5-48d4-b645-43383902bb7d",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "c8ab03b6-5520-4ca6-aade-633fca5932a7",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "c5a75957-3693-442d-af1f-3fcf8a9e9c69",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "d8e091f2-32e3-47cf-bf9e-a0b098dc29ec",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "c9cd646a-ba09-4dc4-bc7d-af91f3dc8520",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "270b0682-dff8-4aa6-b8d5-d71cbfd31a75",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "3c7be802-14bd-486a-ab17-44a1c3b1dd62",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "f0a32647-cf20-4a6e-aea8-89c9d380b7f4",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "84a1a25f-9db2-404e-8fda-8b68aebb8d25",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "9ace4b1a-7168-4544-9b58-c4d40847caa1",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "78f0a920-f226-40f5-a46a-5f8df004b2bf",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "4e1c07cd-b541-4ca8-9f43-76111d4d5011",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "b4ba2ad6-1bac-48cc-af61-37e2038f5935",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "ad8d0c70-f9f3-411f-80cd-eaa77d542406",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "66c03eb5-7d75-496f-90e2-2a59f9aa4a2d",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "c77545fc-9b9f-43a0-a190-21b79c4b0396",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "c4d14796-a69f-4d26-bf9e-73df80d6d6d5",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "28217997-8ad9-4454-8d46-1be2bb2844e6",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "c151a6ae-9d05-41b7-9264-905614f608d8",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "da063185-11de-441c-b32d-7c790945913b",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "32dd46fd-2ed9-4c8e-81d7-b3063d98114f",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "c51a51df-9886-406a-b328-3e97707be064",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "d5232b4a-2490-4dd7-ac02-1da69e274407",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "4ee8cce4-39cd-44e9-acd3-e5d6dd4f3560",
+      "method": "GET",
+      "path": "/api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+      "status": 200
+    },
+    {
+      "id": "3d35ca3a-ac48-4b34-a258-288f40f01a4b",
+      "method": "POST",
+      "path": "/api/cluster/operations",
+      "status": 202
+    },
+    {
+      "id": "fc73cc48-261a-4cb4-a5b6-098064f6a435",
+      "method": "POST",
+      "path": "/api/cluster/operations",
+      "status": 202
+    },
+    {
+      "id": "6542c953-b142-4d35-a169-638739a9c877",
+      "method": "GET",
+      "path": "/api/cluster/operations/093a1896-9238-4daa-8368-34b0be9341b2",
+      "status": 200
+    },
+    {
+      "id": "4010c345-a994-414a-bf20-c7741e78842d",
+      "method": "GET",
+      "path": "/api/cluster/operations/093a1896-9238-4daa-8368-34b0be9341b2",
+      "status": 200
+    },
+    {
+      "id": "250fb378-13a5-4a14-a8de-e8f9a84cf684",
+      "method": "GET",
+      "path": "/api/cluster/operations/093a1896-9238-4daa-8368-34b0be9341b2",
+      "status": 200
+    },
+    {
+      "id": "2d528df2-cf6e-483f-9081-96b40ddcd639",
+      "method": "GET",
+      "path": "/api/cluster/operations/093a1896-9238-4daa-8368-34b0be9341b2",
+      "status": 200
+    },
+    {
+      "id": "b61dfc5e-0502-43a0-a049-edea9a2b928d",
+      "method": "POST",
+      "path": "/api/cluster/operations",
+      "status": 202
+    },
+    {
+      "id": "e447a630-4b96-4375-ba07-651b3c020dbf",
+      "method": "POST",
+      "path": "/api/cluster/operations",
+      "status": 202
+    },
+    {
+      "id": "174f27b4-431d-418e-a3ee-7501c868498a",
+      "method": "GET",
+      "path": "/api/cluster/operations/5e74bda0-a98d-4fbd-8ee2-54be658b6929",
+      "status": 200
+    },
+    {
+      "id": "f9a07083-410b-45f8-b00b-c242f8d13b83",
+      "method": "GET",
+      "path": "/api/cluster/operations/5e74bda0-a98d-4fbd-8ee2-54be658b6929",
+      "status": 200
+    },
+    {
+      "id": "a6a6b0da-0211-470d-835a-9126e3157466",
+      "method": "GET",
+      "path": "/api/cluster/operations/5e74bda0-a98d-4fbd-8ee2-54be658b6929",
+      "status": 200
+    },
+    {
+      "id": "3b12582d-1f7d-4457-89e9-fec68579165c",
+      "method": "GET",
+      "path": "/api/cluster/operations/5e74bda0-a98d-4fbd-8ee2-54be658b6929",
+      "status": 200
+    },
+    {
+      "id": "c080ce2e-2ea2-482e-a7da-ec54d7dbc40f",
+      "method": "GET",
+      "path": "/api/cluster/operations/5e74bda0-a98d-4fbd-8ee2-54be658b6929",
+      "status": 200
+    },
+    {
+      "id": "1f15dd32-8bfc-455f-9a2b-4389e4eb4d94",
+      "method": "GET",
+      "path": "/api/cluster/operations/5e74bda0-a98d-4fbd-8ee2-54be658b6929",
+      "status": 200
+    },
+    {
+      "id": "0f3ab748-2f10-4d7b-9d57-c60ad7077682",
+      "method": "GET",
+      "path": "/api/cluster/operations/5e74bda0-a98d-4fbd-8ee2-54be658b6929",
+      "status": 200
+    },
+    {
+      "id": "719bcb12-4efd-40a9-b02d-39c24de25647",
+      "method": "GET",
+      "path": "/api/cluster/operations/5e74bda0-a98d-4fbd-8ee2-54be658b6929",
+      "status": 200
+    },
+    {
+      "id": "8974d184-529a-4059-a905-e1dca4ed4151",
+      "method": "GET",
+      "path": "/api/cluster/operations/5e74bda0-a98d-4fbd-8ee2-54be658b6929",
+      "status": 200
+    },
+    {
+      "id": "e57b6936-1502-4f05-8804-b027d57ea0f0",
+      "method": "GET",
+      "path": "/api/cluster/operations/5e74bda0-a98d-4fbd-8ee2-54be658b6929",
+      "status": 200
+    },
+    {
+      "id": "a3241090-888b-4a7c-a635-9d0f8135cacc",
+      "method": "GET",
+      "path": "/api/cluster/operations/5e74bda0-a98d-4fbd-8ee2-54be658b6929",
+      "status": 200
+    },
+    {
+      "id": "b35972fc-a2fe-4ffa-82ba-e54f72c2f3b3",
+      "method": "GET",
+      "path": "/api/cluster",
+      "status": 200
+    },
+    {
+      "id": "c2993136-bf8f-4ff5-bd8b-d1ee119c01de",
+      "method": "GET",
+      "path": "/api/stores/2/customers",
+      "status": 200
+    },
+    {
+      "id": "e3d5762b-7d96-459d-affc-4e21e8a5bd99",
+      "method": "GET",
+      "path": "/api/stores/2/customers",
+      "status": 200
+    },
+    {
+      "id": "e52b6ad7-1b2f-45c3-8cdc-f9cf1bec7774",
+      "method": "GET",
+      "path": "/api/stores/2/customers",
+      "status": 200
+    },
+    {
+      "id": "b48ae8d5-bbbd-4c35-a0a1-a98913c500b9",
+      "method": "GET",
+      "path": "/api/stores/2/customers",
+      "status": 200
+    },
+    {
+      "id": "ddd8f003-0066-4bca-89b8-0fcb89ea188f",
+      "method": "GET",
+      "path": "/api/stores/2/customers",
+      "status": 200
+    },
+    {
+      "id": "1dec5936-5d89-4193-9ae1-85c2d32cfdd3",
+      "method": "GET",
+      "path": "/api/stores/2/customers",
+      "status": 200
+    },
+    {
+      "id": "258101b1-a23a-422f-bb19-1a9adbc12e95",
+      "method": "GET",
+      "path": "/api/stores/2/products?limit=1",
+      "status": 200
+    },
+    {
+      "id": "d082760a-5591-494e-808c-6c6102dc71cf",
+      "method": "GET",
+      "path": "/api/stores/2/products?limit=1",
+      "status": 200
+    },
+    {
+      "id": "79cb8156-fef3-40f7-be1b-29aa9ffa8b6c",
+      "method": "GET",
+      "path": "/api/stores/2/products?limit=1",
+      "status": 200
+    },
+    {
+      "id": "04a4e90f-a167-46f9-b357-438d6033d460",
+      "method": "GET",
+      "path": "/api/stores/2/products?limit=1",
+      "status": 200
+    },
+    {
+      "id": "d98e43cc-2dc0-46e1-bac5-05292d91d1ba",
+      "method": "GET",
+      "path": "/api/stores/2/products?limit=1",
+      "status": 200
+    },
+    {
+      "id": "909bf6ab-00eb-4ee0-b801-825da5071828",
+      "method": "GET",
+      "path": "/api/stores/2/products?limit=1",
+      "status": 200
+    },
+    {
+      "id": "1144bfa5-f80a-4bdc-90ec-753925013861",
+      "method": "GET",
+      "path": "/api/stores/2/requests",
+      "status": 200
+    },
+    {
+      "id": "2c79e43e-1fc6-40ff-93d6-9d9ae10fd974",
+      "method": "POST",
+      "path": "/api/stores/2/requests/999821cc-ea01-4dbe-a36e-0a2efd2d898a/cancel",
+      "status": 202
+    },
+    {
+      "id": "ed000b13-984d-4b45-ab0e-ebc07e4c14f5",
+      "method": "GET",
+      "path": "/api/stores/1/customers",
+      "status": 200
+    },
+    {
+      "id": "323f1352-66e7-4d10-a274-0540915acc9e",
+      "method": "GET",
+      "path": "/api/stores/1/products?limit=1",
+      "status": 200
+    },
+    {
+      "id": "6b7d1a5e-67df-4552-952d-a5adb65b06ae",
+      "method": "GET",
+      "path": "/api/stores/1/requests/9d047273-afbc-473b-a519-b901841abd02",
+      "status": 200
+    },
+    {
+      "id": "a1e0a775-d5d4-4c48-9a19-b33539e3d205",
+      "method": "GET",
+      "path": "/api/stores/1/requests/9d047273-afbc-473b-a519-b901841abd02",
+      "status": 200
+    },
+    {
+      "id": "ca01c7a0-ab24-4be5-b302-91aa5306b368",
+      "method": "GET",
+      "path": "/api/stores/1/requests/9d047273-afbc-473b-a519-b901841abd02",
+      "status": 200
+    },
+    {
+      "id": "089dd4b9-82ff-453b-ad93-2ee19fdb271c",
+      "method": "GET",
+      "path": "/api/stores/1/requests/9d047273-afbc-473b-a519-b901841abd02",
+      "status": 200
+    },
+    {
+      "id": "6cc0d455-e40e-4d07-8f2f-32af608faf71",
+      "method": "GET",
+      "path": "/api/stores/1/requests/9d047273-afbc-473b-a519-b901841abd02",
+      "status": 200
+    },
+    {
+      "id": "eea3ec69-7991-468b-9efa-1956ca77f12a",
+      "method": "GET",
+      "path": "/api/stores/1/requests/9d047273-afbc-473b-a519-b901841abd02",
+      "status": 200
+    },
+    {
+      "id": "5ad897fd-d0ca-400d-8224-b14fe6bb5755",
+      "method": "GET",
+      "path": "/api/stores/1/orders/9d047273-afbc-473b-a519-b901841abd02",
+      "status": 200
+    },
+    {
+      "id": "54958b89-3b1a-4bcc-a9ff-341b8d0b6ea7",
+      "method": "GET",
+      "path": "/api/workers",
+      "status": 200
+    },
+    {
+      "id": "737bdfa4-fe3f-4dff-b27d-95e88660045d",
+      "method": "GET",
+      "path": "/api/workers",
+      "status": 200
+    },
+    {
+      "id": "3e393337-ae31-49b4-9448-7d49adb0ab4d",
+      "method": "GET",
+      "path": "/api/workers",
+      "status": 200
+    },
+    {
+      "id": "3b4ff0aa-c784-4bc1-91f3-5874b0bd4d37",
+      "method": "GET",
+      "path": "/api/workers",
+      "status": 200
+    },
+    {
+      "id": "66d2d654-3674-4a49-a365-4a1e8e1e9812",
+      "method": "GET",
+      "path": "/api/stores/2/requests/29ce9853-e37d-4b84-ab61-3acb2ee28e43",
+      "status": 200
+    },
+    {
+      "id": "f3ca9e4b-d11f-4d16-a90c-4e2249358e1a",
+      "method": "GET",
+      "path": "/api/stores/2/requests/0c1790dc-555b-4818-b3e4-4d0690d7e240",
+      "status": 200
+    },
+    {
+      "id": "3eafb7bd-5dc6-4f79-aada-519f16658d95",
+      "method": "GET",
+      "path": "/api/stores/2/requests/48f09b1c-b5ed-478a-8506-5a5eb6935884",
+      "status": 200
+    },
+    {
+      "id": "729a6981-2ca9-4f88-a2b7-e8ffe61a42b8",
+      "method": "GET",
+      "path": "/api/stores/2/requests/999821cc-ea01-4dbe-a36e-0a2efd2d898a",
+      "status": 200
+    },
+    {
+      "id": "553a9ee0-1c9e-46a3-9dc1-2aab0b33b505",
+      "method": "GET",
+      "path": "/api/stores/2/requests/d9f163de-d155-4e3e-ad28-fdbff26c72a5",
+      "status": 200
+    },
+    {
+      "id": "fbe3650c-b637-4d02-99e7-018d8cef699b",
+      "method": "GET",
+      "path": "/api/stores/2/orders/d9f163de-d155-4e3e-ad28-fdbff26c72a5",
+      "status": 200
+    },
+    {
+      "id": "6977c583-cad7-4825-a996-29acb1132703",
+      "method": "GET",
+      "path": "/api/stores/2/requests/af899f29-8ce7-4fed-80bf-d284e05e4b73",
+      "status": 200
+    }
+  ],
+  "topology_after_move": {
+    "nodes": [
+      {
+        "host": "worker-1",
+        "registered": false,
+        "active": false,
+        "should_have_shards": false,
+        "running": false,
+        "healthy": false,
+        "distributed_shards": 0,
+        "reference_shards": 0
+      },
+      {
+        "host": "worker-2",
+        "registered": true,
+        "active": true,
+        "should_have_shards": true,
+        "running": true,
+        "healthy": true,
+        "distributed_shards": 64,
+        "reference_shards": 2
+      },
+      {
+        "host": "worker-3",
+        "registered": true,
+        "active": true,
+        "should_have_shards": true,
+        "running": true,
+        "healthy": true,
+        "distributed_shards": 64,
+        "reference_shards": 2
+      }
+    ],
+    "placements": [
+      {
+        "node": "worker-2",
+        "table": "pilot.persistence_probe",
+        "kind": "distributed",
+        "shard_count": 8
+      },
+      {
+        "node": "worker-2",
+        "table": "pilot.probe",
+        "kind": "distributed",
+        "shard_count": 8
+      },
+      {
+        "node": "worker-2",
+        "table": "shop.customers",
+        "kind": "distributed",
+        "shard_count": 8
+      },
+      {
+        "node": "worker-2",
+        "table": "shop.order_items",
+        "kind": "distributed",
+        "shard_count": 8
+      },
+      {
+        "node": "worker-2",
+        "table": "shop.order_statuses",
+        "kind": "reference",
+        "shard_count": 1
+      },
+      {
+        "node": "worker-2",
+        "table": "shop.orders",
+        "kind": "distributed",
+        "shard_count": 8
+      },
+      {
+        "node": "worker-2",
+        "table": "shop.product_categories",
+        "kind": "reference",
+        "shard_count": 1
+      },
+      {
+        "node": "worker-2",
+        "table": "shop.products",
+        "kind": "distributed",
+        "shard_count": 8
+      },
+      {
+        "node": "worker-2",
+        "table": "shop.request_outcomes",
+        "kind": "distributed",
+        "shard_count": 8
+      },
+      {
+        "node": "worker-2",
+        "table": "shop.stores",
+        "kind": "distributed",
+        "shard_count": 8
+      },
+      {
+        "node": "worker-3",
+        "table": "pilot.persistence_probe",
+        "kind": "distributed",
+        "shard_count": 8
+      },
+      {
+        "node": "worker-3",
+        "table": "pilot.probe",
+        "kind": "distributed",
+        "shard_count": 8
+      },
+      {
+        "node": "worker-3",
+        "table": "shop.customers",
+        "kind": "distributed",
+        "shard_count": 8
+      },
+      {
+        "node": "worker-3",
+        "table": "shop.order_items",
+        "kind": "distributed",
+        "shard_count": 8
+      },
+      {
+        "node": "worker-3",
+        "table": "shop.order_statuses",
+        "kind": "reference",
+        "shard_count": 1
+      },
+      {
+        "node": "worker-3",
+        "table": "shop.orders",
+        "kind": "distributed",
+        "shard_count": 8
+      },
+      {
+        "node": "worker-3",
+        "table": "shop.product_categories",
+        "kind": "reference",
+        "shard_count": 1
+      },
+      {
+        "node": "worker-3",
+        "table": "shop.products",
+        "kind": "distributed",
+        "shard_count": 8
+      },
+      {
+        "node": "worker-3",
+        "table": "shop.request_outcomes",
+        "kind": "distributed",
+        "shard_count": 8
+      },
+      {
+        "node": "worker-3",
+        "table": "shop.stores",
+        "kind": "distributed",
+        "shard_count": 8
+      }
+    ],
+    "operations": [
+      {
+        "id": "5e74bda0-a98d-4fbd-8ee2-54be658b6929",
+        "idempotency_key": "af2ca7d3-0139-412e-b6ad-013e88261b04",
+        "action": "stop",
+        "node": "worker-1",
+        "status": "succeeded",
+        "stage": "finished",
+        "job_id": null,
+        "error": null,
+        "created_at": "2026-10-23T11:58:08.948935+00:00",
+        "updated_at": "2026-10-23T11:58:16.273044+00:00",
+        "events": [
+          {
+            "time": "2026-10-23T11:58:09.507629+00:00",
+            "message": "Начальное размещение сохранено; порядок действий проверен."
+          },
+          {
+            "time": "2026-10-23T11:58:09.521544+00:00",
+            "message": "Останавливаем исключённый контейнер; его том сохраняется."
+          },
+          {
+            "time": "2026-10-23T11:58:16.273044+00:00",
+            "message": "Операция завершена; итоговое размещение сохранено."
+          }
+        ],
+        "before_state": {
+          "nodes": [
+            {
+              "host": "worker-2",
+              "active": true,
+              "nodeid": 3,
+              "groupid": 2,
+              "should_have_shards": true
+            },
+            {
+              "host": "worker-3",
+              "active": true,
+              "nodeid": 4,
+              "groupid": 3,
+              "should_have_shards": true
+            }
+          ],
+          "placements": [
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "pilot.persistence_probe",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "pilot.probe",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.customers",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.order_items",
+              "shard_count": 8
+            },
+            {
+              "kind": "reference",
+              "node": "worker-2",
+              "table": "shop.order_statuses",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.orders",
+              "shard_count": 8
+            },
+            {
+              "kind": "reference",
+              "node": "worker-2",
+              "table": "shop.product_categories",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.products",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.request_outcomes",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.stores",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "pilot.persistence_probe",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "pilot.probe",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "shop.customers",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "shop.order_items",
+              "shard_count": 8
+            },
+            {
+              "kind": "reference",
+              "node": "worker-3",
+              "table": "shop.order_statuses",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "shop.orders",
+              "shard_count": 8
+            },
+            {
+              "kind": "reference",
+              "node": "worker-3",
+              "table": "shop.product_categories",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "shop.products",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "shop.request_outcomes",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "shop.stores",
+              "shard_count": 8
+            }
+          ]
+        },
+        "after_state": {
+          "nodes": [
+            {
+              "host": "worker-2",
+              "active": true,
+              "nodeid": 3,
+              "groupid": 2,
+              "should_have_shards": true
+            },
+            {
+              "host": "worker-3",
+              "active": true,
+              "nodeid": 4,
+              "groupid": 3,
+              "should_have_shards": true
+            }
+          ],
+          "placements": [
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "pilot.persistence_probe",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "pilot.probe",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.customers",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.order_items",
+              "shard_count": 8
+            },
+            {
+              "kind": "reference",
+              "node": "worker-2",
+              "table": "shop.order_statuses",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.orders",
+              "shard_count": 8
+            },
+            {
+              "kind": "reference",
+              "node": "worker-2",
+              "table": "shop.product_categories",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.products",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.request_outcomes",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.stores",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "pilot.persistence_probe",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "pilot.probe",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "shop.customers",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "shop.order_items",
+              "shard_count": 8
+            },
+            {
+              "kind": "reference",
+              "node": "worker-3",
+              "table": "shop.order_statuses",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "shop.orders",
+              "shard_count": 8
+            },
+            {
+              "kind": "reference",
+              "node": "worker-3",
+              "table": "shop.product_categories",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "shop.products",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "shop.request_outcomes",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "shop.stores",
+              "shard_count": 8
+            }
+          ]
+        }
+      },
+      {
+        "id": "093a1896-9238-4daa-8368-34b0be9341b2",
+        "idempotency_key": "27010d5e-982f-4bb5-ac14-640d690b3112",
+        "action": "remove",
+        "node": "worker-1",
+        "status": "succeeded",
+        "stage": "finished",
+        "job_id": null,
+        "error": null,
+        "created_at": "2026-10-23T11:58:05.639888+00:00",
+        "updated_at": "2026-10-23T11:58:07.789646+00:00",
+        "events": [
+          {
+            "time": "2026-10-23T11:58:05.956270+00:00",
+            "message": "Начальное размещение сохранено; порядок действий проверен."
+          },
+          {
+            "time": "2026-10-23T11:58:06.538308+00:00",
+            "message": "Ждём завершения очистки прежних копий шардов перед исключением узла."
+          },
+          {
+            "time": "2026-10-23T11:58:07.789646+00:00",
+            "message": "Операция завершена; итоговое размещение сохранено."
+          }
+        ],
+        "before_state": {
+          "nodes": [
+            {
+              "host": "worker-1",
+              "active": true,
+              "nodeid": 2,
+              "groupid": 1,
+              "should_have_shards": false
+            },
+            {
+              "host": "worker-2",
+              "active": true,
+              "nodeid": 3,
+              "groupid": 2,
+              "should_have_shards": true
+            },
+            {
+              "host": "worker-3",
+              "active": true,
+              "nodeid": 4,
+              "groupid": 3,
+              "should_have_shards": true
+            }
+          ],
+          "placements": [
+            {
+              "kind": "reference",
+              "node": "worker-1",
+              "table": "shop.order_statuses",
+              "shard_count": 1
+            },
+            {
+              "kind": "reference",
+              "node": "worker-1",
+              "table": "shop.product_categories",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "pilot.persistence_probe",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "pilot.probe",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.customers",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.order_items",
+              "shard_count": 8
+            },
+            {
+              "kind": "reference",
+              "node": "worker-2",
+              "table": "shop.order_statuses",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.orders",
+              "shard_count": 8
+            },
+            {
+              "kind": "reference",
+              "node": "worker-2",
+              "table": "shop.product_categories",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.products",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.request_outcomes",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.stores",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "pilot.persistence_probe",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "pilot.probe",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "shop.customers",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "shop.order_items",
+              "shard_count": 8
+            },
+            {
+              "kind": "reference",
+              "node": "worker-3",
+              "table": "shop.order_statuses",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "shop.orders",
+              "shard_count": 8
+            },
+            {
+              "kind": "reference",
+              "node": "worker-3",
+              "table": "shop.product_categories",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "shop.products",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "shop.request_outcomes",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "shop.stores",
+              "shard_count": 8
+            }
+          ]
+        },
+        "after_state": {
+          "nodes": [
+            {
+              "host": "worker-2",
+              "active": true,
+              "nodeid": 3,
+              "groupid": 2,
+              "should_have_shards": true
+            },
+            {
+              "host": "worker-3",
+              "active": true,
+              "nodeid": 4,
+              "groupid": 3,
+              "should_have_shards": true
+            }
+          ],
+          "placements": [
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "pilot.persistence_probe",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "pilot.probe",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.customers",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.order_items",
+              "shard_count": 8
+            },
+            {
+              "kind": "reference",
+              "node": "worker-2",
+              "table": "shop.order_statuses",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.orders",
+              "shard_count": 8
+            },
+            {
+              "kind": "reference",
+              "node": "worker-2",
+              "table": "shop.product_categories",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.products",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.request_outcomes",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.stores",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "pilot.persistence_probe",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "pilot.probe",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "shop.customers",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "shop.order_items",
+              "shard_count": 8
+            },
+            {
+              "kind": "reference",
+              "node": "worker-3",
+              "table": "shop.order_statuses",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "shop.orders",
+              "shard_count": 8
+            },
+            {
+              "kind": "reference",
+              "node": "worker-3",
+              "table": "shop.product_categories",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "shop.products",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "shop.request_outcomes",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "shop.stores",
+              "shard_count": 8
+            }
+          ]
+        }
+      },
+      {
+        "id": "fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179",
+        "idempotency_key": "ff67661e-2b6c-4714-9fe3-361c5c48ad71",
+        "action": "drain",
+        "node": "worker-1",
+        "status": "succeeded",
+        "stage": "finished",
+        "job_id": 2,
+        "error": null,
+        "created_at": "2026-10-23T11:56:42.042180+00:00",
+        "updated_at": "2026-10-23T11:58:04.539020+00:00",
+        "events": [
+          {
+            "time": "2026-10-23T11:56:42.587653+00:00",
+            "message": "Начальное размещение сохранено; порядок действий проверен."
+          },
+          {
+            "time": "2026-10-23T11:56:42.999739+00:00",
+            "message": "Запущен онлайн-перенос Citus; заказы продолжают оформляться."
+          },
+          {
+            "time": "2026-10-23T11:58:04.539020+00:00",
+            "message": "Операция завершена; итоговое размещение сохранено."
+          }
+        ],
+        "before_state": {
+          "nodes": [
+            {
+              "host": "worker-1",
+              "active": true,
+              "nodeid": 2,
+              "groupid": 1,
+              "should_have_shards": true
+            },
+            {
+              "host": "worker-2",
+              "active": true,
+              "nodeid": 3,
+              "groupid": 2,
+              "should_have_shards": true
+            },
+            {
+              "host": "worker-3",
+              "active": true,
+              "nodeid": 4,
+              "groupid": 3,
+              "should_have_shards": true
+            }
+          ],
+          "placements": [
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "pilot.persistence_probe",
+              "shard_count": 6
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "pilot.probe",
+              "shard_count": 6
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.customers",
+              "shard_count": 6
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.order_items",
+              "shard_count": 6
+            },
+            {
+              "kind": "reference",
+              "node": "worker-1",
+              "table": "shop.order_statuses",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.orders",
+              "shard_count": 6
+            },
+            {
+              "kind": "reference",
+              "node": "worker-1",
+              "table": "shop.product_categories",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.products",
+              "shard_count": 6
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.request_outcomes",
+              "shard_count": 6
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.stores",
+              "shard_count": 6
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "pilot.persistence_probe",
+              "shard_count": 5
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "pilot.probe",
+              "shard_count": 5
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.customers",
+              "shard_count": 5
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.order_items",
+              "shard_count": 5
+            },
+            {
+              "kind": "reference",
+              "node": "worker-2",
+              "table": "shop.order_statuses",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.orders",
+              "shard_count": 5
+            },
+            {
+              "kind": "reference",
+              "node": "worker-2",
+              "table": "shop.product_categories",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.products",
+              "shard_count": 5
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.request_outcomes",
+              "shard_count": 5
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.stores",
+              "shard_count": 5
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "pilot.persistence_probe",
+              "shard_count": 5
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "pilot.probe",
+              "shard_count": 5
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "shop.customers",
+              "shard_count": 5
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "shop.order_items",
+              "shard_count": 5
+            },
+            {
+              "kind": "reference",
+              "node": "worker-3",
+              "table": "shop.order_statuses",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "shop.orders",
+              "shard_count": 5
+            },
+            {
+              "kind": "reference",
+              "node": "worker-3",
+              "table": "shop.product_categories",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "shop.products",
+              "shard_count": 5
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "shop.request_outcomes",
+              "shard_count": 5
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "shop.stores",
+              "shard_count": 5
+            }
+          ]
+        },
+        "after_state": {
+          "nodes": [
+            {
+              "host": "worker-1",
+              "active": true,
+              "nodeid": 2,
+              "groupid": 1,
+              "should_have_shards": false
+            },
+            {
+              "host": "worker-2",
+              "active": true,
+              "nodeid": 3,
+              "groupid": 2,
+              "should_have_shards": true
+            },
+            {
+              "host": "worker-3",
+              "active": true,
+              "nodeid": 4,
+              "groupid": 3,
+              "should_have_shards": true
+            }
+          ],
+          "placements": [
+            {
+              "kind": "reference",
+              "node": "worker-1",
+              "table": "shop.order_statuses",
+              "shard_count": 1
+            },
+            {
+              "kind": "reference",
+              "node": "worker-1",
+              "table": "shop.product_categories",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "pilot.persistence_probe",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "pilot.probe",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.customers",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.order_items",
+              "shard_count": 8
+            },
+            {
+              "kind": "reference",
+              "node": "worker-2",
+              "table": "shop.order_statuses",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.orders",
+              "shard_count": 8
+            },
+            {
+              "kind": "reference",
+              "node": "worker-2",
+              "table": "shop.product_categories",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.products",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.request_outcomes",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.stores",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "pilot.persistence_probe",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "pilot.probe",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "shop.customers",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "shop.order_items",
+              "shard_count": 8
+            },
+            {
+              "kind": "reference",
+              "node": "worker-3",
+              "table": "shop.order_statuses",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "shop.orders",
+              "shard_count": 8
+            },
+            {
+              "kind": "reference",
+              "node": "worker-3",
+              "table": "shop.product_categories",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "shop.products",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "shop.request_outcomes",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "shop.stores",
+              "shard_count": 8
+            }
+          ]
+        }
+      },
+      {
+        "id": "d64f4c69-0826-461c-89cd-adec0e68304f",
+        "idempotency_key": "1d542661-8a1d-4146-8ec8-5fd9c97a6c4b",
+        "action": "rebalance",
+        "node": null,
+        "status": "succeeded",
+        "stage": "finished",
+        "job_id": 1,
+        "error": null,
+        "created_at": "2026-10-23T11:51:54.626090+00:00",
+        "updated_at": "2026-10-23T11:54:03.970080+00:00",
+        "events": [
+          {
+            "time": "2026-10-23T11:51:58.010745+00:00",
+            "message": "Начальное размещение сохранено; порядок действий проверен."
+          },
+          {
+            "time": "2026-10-23T11:51:58.820747+00:00",
+            "message": "Запущен онлайн-перенос Citus; заказы продолжают оформляться."
+          },
+          {
+            "time": "2026-10-23T11:54:03.970080+00:00",
+            "message": "Операция завершена; итоговое размещение сохранено."
+          }
+        ],
+        "before_state": {
+          "nodes": [
+            {
+              "host": "worker-1",
+              "active": true,
+              "nodeid": 2,
+              "groupid": 1,
+              "should_have_shards": true
+            },
+            {
+              "host": "worker-2",
+              "active": true,
+              "nodeid": 3,
+              "groupid": 2,
+              "should_have_shards": true
+            },
+            {
+              "host": "worker-3",
+              "active": true,
+              "nodeid": 4,
+              "groupid": 3,
+              "should_have_shards": true
+            }
+          ],
+          "placements": [
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "pilot.persistence_probe",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "pilot.probe",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.customers",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.order_items",
+              "shard_count": 8
+            },
+            {
+              "kind": "reference",
+              "node": "worker-1",
+              "table": "shop.order_statuses",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.orders",
+              "shard_count": 8
+            },
+            {
+              "kind": "reference",
+              "node": "worker-1",
+              "table": "shop.product_categories",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.products",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.request_outcomes",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.stores",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "pilot.persistence_probe",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "pilot.probe",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.customers",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.order_items",
+              "shard_count": 8
+            },
+            {
+              "kind": "reference",
+              "node": "worker-2",
+              "table": "shop.order_statuses",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.orders",
+              "shard_count": 8
+            },
+            {
+              "kind": "reference",
+              "node": "worker-2",
+              "table": "shop.product_categories",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.products",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.request_outcomes",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.stores",
+              "shard_count": 8
+            }
+          ]
+        },
+        "after_state": {
+          "nodes": [
+            {
+              "host": "worker-1",
+              "active": true,
+              "nodeid": 2,
+              "groupid": 1,
+              "should_have_shards": true
+            },
+            {
+              "host": "worker-2",
+              "active": true,
+              "nodeid": 3,
+              "groupid": 2,
+              "should_have_shards": true
+            },
+            {
+              "host": "worker-3",
+              "active": true,
+              "nodeid": 4,
+              "groupid": 3,
+              "should_have_shards": true
+            }
+          ],
+          "placements": [
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "pilot.persistence_probe",
+              "shard_count": 6
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "pilot.probe",
+              "shard_count": 6
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.customers",
+              "shard_count": 6
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.order_items",
+              "shard_count": 6
+            },
+            {
+              "kind": "reference",
+              "node": "worker-1",
+              "table": "shop.order_statuses",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.orders",
+              "shard_count": 6
+            },
+            {
+              "kind": "reference",
+              "node": "worker-1",
+              "table": "shop.product_categories",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.products",
+              "shard_count": 6
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.request_outcomes",
+              "shard_count": 6
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.stores",
+              "shard_count": 6
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "pilot.persistence_probe",
+              "shard_count": 5
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "pilot.probe",
+              "shard_count": 5
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.customers",
+              "shard_count": 5
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.order_items",
+              "shard_count": 5
+            },
+            {
+              "kind": "reference",
+              "node": "worker-2",
+              "table": "shop.order_statuses",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.orders",
+              "shard_count": 5
+            },
+            {
+              "kind": "reference",
+              "node": "worker-2",
+              "table": "shop.product_categories",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.products",
+              "shard_count": 5
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.request_outcomes",
+              "shard_count": 5
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.stores",
+              "shard_count": 5
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "pilot.persistence_probe",
+              "shard_count": 5
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "pilot.probe",
+              "shard_count": 5
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "shop.customers",
+              "shard_count": 5
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "shop.order_items",
+              "shard_count": 5
+            },
+            {
+              "kind": "reference",
+              "node": "worker-3",
+              "table": "shop.order_statuses",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "shop.orders",
+              "shard_count": 5
+            },
+            {
+              "kind": "reference",
+              "node": "worker-3",
+              "table": "shop.product_categories",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "shop.products",
+              "shard_count": 5
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "shop.request_outcomes",
+              "shard_count": 5
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-3",
+              "table": "shop.stores",
+              "shard_count": 5
+            }
+          ]
+        }
+      },
+      {
+        "id": "21f4b0e8-6c48-455c-8716-b88b01af66b9",
+        "idempotency_key": "93c5a1bf-dc0d-4457-b5bd-24e55f5cd82f",
+        "action": "add",
+        "node": "worker-3",
+        "status": "succeeded",
+        "stage": "finished",
+        "job_id": null,
+        "error": null,
+        "created_at": "2026-10-23T11:51:31.696148+00:00",
+        "updated_at": "2026-10-23T11:51:47.397513+00:00",
+        "events": [
+          {
+            "time": "2026-10-23T11:51:35.221666+00:00",
+            "message": "Начальное размещение сохранено; порядок действий проверен."
+          },
+          {
+            "time": "2026-10-23T11:51:47.397513+00:00",
+            "message": "Операция завершена; итоговое размещение сохранено."
+          }
+        ],
+        "before_state": {
+          "nodes": [
+            {
+              "host": "worker-1",
+              "active": true,
+              "nodeid": 2,
+              "groupid": 1,
+              "should_have_shards": true
+            },
+            {
+              "host": "worker-2",
+              "active": true,
+              "nodeid": 3,
+              "groupid": 2,
+              "should_have_shards": true
+            }
+          ],
+          "placements": [
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "pilot.persistence_probe",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "pilot.probe",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.customers",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.order_items",
+              "shard_count": 8
+            },
+            {
+              "kind": "reference",
+              "node": "worker-1",
+              "table": "shop.order_statuses",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.orders",
+              "shard_count": 8
+            },
+            {
+              "kind": "reference",
+              "node": "worker-1",
+              "table": "shop.product_categories",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.products",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.request_outcomes",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.stores",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "pilot.persistence_probe",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "pilot.probe",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.customers",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.order_items",
+              "shard_count": 8
+            },
+            {
+              "kind": "reference",
+              "node": "worker-2",
+              "table": "shop.order_statuses",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.orders",
+              "shard_count": 8
+            },
+            {
+              "kind": "reference",
+              "node": "worker-2",
+              "table": "shop.product_categories",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.products",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.request_outcomes",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.stores",
+              "shard_count": 8
+            }
+          ]
+        },
+        "after_state": {
+          "nodes": [
+            {
+              "host": "worker-1",
+              "active": true,
+              "nodeid": 2,
+              "groupid": 1,
+              "should_have_shards": true
+            },
+            {
+              "host": "worker-2",
+              "active": true,
+              "nodeid": 3,
+              "groupid": 2,
+              "should_have_shards": true
+            },
+            {
+              "host": "worker-3",
+              "active": true,
+              "nodeid": 4,
+              "groupid": 3,
+              "should_have_shards": true
+            }
+          ],
+          "placements": [
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "pilot.persistence_probe",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "pilot.probe",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.customers",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.order_items",
+              "shard_count": 8
+            },
+            {
+              "kind": "reference",
+              "node": "worker-1",
+              "table": "shop.order_statuses",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.orders",
+              "shard_count": 8
+            },
+            {
+              "kind": "reference",
+              "node": "worker-1",
+              "table": "shop.product_categories",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.products",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.request_outcomes",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.stores",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "pilot.persistence_probe",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "pilot.probe",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.customers",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.order_items",
+              "shard_count": 8
+            },
+            {
+              "kind": "reference",
+              "node": "worker-2",
+              "table": "shop.order_statuses",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.orders",
+              "shard_count": 8
+            },
+            {
+              "kind": "reference",
+              "node": "worker-2",
+              "table": "shop.product_categories",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.products",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.request_outcomes",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.stores",
+              "shard_count": 8
+            }
+          ]
+        }
+      },
+      {
+        "id": "f67ad122-2d95-43ec-ba7e-33182ffd80d6",
+        "idempotency_key": "b5fbd911-926e-4621-9cae-6e39a1b75f3e",
+        "action": "start",
+        "node": "worker-3",
+        "status": "succeeded",
+        "stage": "finished",
+        "job_id": null,
+        "error": null,
+        "created_at": "2026-10-23T11:51:14.121236+00:00",
+        "updated_at": "2026-10-23T11:51:29.125673+00:00",
+        "events": [
+          {
+            "time": "2026-10-23T11:51:15.871467+00:00",
+            "message": "Начальное размещение сохранено; порядок действий проверен."
+          },
+          {
+            "time": "2026-10-23T11:51:15.908806+00:00",
+            "message": "Запускаем контейнер с прежним томом. Подключение к Citus выполняется отдельно."
+          },
+          {
+            "time": "2026-10-23T11:51:29.125673+00:00",
+            "message": "Операция завершена; итоговое размещение сохранено."
+          }
+        ],
+        "before_state": {
+          "nodes": [
+            {
+              "host": "worker-1",
+              "active": true,
+              "nodeid": 2,
+              "groupid": 1,
+              "should_have_shards": true
+            },
+            {
+              "host": "worker-2",
+              "active": true,
+              "nodeid": 3,
+              "groupid": 2,
+              "should_have_shards": true
+            }
+          ],
+          "placements": [
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "pilot.persistence_probe",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "pilot.probe",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.customers",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.order_items",
+              "shard_count": 8
+            },
+            {
+              "kind": "reference",
+              "node": "worker-1",
+              "table": "shop.order_statuses",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.orders",
+              "shard_count": 8
+            },
+            {
+              "kind": "reference",
+              "node": "worker-1",
+              "table": "shop.product_categories",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.products",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.request_outcomes",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.stores",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "pilot.persistence_probe",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "pilot.probe",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.customers",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.order_items",
+              "shard_count": 8
+            },
+            {
+              "kind": "reference",
+              "node": "worker-2",
+              "table": "shop.order_statuses",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.orders",
+              "shard_count": 8
+            },
+            {
+              "kind": "reference",
+              "node": "worker-2",
+              "table": "shop.product_categories",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.products",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.request_outcomes",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.stores",
+              "shard_count": 8
+            }
+          ]
+        },
+        "after_state": {
+          "nodes": [
+            {
+              "host": "worker-1",
+              "active": true,
+              "nodeid": 2,
+              "groupid": 1,
+              "should_have_shards": true
+            },
+            {
+              "host": "worker-2",
+              "active": true,
+              "nodeid": 3,
+              "groupid": 2,
+              "should_have_shards": true
+            }
+          ],
+          "placements": [
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "pilot.persistence_probe",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "pilot.probe",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.customers",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.order_items",
+              "shard_count": 8
+            },
+            {
+              "kind": "reference",
+              "node": "worker-1",
+              "table": "shop.order_statuses",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.orders",
+              "shard_count": 8
+            },
+            {
+              "kind": "reference",
+              "node": "worker-1",
+              "table": "shop.product_categories",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.products",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.request_outcomes",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.stores",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "pilot.persistence_probe",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "pilot.probe",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.customers",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.order_items",
+              "shard_count": 8
+            },
+            {
+              "kind": "reference",
+              "node": "worker-2",
+              "table": "shop.order_statuses",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.orders",
+              "shard_count": 8
+            },
+            {
+              "kind": "reference",
+              "node": "worker-2",
+              "table": "shop.product_categories",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.products",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.request_outcomes",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.stores",
+              "shard_count": 8
+            }
+          ]
+        }
+      },
+      {
+        "id": "46eed97d-82d2-4d5c-a3ce-67ae788d44a2",
+        "idempotency_key": "c0c3ef09-63f9-4223-a22d-cd3622416a7c",
+        "action": "start",
+        "node": "worker-3",
+        "status": "succeeded",
+        "stage": "finished",
+        "job_id": null,
+        "error": null,
+        "created_at": "2026-10-23T11:46:37.707992+00:00",
+        "updated_at": "2026-10-23T11:48:07.707320+00:00",
+        "events": [
+          {
+            "time": "2026-10-23T11:46:38.017939+00:00",
+            "message": "Начальное размещение сохранено; порядок действий проверен."
+          },
+          {
+            "time": "2026-10-23T11:46:38.027757+00:00",
+            "message": "Запускаем контейнер с прежним томом. Подключение к Citus выполняется отдельно."
+          },
+          {
+            "time": "2026-10-23T11:48:07.707320+00:00",
+            "message": "Операция завершена; итоговое размещение сохранено."
+          }
+        ],
+        "before_state": {
+          "nodes": [
+            {
+              "host": "worker-1",
+              "active": true,
+              "nodeid": 2,
+              "groupid": 1,
+              "should_have_shards": true
+            },
+            {
+              "host": "worker-2",
+              "active": true,
+              "nodeid": 3,
+              "groupid": 2,
+              "should_have_shards": true
+            }
+          ],
+          "placements": [
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "pilot.persistence_probe",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "pilot.probe",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.customers",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.order_items",
+              "shard_count": 8
+            },
+            {
+              "kind": "reference",
+              "node": "worker-1",
+              "table": "shop.order_statuses",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.orders",
+              "shard_count": 8
+            },
+            {
+              "kind": "reference",
+              "node": "worker-1",
+              "table": "shop.product_categories",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.products",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.request_outcomes",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.stores",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "pilot.persistence_probe",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "pilot.probe",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.customers",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.order_items",
+              "shard_count": 8
+            },
+            {
+              "kind": "reference",
+              "node": "worker-2",
+              "table": "shop.order_statuses",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.orders",
+              "shard_count": 8
+            },
+            {
+              "kind": "reference",
+              "node": "worker-2",
+              "table": "shop.product_categories",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.products",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.request_outcomes",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.stores",
+              "shard_count": 8
+            }
+          ]
+        },
+        "after_state": {
+          "nodes": [
+            {
+              "host": "worker-1",
+              "active": true,
+              "nodeid": 2,
+              "groupid": 1,
+              "should_have_shards": true
+            },
+            {
+              "host": "worker-2",
+              "active": true,
+              "nodeid": 3,
+              "groupid": 2,
+              "should_have_shards": true
+            }
+          ],
+          "placements": [
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "pilot.persistence_probe",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "pilot.probe",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.customers",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.order_items",
+              "shard_count": 8
+            },
+            {
+              "kind": "reference",
+              "node": "worker-1",
+              "table": "shop.order_statuses",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.orders",
+              "shard_count": 8
+            },
+            {
+              "kind": "reference",
+              "node": "worker-1",
+              "table": "shop.product_categories",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.products",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.request_outcomes",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-1",
+              "table": "shop.stores",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "pilot.persistence_probe",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "pilot.probe",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.customers",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.order_items",
+              "shard_count": 8
+            },
+            {
+              "kind": "reference",
+              "node": "worker-2",
+              "table": "shop.order_statuses",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.orders",
+              "shard_count": 8
+            },
+            {
+              "kind": "reference",
+              "node": "worker-2",
+              "table": "shop.product_categories",
+              "shard_count": 1
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.products",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.request_outcomes",
+              "shard_count": 8
+            },
+            {
+              "kind": "distributed",
+              "node": "worker-2",
+              "table": "shop.stores",
+              "shard_count": 8
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "fault_stores": {
+    "affected": 2,
+    "healthy": 1
+  },
+  "intake_attempts": [
+    {
+      "store_id": 2,
+      "body": {
+        "idempotency_key": "d9f163de-d155-4e3e-ad28-fdbff26c72a5",
+        "customer_id": 1,
+        "items": [
+          {
+            "product_id": 1,
+            "quantity": 1
+          }
+        ],
+        "expected_total": "9.99"
+      },
+      "attempts": [
+        {
+          "at": "2026-10-23T11:58:26.616822+00:00",
+          "status": 202,
+          "observation_id": "98bd9dd8-2c35-4468-a141-b3b056a7a0a4"
+        }
+      ]
+    },
+    {
+      "store_id": 2,
+      "body": {
+        "idempotency_key": "29ce9853-e37d-4b84-ab61-3acb2ee28e43",
+        "customer_id": 1,
+        "items": [
+          {
+            "product_id": 1,
+            "quantity": 1
+          }
+        ],
+        "expected_total": "9.99"
+      },
+      "attempts": [
+        {
+          "at": "2026-10-23T11:58:26.854978+00:00",
+          "status": 202,
+          "observation_id": "6e18d3b1-111e-4d62-89cd-1cd3caa5ead0"
+        }
+      ]
+    },
+    {
+      "store_id": 2,
+      "body": {
+        "idempotency_key": "0c1790dc-555b-4818-b3e4-4d0690d7e240",
+        "customer_id": 1,
+        "items": [
+          {
+            "product_id": 1,
+            "quantity": 1
+          }
+        ],
+        "expected_total": "9.99"
+      },
+      "attempts": [
+        {
+          "at": "2026-10-23T11:58:26.877924+00:00",
+          "status": 202,
+          "observation_id": "4489563a-a383-4903-b5b8-742367927143"
+        }
+      ]
+    },
+    {
+      "store_id": 2,
+      "body": {
+        "idempotency_key": "999821cc-ea01-4dbe-a36e-0a2efd2d898a",
+        "customer_id": 1,
+        "items": [
+          {
+            "product_id": 1,
+            "quantity": 1
+          }
+        ],
+        "expected_total": "9.99"
+      },
+      "attempts": [
+        {
+          "at": "2026-10-23T11:58:26.908638+00:00",
+          "status": 202,
+          "observation_id": "cc6ff551-26c9-4fa6-bd09-ae708e18e88e"
+        }
+      ]
+    },
+    {
+      "store_id": 2,
+      "body": {
+        "idempotency_key": "af899f29-8ce7-4fed-80bf-d284e05e4b73",
+        "customer_id": 1,
+        "items": [
+          {
+            "product_id": 1,
+            "quantity": 1
+          }
+        ],
+        "expected_total": "9.99"
+      },
+      "attempts": [
+        {
+          "at": "2026-10-23T11:58:26.799514+00:00",
+          "status": 202,
+          "observation_id": "3036b95d-ac6f-42fa-8f2c-4ea5acab944b"
+        }
+      ]
+    },
+    {
+      "store_id": 2,
+      "body": {
+        "idempotency_key": "48f09b1c-b5ed-478a-8506-5a5eb6935884",
+        "customer_id": 1,
+        "items": [
+          {
+            "product_id": 1,
+            "quantity": 1
+          }
+        ],
+        "expected_total": "9.99"
+      },
+      "attempts": [
+        {
+          "at": "2026-10-23T11:58:26.834082+00:00",
+          "status": 202,
+          "observation_id": "58139c10-19b5-4c65-a805-09b852fa1df7"
+        }
+      ]
+    },
+    {
+      "store_id": 1,
+      "body": {
+        "idempotency_key": "9d047273-afbc-473b-a519-b901841abd02",
+        "customer_id": 1,
+        "items": [
+          {
+            "product_id": 1,
+            "quantity": 1
+          }
+        ],
+        "expected_total": "9.99"
+      },
+      "attempts": [
+        {
+          "at": "2026-10-23T11:58:37.018548+00:00",
+          "status": 202,
+          "observation_id": "dc7a2e8c-7222-403b-8dcf-7a8774e6d25b"
+        }
+      ]
+    }
+  ],
+  "worker_controls": [
+    {
+      "operation_id": "a01234e5-7e12-456f-a55a-0cd100ef55d2",
+      "service": "worker-2",
+      "action": "stop",
+      "started_at": "2026-10-23T11:58:26.953121+00:00",
+      "status": "completed",
+      "container_id": "46650dc32c0013c2d371b6b6af259db0ebf78c692c98ed18ba8905f10ac40a36",
+      "volume": "coursework-citus-integrated-worker-2-data",
+      "message": "Контейнер остановлен внезапно; постоянный диск сохранён.",
+      "finished_at": "2026-10-23T11:58:32.000377+00:00",
+      "duration_ms": 5047.3
+    },
+    {
+      "operation_id": "bd9d1c3e-c81c-4d7b-b886-651e0b701f45",
+      "service": "worker-2",
+      "action": "start",
+      "started_at": "2026-10-23T12:00:29.648262+00:00",
+      "status": "completed",
+      "container_id": "46650dc32c0013c2d371b6b6af259db0ebf78c692c98ed18ba8905f10ac40a36",
+      "volume": "coursework-citus-integrated-worker-2-data",
+      "message": "Контейнер запущен; готовность SQL проверяется отдельно.",
+      "finished_at": "2026-10-23T12:00:35.485522+00:00",
+      "duration_ms": 5837.5
+    }
+  ],
+  "held_cancel_request": "999821cc-ea01-4dbe-a36e-0a2efd2d898a",
+  "fault_receipts": [
+    {
+      "request_id": "29ce9853-e37d-4b84-ab61-3acb2ee28e43",
+      "store_id": 2,
+      "customer_id": 1,
+      "status": "expired",
+      "accepted_at": "2026-10-23T11:58:26.744182+00:00",
+      "expires_at": "2026-10-23T12:00:26.744182+00:00",
+      "updated_at": "2026-10-23T12:00:48.223797+00:00",
+      "items": [
+        {
+          "title": "Essence Mascara Lash Princess",
+          "quantity": 1,
+          "line_total": "9.99",
+          "product_id": 1,
+          "unit_price": "9.99"
+        }
+      ],
+      "first_attempt_at": "2026-10-23T11:58:34.075473+00:00",
+      "decided_at": "2026-10-23T12:00:48.040047+00:00",
+      "resolved_at": "2026-10-23T12:00:48.223798+00:00",
+      "total": "9.99",
+      "order_id": null,
+      "attempts": 10,
+      "cancel_requested": false,
+      "terminal": true,
+      "needs_reconciliation": false,
+      "reason": {
+        "code": "expired",
+        "message": "Срок ожидания истёк. Заказ не создан."
+      }
+    },
+    {
+      "request_id": "0c1790dc-555b-4818-b3e4-4d0690d7e240",
+      "store_id": 2,
+      "customer_id": 1,
+      "status": "expired",
+      "accepted_at": "2026-10-23T11:58:26.812292+00:00",
+      "expires_at": "2026-10-23T12:00:26.812292+00:00",
+      "updated_at": "2026-10-23T12:00:49.787862+00:00",
+      "items": [
+        {
+          "title": "Essence Mascara Lash Princess",
+          "quantity": 1,
+          "line_total": "9.99",
+          "product_id": 1,
+          "unit_price": "9.99"
+        }
+      ],
+      "first_attempt_at": "2026-10-23T11:58:36.390114+00:00",
+      "decided_at": "2026-10-23T12:00:48.215846+00:00",
+      "resolved_at": "2026-10-23T12:00:48.726858+00:00",
+      "total": "9.99",
+      "order_id": null,
+      "attempts": 10,
+      "cancel_requested": false,
+      "terminal": true,
+      "needs_reconciliation": false,
+      "reason": {
+        "code": "expired",
+        "message": "Срок ожидания истёк. Заказ не создан."
+      }
+    },
+    {
+      "request_id": "48f09b1c-b5ed-478a-8506-5a5eb6935884",
+      "store_id": 2,
+      "customer_id": 1,
+      "status": "expired",
+      "accepted_at": "2026-10-23T11:58:26.609455+00:00",
+      "expires_at": "2026-10-23T12:00:26.609455+00:00",
+      "updated_at": "2026-10-23T12:00:49.007358+00:00",
+      "items": [
+        {
+          "title": "Essence Mascara Lash Princess",
+          "quantity": 1,
+          "line_total": "9.99",
+          "product_id": 1,
+          "unit_price": "9.99"
+        }
+      ],
+      "first_attempt_at": "2026-10-23T11:58:28.220057+00:00",
+      "decided_at": "2026-10-23T12:00:48.508667+00:00",
+      "resolved_at": "2026-10-23T12:00:49.007358+00:00",
+      "total": "9.99",
+      "order_id": null,
+      "attempts": 11,
+      "cancel_requested": false,
+      "terminal": true,
+      "needs_reconciliation": false,
+      "reason": {
+        "code": "expired",
+        "message": "Срок ожидания истёк. Заказ не создан."
+      }
+    },
+    {
+      "request_id": "999821cc-ea01-4dbe-a36e-0a2efd2d898a",
+      "store_id": 2,
+      "customer_id": 1,
+      "status": "cancelled",
+      "accepted_at": "2026-10-23T11:58:26.830267+00:00",
+      "expires_at": "2026-10-23T12:00:26.830267+00:00",
+      "updated_at": "2026-10-23T12:00:49.528421+00:00",
+      "items": [
+        {
+          "title": "Essence Mascara Lash Princess",
+          "quantity": 1,
+          "line_total": "9.99",
+          "product_id": 1,
+          "unit_price": "9.99"
+        }
+      ],
+      "first_attempt_at": "2026-10-23T11:58:39.093144+00:00",
+      "decided_at": "2026-10-23T12:00:48.727829+00:00",
+      "resolved_at": "2026-10-23T12:00:49.528421+00:00",
+      "total": "9.99",
+      "order_id": null,
+      "attempts": 10,
+      "cancel_requested": true,
+      "terminal": true,
+      "needs_reconciliation": false,
+      "reason": {
+        "code": "cancelled",
+        "message": "Заявка отменена. Заказ не создан."
+      }
+    },
+    {
+      "request_id": "d9f163de-d155-4e3e-ad28-fdbff26c72a5",
+      "store_id": 2,
+      "customer_id": 1,
+      "status": "completed",
+      "accepted_at": "2026-10-23T11:58:26.396930+00:00",
+      "expires_at": "2026-10-23T12:00:26.396930+00:00",
+      "updated_at": "2026-10-23T11:58:27.705246+00:00",
+      "items": [
+        {
+          "title": "Essence Mascara Lash Princess",
+          "quantity": 1,
+          "line_total": "9.99",
+          "product_id": 1,
+          "unit_price": "9.99"
+        }
+      ],
+      "first_attempt_at": "2026-10-23T11:58:26.908118+00:00",
+      "decided_at": "2026-10-23T11:58:27.164145+00:00",
+      "resolved_at": "2026-10-23T11:58:27.705247+00:00",
+      "total": "9.99",
+      "order_id": "d9f163de-d155-4e3e-ad28-fdbff26c72a5",
+      "attempts": 1,
+      "cancel_requested": false,
+      "terminal": true,
+      "needs_reconciliation": false,
+      "reason": null
+    },
+    {
+      "request_id": "af899f29-8ce7-4fed-80bf-d284e05e4b73",
+      "store_id": 2,
+      "customer_id": 1,
+      "status": "expired",
+      "accepted_at": "2026-10-23T11:58:26.661960+00:00",
+      "expires_at": "2026-10-23T12:00:26.661960+00:00",
+      "updated_at": "2026-10-23T12:00:51.342176+00:00",
+      "items": [
+        {
+          "title": "Essence Mascara Lash Princess",
+          "quantity": 1,
+          "line_total": "9.99",
+          "product_id": 1,
+          "unit_price": "9.99"
+        }
+      ],
+      "first_attempt_at": "2026-10-23T11:58:30.247260+00:00",
+      "decided_at": "2026-10-23T12:00:50.494387+00:00",
+      "resolved_at": "2026-10-23T12:00:51.342176+00:00",
+      "total": "9.99",
+      "order_id": null,
+      "attempts": 11,
+      "cancel_requested": false,
+      "terminal": true,
+      "needs_reconciliation": false,
+      "reason": {
+        "code": "expired",
+        "message": "Срок ожидания истёк. Заказ не создан."
+      }
+    }
+  ],
+  "finished_at": "2026-10-23T12:01:13.710833+00:00"
+}

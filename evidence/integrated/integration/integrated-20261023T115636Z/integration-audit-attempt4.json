@@ -1,0 +1,371 @@
+{
+  "started_at": "2026-10-23T12:11:26.092701+00:00",
+  "checks": [
+    {
+      "name": "functional stage completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "isolated coordinator",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "accepted intent c9a83c3d-2a62-4ac2-a88e-430a27dbfe5a",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "durable fingerprint and outcome c9a83c3d-2a62-4ac2-a88e-430a27dbfe5a",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "accepted snapshot equals final order c9a83c3d-2a62-4ac2-a88e-430a27dbfe5a",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "queue timestamps preserve their meanings c9a83c3d-2a62-4ac2-a88e-430a27dbfe5a",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "accepted intent 71b8738b-bc4e-4358-a969-28b4d8232e53",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "durable fingerprint and outcome 71b8738b-bc4e-4358-a969-28b4d8232e53",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "accepted snapshot equals final order 71b8738b-bc4e-4358-a969-28b4d8232e53",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "queue timestamps preserve their meanings 71b8738b-bc4e-4358-a969-28b4d8232e53",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "accepted intent 736fae90-e99e-46db-97f7-3a5a50c1c947",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "durable fingerprint and outcome 736fae90-e99e-46db-97f7-3a5a50c1c947",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "accepted snapshot equals final order 736fae90-e99e-46db-97f7-3a5a50c1c947",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "queue timestamps preserve their meanings 736fae90-e99e-46db-97f7-3a5a50c1c947",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "accepted intent 9a19b05f-bee7-43c5-829d-127386426ec9",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "durable fingerprint and outcome 9a19b05f-bee7-43c5-829d-127386426ec9",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "accepted snapshot equals final order 9a19b05f-bee7-43c5-829d-127386426ec9",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "queue timestamps preserve their meanings 9a19b05f-bee7-43c5-829d-127386426ec9",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "accepted intent a83125f6-a594-40fd-9e32-b9f48f4692ef",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "durable fingerprint and outcome a83125f6-a594-40fd-9e32-b9f48f4692ef",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "accepted snapshot equals final order a83125f6-a594-40fd-9e32-b9f48f4692ef",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "queue timestamps preserve their meanings a83125f6-a594-40fd-9e32-b9f48f4692ef",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "accepted intent dcb12094-4296-40ac-b808-955999e73a74",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "durable fingerprint and outcome dcb12094-4296-40ac-b808-955999e73a74",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "accepted snapshot equals final order dcb12094-4296-40ac-b808-955999e73a74",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "queue timestamps preserve their meanings dcb12094-4296-40ac-b808-955999e73a74",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "accepted intent d9f163de-d155-4e3e-ad28-fdbff26c72a5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "durable fingerprint and outcome d9f163de-d155-4e3e-ad28-fdbff26c72a5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "accepted snapshot equals final order d9f163de-d155-4e3e-ad28-fdbff26c72a5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "queue timestamps preserve their meanings d9f163de-d155-4e3e-ad28-fdbff26c72a5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "accepted intent af899f29-8ce7-4fed-80bf-d284e05e4b73",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "durable fingerprint and outcome af899f29-8ce7-4fed-80bf-d284e05e4b73",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative final outcome cannot create order af899f29-8ce7-4fed-80bf-d284e05e4b73",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "accepted intent 48f09b1c-b5ed-478a-8506-5a5eb6935884",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "durable fingerprint and outcome 48f09b1c-b5ed-478a-8506-5a5eb6935884",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative final outcome cannot create order 48f09b1c-b5ed-478a-8506-5a5eb6935884",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "accepted intent 29ce9853-e37d-4b84-ab61-3acb2ee28e43",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "durable fingerprint and outcome 29ce9853-e37d-4b84-ab61-3acb2ee28e43",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative final outcome cannot create order 29ce9853-e37d-4b84-ab61-3acb2ee28e43",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "accepted intent 0c1790dc-555b-4818-b3e4-4d0690d7e240",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "durable fingerprint and outcome 0c1790dc-555b-4818-b3e4-4d0690d7e240",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative final outcome cannot create order 0c1790dc-555b-4818-b3e4-4d0690d7e240",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "accepted intent 999821cc-ea01-4dbe-a36e-0a2efd2d898a",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "durable fingerprint and outcome 999821cc-ea01-4dbe-a36e-0a2efd2d898a",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative final outcome cannot create order 999821cc-ea01-4dbe-a36e-0a2efd2d898a",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "accepted intent 9d047273-afbc-473b-a519-b901841abd02",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "durable fingerprint and outcome 9d047273-afbc-473b-a519-b901841abd02",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "accepted snapshot equals final order 9d047273-afbc-473b-a519-b901841abd02",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "queue timestamps preserve their meanings 9d047273-afbc-473b-a519-b901841abd02",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "all new confirmed orders derive from accepted receipts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "durable queue and node history matches exact source rows/events",
+      "passed": true,
+      "detail": {
+        "source_receipts": 14,
+        "history_receipts": 22,
+        "source_node_events": 27,
+        "history_node_events": 27,
+        "worker_events": 2
+      }
+    },
+    {
+      "name": "worker control exact event a01234e5-7e12-456f-a55a-0cd100ef55d2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "worker control exact event bd9d1c3e-c81c-4d7b-b886-651e0b701f45",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "all run HTTP records including failures exactly reach independent history",
+      "passed": true,
+      "detail": {
+        "run_ids": [
+          "integrated-20261023T114921Z",
+          "integrated-20261023T115636Z"
+        ],
+        "source_records": 251,
+        "history_records": 251,
+        "http_5xx": 4
+      }
+    },
+    {
+      "name": "unretried probe links source path/time to persisted contract /api/stores/2/products",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unretried probe links source path/time to persisted contract /api/health",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unretried probe links source path/time to persisted contract /api/analytics",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unretried probe links source path/time to persisted contract /api/stores/1/products",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "HTTP exposes correlation ID /api/health",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "HTTP exposes correlation ID /api/stores/1/orders/c9a83c3d-2a62-4ac2-a88e-430a27dbfe5a",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "response IDs correlate with exact persisted HTTP records",
+      "passed": false,
+      "detail": [
+        {
+          "id": "8827851a-016f-4426-b94a-cb8c845a8af9",
+          "route": "/api/health"
+        },
+        {
+          "id": "73f02acb-7e00-4af1-910c-cfaa35825fe7",
+          "route": "/api/stores/{sid}/orders/{oid}"
+        }
+      ]
+    }
+  ],
+  "correlations": [
+    {
+      "id": "8827851a-016f-4426-b94a-cb8c845a8af9",
+      "path": "/api/health",
+      "status": 200
+    },
+    {
+      "id": "73f02acb-7e00-4af1-910c-cfaa35825fe7",
+      "path": "/api/stores/1/orders/c9a83c3d-2a62-4ac2-a88e-430a27dbfe5a",
+      "status": 200
+    }
+  ],
+  "negative_probe_correlations": [
+    {
+      "path": "/api/stores/2/products",
+      "status": 503,
+      "observation_id": "06484c88-b382-4f83-a524-8a63f2aca979"
+    },
+    {
+      "path": "/api/health",
+      "status": 200,
+      "observation_id": "09498968-2948-4de6-8e0f-183446a49368"
+    },
+    {
+      "path": "/api/analytics",
+      "status": 503,
+      "observation_id": "094d3b1d-e51a-4b4a-b95d-8466e1de3cd2"
+    },
+    {
+      "path": "/api/stores/1/products",
+      "status": 200,
+      "observation_id": "bb092388-42aa-4fac-ba29-0071f08035a4"
+    }
+  ],
+  "success": false,
+  "error_type": "AssertionError",
+  "error": "response IDs correlate with exact persisted HTTP records",
+  "finished_at": "2026-10-23T12:12:22.749170+00:00"
+}

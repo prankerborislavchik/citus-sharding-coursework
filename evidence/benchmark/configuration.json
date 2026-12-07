@@ -1,0 +1,106 @@
+{
+  "generator_protocol": "spawn-per-client/v1",
+  "host": "Mac16,13\n17179869184\n10",
+  "docker": {
+    "ServerVersion": "29.4.0",
+    "NCPU": 10,
+    "MemTotal": 8393289728,
+    "Architecture": "aarch64",
+    "OperatingSystem": "OrbStack",
+    "Driver": "overlayfs"
+  },
+  "source_files": {
+    "citus-benchmark/compose.yaml": "8dec89004e1a8d3d7090decc11b8c8c809e1d3b094e950f7528f8a32cf9068f6",
+    "citus-benchmark/bench.py": "d526e34f6dee728acebe6818bcb77e6955c2763ad4b0e437fa68251f32e58383",
+    "citus-benchmark/database.py": "df0c938d9aac6b45e4a0e92c0775d62c5c61330e88a21018028631df12778ade",
+    "citus-benchmark/runner.py": "456f0cc927577122883e77272a2448e6be2a20b17a3bca26bebecd2a2ebc03c1",
+    "citus-benchmark/process_clients.py": "42de16c72f37742165be7465a69d63f1221e5220cd404d2d34a4d8373b656d1a",
+    "citus-benchmark/experiment.py": "df90bf67594da32316bea321e7b77fef75a9e5753b30ef765b44b7cd99b4c0c2",
+    "citus-benchmark/environment.py": "33d8ede365fa7a17570dfc14798b091102337b308509bc668a2b75e1178a499e",
+    "citus-benchmark/requirements.lock.txt": "5e6e5712de2892c813c2224d3acb6ec3f8f1b65ec71f7d6a24bfb3b05b453452",
+    "citus-benchmark/sql/placements.sql": "85035a4414a78af65d59f0665972d25298984841ce8859218c824cfe8970897e",
+    "citus-benchmark/sql/worker-settings.sql": "7fc44f013cadcedd2023fc085c7c1ffa20131a24bb33cd33ac52cd72dba3c765",
+    "citus-shop/shop/migration.py": "49ca2bd519c6bddb8d70e335f2811d595c78c8bb933af222b2f43a32e0d5f80f",
+    "citus-shop/sql/schema.sql": "851f0f4bec7a8e870ba1b4fcef8eec342221d944def1ff62ca1ffcbc2743c60f",
+    "citus-shop/sql/foreign_keys.sql": "43eb30e82e3cc60c5d9dd13c665ab5803477416296464d14cab24fb2e0244f16",
+    "citus-shop/data/catalog.json": "69d81887975f88e0c9d11598f358a1cccc805ac63450283a94ad201fdac16b1c"
+  },
+  "containers": [
+    {
+      "name": "/coursework-citus-benchmark-bench-coordinator-1",
+      "image": "sha256:410947f51244ba74cb936c32653d3f6d94ac8c7dd0992a96de99c7298cf7d908",
+      "cpus": 1.0,
+      "memory_bytes": 536870912,
+      "shm_bytes": 134217728,
+      "mounts": [
+        {
+          "type": "bind",
+          "name": null,
+          "destination": "/docker-entrypoint-initdb.d"
+        },
+        {
+          "type": "volume",
+          "name": "coursework-citus-benchmark_bench-coordinator-data",
+          "destination": "/var/lib/postgresql"
+        }
+      ]
+    },
+    {
+      "name": "/coursework-citus-benchmark-bench-postgres-1",
+      "image": "sha256:410947f51244ba74cb936c32653d3f6d94ac8c7dd0992a96de99c7298cf7d908",
+      "cpus": 3.0,
+      "memory_bytes": 1610612736,
+      "shm_bytes": 402653184,
+      "mounts": [
+        {
+          "type": "volume",
+          "name": "coursework-citus-benchmark_bench-postgres-data",
+          "destination": "/var/lib/postgresql"
+        },
+        {
+          "type": "bind",
+          "name": null,
+          "destination": "/docker-entrypoint-initdb.d"
+        }
+      ]
+    },
+    {
+      "name": "/coursework-citus-benchmark-bench-worker-1-1",
+      "image": "sha256:410947f51244ba74cb936c32653d3f6d94ac8c7dd0992a96de99c7298cf7d908",
+      "cpus": 1.0,
+      "memory_bytes": 536870912,
+      "shm_bytes": 134217728,
+      "mounts": [
+        {
+          "type": "volume",
+          "name": "coursework-citus-benchmark_bench-worker-1-data",
+          "destination": "/var/lib/postgresql"
+        },
+        {
+          "type": "bind",
+          "name": null,
+          "destination": "/docker-entrypoint-initdb.d"
+        }
+      ]
+    },
+    {
+      "name": "/coursework-citus-benchmark-bench-worker-2-1",
+      "image": "sha256:410947f51244ba74cb936c32653d3f6d94ac8c7dd0992a96de99c7298cf7d908",
+      "cpus": 1.0,
+      "memory_bytes": 536870912,
+      "shm_bytes": 134217728,
+      "mounts": [
+        {
+          "type": "volume",
+          "name": "coursework-citus-benchmark_bench-worker-2-data",
+          "destination": "/var/lib/postgresql"
+        },
+        {
+          "type": "bind",
+          "name": null,
+          "destination": "/docker-entrypoint-initdb.d"
+        }
+      ]
+    }
+  ]
+}

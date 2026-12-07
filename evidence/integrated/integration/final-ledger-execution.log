@@ -1,0 +1,11 @@
+PASS all confirmed order IDs are unique
+PASS browser witnessed intent matches immutable receipt
+PASS browser receipt equals actual final order
+PASS browser durable outcome and fingerprint
+PASS every source receipt belongs to a retained acceptance attempt or browser witness
+PASS all source final outcomes match local receipt projection
+PASS all original business rows plus exactly all accepted final orders
+PASS original A3 rows and placements remain unchanged
+PASS final current source projections agree with independent retained history
+PASS browser single HTTP202 spans receipt acceptance
+PASS browser HTTP202 recorded independently

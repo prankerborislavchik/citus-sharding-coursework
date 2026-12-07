@@ -1,0 +1,67 @@
+Custom Scan (Citus Adaptive) (actual time=7.757..7.757 rows=10.00 loops=1)
+  Output: remote_scan.order_id, remote_scan.customer_name, remote_scan.status, remote_scan.created_at, remote_scan.total, remote_scan.item_count
+  Task Count: 1
+  Tuple data received from nodes: 957 bytes
+  Tasks Shown: All
+  ->  Task
+        Query: SELECT o.order_id, c.name AS customer_name, o.status, o.created_at, sum((i.unit_price OPERATOR(pg_catalog.*) (i.quantity)::numeric)) AS total, count(*) AS item_count FROM ((shop.orders_103206 o(store_id, order_id, customer_id, status, created_at) JOIN shop.customers_103174 c(store_id, customer_id, name) USING (store_id, customer_id)) JOIN shop.order_items_103222 i(store_id, order_id, line_no, product_id, title, quantity, unit_price) USING (store_id, order_id)) WHERE (o.store_id OPERATOR(pg_catalog.=) $1) GROUP BY o.store_id, o.order_id, c.name ORDER BY o.created_at DESC, o.order_id LIMIT 10
+        Tuple data received from node: 957 bytes
+        Node: host=bench-worker-1 port=5432 dbname=citus_benchmark
+        ->  Limit (actual time=5.326..5.329 rows=10.00 loops=1)
+              Output: o.order_id, c.name, o.status, o.created_at, (sum((i.unit_price * (i.quantity)::numeric))), (count(*)), o.store_id
+              Buffers: shared hit=147
+              ->  Sort (actual time=5.325..5.328 rows=10.00 loops=1)
+                    Output: o.order_id, c.name, o.status, o.created_at, (sum((i.unit_price * (i.quantity)::numeric))), (count(*)), o.store_id
+                    Sort Key: o.created_at DESC, o.order_id
+                    Sort Method: top-N heapsort  Memory: 26kB
+                    Buffers: shared hit=147
+                    ->  HashAggregate (actual time=4.138..4.966 rows=3000.00 loops=1)
+                          Output: o.order_id, c.name, o.status, o.created_at, sum((i.unit_price * (i.quantity)::numeric)), count(*), o.store_id
+                          Group Key: o.order_id, c.name
+                          Batches: 1  Memory Usage: 1681kB
+                          Buffers: shared hit=147
+                          ->  Hash Join (actual time=0.642..2.239 rows=6000.00 loops=1)
+                                Output: o.order_id, c.name, o.status, o.created_at, i.unit_price, i.quantity, o.store_id
+                                Inner Unique: true
+                                Hash Cond: (o.customer_id = c.customer_id)
+                                Buffers: shared hit=147
+                                ->  Hash Join (actual time=0.593..1.664 rows=6000.00 loops=1)
+                                      Output: o.order_id, o.status, o.created_at, o.store_id, o.customer_id, i.unit_price, i.quantity
+                                      Inner Unique: true
+                                      Hash Cond: (i.order_id = o.order_id)
+                                      Buffers: shared hit=144
+                                      ->  Bitmap Heap Scan on shop.order_items_103222 i (actual time=0.149..0.468 rows=6000.00 loops=1)
+                                            Output: i.store_id, i.order_id, i.line_no, i.product_id, i.title, i.quantity, i.unit_price
+                                            Recheck Cond: (i.store_id = $1)
+                                            Heap Blocks: exact=69
+                                            Buffers: shared hit=108
+                                            ->  Bitmap Index Scan on order_items_pkey_103222 (actual time=0.139..0.139 rows=6000.00 loops=1)
+                                                  Index Cond: (i.store_id = $1)
+                                                  Index Searches: 1
+                                                  Buffers: shared hit=39
+                                      ->  Hash (actual time=0.424..0.424 rows=3000.00 loops=1)
+                                            Output: o.order_id, o.status, o.created_at, o.store_id, o.customer_id
+                                            Buckets: 4096  Batches: 1  Memory Usage: 282kB
+                                            Buffers: shared hit=36
+                                            ->  Bitmap Heap Scan on shop.orders_103206 o (actual time=0.046..0.197 rows=3000.00 loops=1)
+                                                  Output: o.order_id, o.status, o.created_at, o.store_id, o.customer_id
+                                                  Recheck Cond: (o.store_id = $1)
+                                                  Heap Blocks: exact=30
+                                                  Buffers: shared hit=36
+                                                  ->  Bitmap Index Scan on orders_store_id_customer_id_idx_103206 (actual time=0.040..0.040 rows=3000.00 loops=1)
+                                                        Index Cond: (o.store_id = $1)
+                                                        Index Searches: 1
+                                                        Buffers: shared hit=6
+                                ->  Hash (actual time=0.043..0.044 rows=50.00 loops=1)
+                                      Output: c.name, c.store_id, c.customer_id
+                                      Buckets: 1024  Batches: 1  Memory Usage: 13kB
+                                      Buffers: shared hit=3
+                                      ->  Seq Scan on shop.customers_103174 c (actual time=0.010..0.018 rows=50.00 loops=1)
+                                            Output: c.name, c.store_id, c.customer_id
+                                            Filter: (c.store_id = $1)
+                                            Rows Removed by Filter: 200
+                                            Buffers: shared hit=3
+            Planning Time: 0.175 ms
+            Execution Time: 5.489 ms
+Planning Time: 0.342 ms
+Execution Time: 7.771 ms

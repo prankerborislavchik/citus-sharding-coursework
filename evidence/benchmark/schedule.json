@@ -1,0 +1,842 @@
+[
+  {
+    "backend": "postgres",
+    "orders": 9600,
+    "clients": 1,
+    "workload": "insert",
+    "repeat": 1
+  },
+  {
+    "backend": "citus",
+    "orders": 9600,
+    "clients": 1,
+    "workload": "insert",
+    "repeat": 1
+  },
+  {
+    "backend": "citus",
+    "orders": 9600,
+    "clients": 1,
+    "workload": "insert",
+    "repeat": 2
+  },
+  {
+    "backend": "postgres",
+    "orders": 9600,
+    "clients": 1,
+    "workload": "insert",
+    "repeat": 2
+  },
+  {
+    "backend": "postgres",
+    "orders": 9600,
+    "clients": 1,
+    "workload": "insert",
+    "repeat": 3
+  },
+  {
+    "backend": "citus",
+    "orders": 9600,
+    "clients": 1,
+    "workload": "insert",
+    "repeat": 3
+  },
+  {
+    "backend": "citus",
+    "orders": 9600,
+    "clients": 1,
+    "workload": "insert",
+    "repeat": 4
+  },
+  {
+    "backend": "postgres",
+    "orders": 9600,
+    "clients": 1,
+    "workload": "insert",
+    "repeat": 4
+  },
+  {
+    "backend": "postgres",
+    "orders": 9600,
+    "clients": 1,
+    "workload": "insert",
+    "repeat": 5
+  },
+  {
+    "backend": "citus",
+    "orders": 9600,
+    "clients": 1,
+    "workload": "insert",
+    "repeat": 5
+  },
+  {
+    "backend": "postgres",
+    "orders": 9600,
+    "clients": 1,
+    "workload": "recent",
+    "repeat": 1
+  },
+  {
+    "backend": "citus",
+    "orders": 9600,
+    "clients": 1,
+    "workload": "recent",
+    "repeat": 1
+  },
+  {
+    "backend": "citus",
+    "orders": 9600,
+    "clients": 1,
+    "workload": "recent",
+    "repeat": 2
+  },
+  {
+    "backend": "postgres",
+    "orders": 9600,
+    "clients": 1,
+    "workload": "recent",
+    "repeat": 2
+  },
+  {
+    "backend": "postgres",
+    "orders": 9600,
+    "clients": 1,
+    "workload": "recent",
+    "repeat": 3
+  },
+  {
+    "backend": "citus",
+    "orders": 9600,
+    "clients": 1,
+    "workload": "recent",
+    "repeat": 3
+  },
+  {
+    "backend": "citus",
+    "orders": 9600,
+    "clients": 1,
+    "workload": "recent",
+    "repeat": 4
+  },
+  {
+    "backend": "postgres",
+    "orders": 9600,
+    "clients": 1,
+    "workload": "recent",
+    "repeat": 4
+  },
+  {
+    "backend": "postgres",
+    "orders": 9600,
+    "clients": 1,
+    "workload": "recent",
+    "repeat": 5
+  },
+  {
+    "backend": "citus",
+    "orders": 9600,
+    "clients": 1,
+    "workload": "recent",
+    "repeat": 5
+  },
+  {
+    "backend": "postgres",
+    "orders": 9600,
+    "clients": 1,
+    "workload": "aggregate",
+    "repeat": 1
+  },
+  {
+    "backend": "citus",
+    "orders": 9600,
+    "clients": 1,
+    "workload": "aggregate",
+    "repeat": 1
+  },
+  {
+    "backend": "citus",
+    "orders": 9600,
+    "clients": 1,
+    "workload": "aggregate",
+    "repeat": 2
+  },
+  {
+    "backend": "postgres",
+    "orders": 9600,
+    "clients": 1,
+    "workload": "aggregate",
+    "repeat": 2
+  },
+  {
+    "backend": "postgres",
+    "orders": 9600,
+    "clients": 1,
+    "workload": "aggregate",
+    "repeat": 3
+  },
+  {
+    "backend": "citus",
+    "orders": 9600,
+    "clients": 1,
+    "workload": "aggregate",
+    "repeat": 3
+  },
+  {
+    "backend": "citus",
+    "orders": 9600,
+    "clients": 1,
+    "workload": "aggregate",
+    "repeat": 4
+  },
+  {
+    "backend": "postgres",
+    "orders": 9600,
+    "clients": 1,
+    "workload": "aggregate",
+    "repeat": 4
+  },
+  {
+    "backend": "postgres",
+    "orders": 9600,
+    "clients": 1,
+    "workload": "aggregate",
+    "repeat": 5
+  },
+  {
+    "backend": "citus",
+    "orders": 9600,
+    "clients": 1,
+    "workload": "aggregate",
+    "repeat": 5
+  },
+  {
+    "backend": "postgres",
+    "orders": 9600,
+    "clients": 8,
+    "workload": "insert",
+    "repeat": 1
+  },
+  {
+    "backend": "citus",
+    "orders": 9600,
+    "clients": 8,
+    "workload": "insert",
+    "repeat": 1
+  },
+  {
+    "backend": "citus",
+    "orders": 9600,
+    "clients": 8,
+    "workload": "insert",
+    "repeat": 2
+  },
+  {
+    "backend": "postgres",
+    "orders": 9600,
+    "clients": 8,
+    "workload": "insert",
+    "repeat": 2
+  },
+  {
+    "backend": "postgres",
+    "orders": 9600,
+    "clients": 8,
+    "workload": "insert",
+    "repeat": 3
+  },
+  {
+    "backend": "citus",
+    "orders": 9600,
+    "clients": 8,
+    "workload": "insert",
+    "repeat": 3
+  },
+  {
+    "backend": "citus",
+    "orders": 9600,
+    "clients": 8,
+    "workload": "insert",
+    "repeat": 4
+  },
+  {
+    "backend": "postgres",
+    "orders": 9600,
+    "clients": 8,
+    "workload": "insert",
+    "repeat": 4
+  },
+  {
+    "backend": "postgres",
+    "orders": 9600,
+    "clients": 8,
+    "workload": "insert",
+    "repeat": 5
+  },
+  {
+    "backend": "citus",
+    "orders": 9600,
+    "clients": 8,
+    "workload": "insert",
+    "repeat": 5
+  },
+  {
+    "backend": "postgres",
+    "orders": 9600,
+    "clients": 8,
+    "workload": "recent",
+    "repeat": 1
+  },
+  {
+    "backend": "citus",
+    "orders": 9600,
+    "clients": 8,
+    "workload": "recent",
+    "repeat": 1
+  },
+  {
+    "backend": "citus",
+    "orders": 9600,
+    "clients": 8,
+    "workload": "recent",
+    "repeat": 2
+  },
+  {
+    "backend": "postgres",
+    "orders": 9600,
+    "clients": 8,
+    "workload": "recent",
+    "repeat": 2
+  },
+  {
+    "backend": "postgres",
+    "orders": 9600,
+    "clients": 8,
+    "workload": "recent",
+    "repeat": 3
+  },
+  {
+    "backend": "citus",
+    "orders": 9600,
+    "clients": 8,
+    "workload": "recent",
+    "repeat": 3
+  },
+  {
+    "backend": "citus",
+    "orders": 9600,
+    "clients": 8,
+    "workload": "recent",
+    "repeat": 4
+  },
+  {
+    "backend": "postgres",
+    "orders": 9600,
+    "clients": 8,
+    "workload": "recent",
+    "repeat": 4
+  },
+  {
+    "backend": "postgres",
+    "orders": 9600,
+    "clients": 8,
+    "workload": "recent",
+    "repeat": 5
+  },
+  {
+    "backend": "citus",
+    "orders": 9600,
+    "clients": 8,
+    "workload": "recent",
+    "repeat": 5
+  },
+  {
+    "backend": "postgres",
+    "orders": 9600,
+    "clients": 8,
+    "workload": "aggregate",
+    "repeat": 1
+  },
+  {
+    "backend": "citus",
+    "orders": 9600,
+    "clients": 8,
+    "workload": "aggregate",
+    "repeat": 1
+  },
+  {
+    "backend": "citus",
+    "orders": 9600,
+    "clients": 8,
+    "workload": "aggregate",
+    "repeat": 2
+  },
+  {
+    "backend": "postgres",
+    "orders": 9600,
+    "clients": 8,
+    "workload": "aggregate",
+    "repeat": 2
+  },
+  {
+    "backend": "postgres",
+    "orders": 9600,
+    "clients": 8,
+    "workload": "aggregate",
+    "repeat": 3
+  },
+  {
+    "backend": "citus",
+    "orders": 9600,
+    "clients": 8,
+    "workload": "aggregate",
+    "repeat": 3
+  },
+  {
+    "backend": "citus",
+    "orders": 9600,
+    "clients": 8,
+    "workload": "aggregate",
+    "repeat": 4
+  },
+  {
+    "backend": "postgres",
+    "orders": 9600,
+    "clients": 8,
+    "workload": "aggregate",
+    "repeat": 4
+  },
+  {
+    "backend": "postgres",
+    "orders": 9600,
+    "clients": 8,
+    "workload": "aggregate",
+    "repeat": 5
+  },
+  {
+    "backend": "citus",
+    "orders": 9600,
+    "clients": 8,
+    "workload": "aggregate",
+    "repeat": 5
+  },
+  {
+    "backend": "postgres",
+    "orders": 96000,
+    "clients": 1,
+    "workload": "insert",
+    "repeat": 1
+  },
+  {
+    "backend": "citus",
+    "orders": 96000,
+    "clients": 1,
+    "workload": "insert",
+    "repeat": 1
+  },
+  {
+    "backend": "citus",
+    "orders": 96000,
+    "clients": 1,
+    "workload": "insert",
+    "repeat": 2
+  },
+  {
+    "backend": "postgres",
+    "orders": 96000,
+    "clients": 1,
+    "workload": "insert",
+    "repeat": 2
+  },
+  {
+    "backend": "postgres",
+    "orders": 96000,
+    "clients": 1,
+    "workload": "insert",
+    "repeat": 3
+  },
+  {
+    "backend": "citus",
+    "orders": 96000,
+    "clients": 1,
+    "workload": "insert",
+    "repeat": 3
+  },
+  {
+    "backend": "citus",
+    "orders": 96000,
+    "clients": 1,
+    "workload": "insert",
+    "repeat": 4
+  },
+  {
+    "backend": "postgres",
+    "orders": 96000,
+    "clients": 1,
+    "workload": "insert",
+    "repeat": 4
+  },
+  {
+    "backend": "postgres",
+    "orders": 96000,
+    "clients": 1,
+    "workload": "insert",
+    "repeat": 5
+  },
+  {
+    "backend": "citus",
+    "orders": 96000,
+    "clients": 1,
+    "workload": "insert",
+    "repeat": 5
+  },
+  {
+    "backend": "postgres",
+    "orders": 96000,
+    "clients": 1,
+    "workload": "recent",
+    "repeat": 1
+  },
+  {
+    "backend": "citus",
+    "orders": 96000,
+    "clients": 1,
+    "workload": "recent",
+    "repeat": 1
+  },
+  {
+    "backend": "citus",
+    "orders": 96000,
+    "clients": 1,
+    "workload": "recent",
+    "repeat": 2
+  },
+  {
+    "backend": "postgres",
+    "orders": 96000,
+    "clients": 1,
+    "workload": "recent",
+    "repeat": 2
+  },
+  {
+    "backend": "postgres",
+    "orders": 96000,
+    "clients": 1,
+    "workload": "recent",
+    "repeat": 3
+  },
+  {
+    "backend": "citus",
+    "orders": 96000,
+    "clients": 1,
+    "workload": "recent",
+    "repeat": 3
+  },
+  {
+    "backend": "citus",
+    "orders": 96000,
+    "clients": 1,
+    "workload": "recent",
+    "repeat": 4
+  },
+  {
+    "backend": "postgres",
+    "orders": 96000,
+    "clients": 1,
+    "workload": "recent",
+    "repeat": 4
+  },
+  {
+    "backend": "postgres",
+    "orders": 96000,
+    "clients": 1,
+    "workload": "recent",
+    "repeat": 5
+  },
+  {
+    "backend": "citus",
+    "orders": 96000,
+    "clients": 1,
+    "workload": "recent",
+    "repeat": 5
+  },
+  {
+    "backend": "postgres",
+    "orders": 96000,
+    "clients": 1,
+    "workload": "aggregate",
+    "repeat": 1
+  },
+  {
+    "backend": "citus",
+    "orders": 96000,
+    "clients": 1,
+    "workload": "aggregate",
+    "repeat": 1
+  },
+  {
+    "backend": "citus",
+    "orders": 96000,
+    "clients": 1,
+    "workload": "aggregate",
+    "repeat": 2
+  },
+  {
+    "backend": "postgres",
+    "orders": 96000,
+    "clients": 1,
+    "workload": "aggregate",
+    "repeat": 2
+  },
+  {
+    "backend": "postgres",
+    "orders": 96000,
+    "clients": 1,
+    "workload": "aggregate",
+    "repeat": 3
+  },
+  {
+    "backend": "citus",
+    "orders": 96000,
+    "clients": 1,
+    "workload": "aggregate",
+    "repeat": 3
+  },
+  {
+    "backend": "citus",
+    "orders": 96000,
+    "clients": 1,
+    "workload": "aggregate",
+    "repeat": 4
+  },
+  {
+    "backend": "postgres",
+    "orders": 96000,
+    "clients": 1,
+    "workload": "aggregate",
+    "repeat": 4
+  },
+  {
+    "backend": "postgres",
+    "orders": 96000,
+    "clients": 1,
+    "workload": "aggregate",
+    "repeat": 5
+  },
+  {
+    "backend": "citus",
+    "orders": 96000,
+    "clients": 1,
+    "workload": "aggregate",
+    "repeat": 5
+  },
+  {
+    "backend": "postgres",
+    "orders": 96000,
+    "clients": 8,
+    "workload": "insert",
+    "repeat": 1
+  },
+  {
+    "backend": "citus",
+    "orders": 96000,
+    "clients": 8,
+    "workload": "insert",
+    "repeat": 1
+  },
+  {
+    "backend": "citus",
+    "orders": 96000,
+    "clients": 8,
+    "workload": "insert",
+    "repeat": 2
+  },
+  {
+    "backend": "postgres",
+    "orders": 96000,
+    "clients": 8,
+    "workload": "insert",
+    "repeat": 2
+  },
+  {
+    "backend": "postgres",
+    "orders": 96000,
+    "clients": 8,
+    "workload": "insert",
+    "repeat": 3
+  },
+  {
+    "backend": "citus",
+    "orders": 96000,
+    "clients": 8,
+    "workload": "insert",
+    "repeat": 3
+  },
+  {
+    "backend": "citus",
+    "orders": 96000,
+    "clients": 8,
+    "workload": "insert",
+    "repeat": 4
+  },
+  {
+    "backend": "postgres",
+    "orders": 96000,
+    "clients": 8,
+    "workload": "insert",
+    "repeat": 4
+  },
+  {
+    "backend": "postgres",
+    "orders": 96000,
+    "clients": 8,
+    "workload": "insert",
+    "repeat": 5
+  },
+  {
+    "backend": "citus",
+    "orders": 96000,
+    "clients": 8,
+    "workload": "insert",
+    "repeat": 5
+  },
+  {
+    "backend": "postgres",
+    "orders": 96000,
+    "clients": 8,
+    "workload": "recent",
+    "repeat": 1
+  },
+  {
+    "backend": "citus",
+    "orders": 96000,
+    "clients": 8,
+    "workload": "recent",
+    "repeat": 1
+  },
+  {
+    "backend": "citus",
+    "orders": 96000,
+    "clients": 8,
+    "workload": "recent",
+    "repeat": 2
+  },
+  {
+    "backend": "postgres",
+    "orders": 96000,
+    "clients": 8,
+    "workload": "recent",
+    "repeat": 2
+  },
+  {
+    "backend": "postgres",
+    "orders": 96000,
+    "clients": 8,
+    "workload": "recent",
+    "repeat": 3
+  },
+  {
+    "backend": "citus",
+    "orders": 96000,
+    "clients": 8,
+    "workload": "recent",
+    "repeat": 3
+  },
+  {
+    "backend": "citus",
+    "orders": 96000,
+    "clients": 8,
+    "workload": "recent",
+    "repeat": 4
+  },
+  {
+    "backend": "postgres",
+    "orders": 96000,
+    "clients": 8,
+    "workload": "recent",
+    "repeat": 4
+  },
+  {
+    "backend": "postgres",
+    "orders": 96000,
+    "clients": 8,
+    "workload": "recent",
+    "repeat": 5
+  },
+  {
+    "backend": "citus",
+    "orders": 96000,
+    "clients": 8,
+    "workload": "recent",
+    "repeat": 5
+  },
+  {
+    "backend": "postgres",
+    "orders": 96000,
+    "clients": 8,
+    "workload": "aggregate",
+    "repeat": 1
+  },
+  {
+    "backend": "citus",
+    "orders": 96000,
+    "clients": 8,
+    "workload": "aggregate",
+    "repeat": 1
+  },
+  {
+    "backend": "citus",
+    "orders": 96000,
+    "clients": 8,
+    "workload": "aggregate",
+    "repeat": 2
+  },
+  {
+    "backend": "postgres",
+    "orders": 96000,
+    "clients": 8,
+    "workload": "aggregate",
+    "repeat": 2
+  },
+  {
+    "backend": "postgres",
+    "orders": 96000,
+    "clients": 8,
+    "workload": "aggregate",
+    "repeat": 3
+  },
+  {
+    "backend": "citus",
+    "orders": 96000,
+    "clients": 8,
+    "workload": "aggregate",
+    "repeat": 3
+  },
+  {
+    "backend": "citus",
+    "orders": 96000,
+    "clients": 8,
+    "workload": "aggregate",
+    "repeat": 4
+  },
+  {
+    "backend": "postgres",
+    "orders": 96000,
+    "clients": 8,
+    "workload": "aggregate",
+    "repeat": 4
+  },
+  {
+    "backend": "postgres",
+    "orders": 96000,
+    "clients": 8,
+    "workload": "aggregate",
+    "repeat": 5
+  },
+  {
+    "backend": "citus",
+    "orders": 96000,
+    "clients": 8,
+    "workload": "aggregate",
+    "repeat": 5
+  }
+]

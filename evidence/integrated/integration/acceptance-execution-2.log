@@ -1,0 +1,37 @@
+PASS isolated port
+PASS coordinator health contract
+PASS queue completes normal order
+PASS receipt replay preserves one order
+PASS different intent cannot reuse key
+PASS operation idempotency start
+PASS operation start worker-3
+PASS operation idempotency add
+PASS operation add worker-3
+PASS operation idempotency rebalance
+Traceback (most recent call last):
+  File "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-shop/verify_integrated.py", line 191, in <module>
+    try:main()
+        ^^^^^^
+  File "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-shop/verify_integrated.py", line 118, in main
+    with ThreadPoolExecutor(max_workers=3) as pool:traffic=list(pool.map(accept,[1,2,3,4,5,6]))
+                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.14/Frameworks/Python.framework/Versions/3.12/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.14/Frameworks/Python.framework/Versions/3.12/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.14/Frameworks/Python.framework/Versions/3.12/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.14/Frameworks/Python.framework/Versions/3.12/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/opt/homebrew/Cellar/python@3.12/3.12.14/Frameworks/Python.framework/Versions/3.12/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-shop/verify_integrated.py", line 81, in accept
+    receipt=call('POST',f'/api/stores/{sid}/requests',body,expected=202)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-shop/verify_integrated.py", line 48, in call
+    raise RuntimeError(f'{method} {path}: HTTP {response.status_code} {response.text[:300]}')
+RuntimeError: POST /api/stores/4/requests: HTTP 503 {"error":{"code":"database_unavailable","message":"Эта операция с данными временно недоступна. Другие магазины могут работать."}}

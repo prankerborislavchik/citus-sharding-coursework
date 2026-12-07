@@ -1,0 +1,79 @@
+name: coursework-citus-integrated
+
+x-node: &node
+  image: citusdata/citus:alpine@sha256:410947f51244ba74cb936c32653d3f6d94ac8c7dd0992a96de99c7298cf7d908
+  cpus: 0.75
+  mem_limit: 512m
+  shm_size: 128m
+  environment:
+    POSTGRES_DB: citus_pilot
+    POSTGRES_USER: postgres
+    POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Run python3 pilot.py up first}
+    PGPASSWORD: ${POSTGRES_PASSWORD:?Run python3 pilot.py up first}
+    POSTGRES_HOST_AUTH_METHOD: scram-sha-256
+    POSTGRES_INITDB_ARGS: --auth-host=scram-sha-256
+    TZ: Europe/Moscow
+  command:
+    - postgres
+    - -c
+    - wal_level=logical
+    - -c
+    - max_replication_slots=32
+    - -c
+    - max_wal_senders=32
+    - -c
+    - max_logical_replication_workers=16
+    - -c
+    - max_worker_processes=32
+    - -c
+    - shared_buffers=64MB
+    - -c
+    - max_connections=60
+    - -c
+    - work_mem=4MB
+    - -c
+    - max_wal_size=256MB
+    - -c
+    - citus.node_conninfo=sslmode=disable
+  healthcheck:
+    test: [CMD-SHELL, 'psql -h 127.0.0.1 -U "$${POSTGRES_USER}" -d "$${POSTGRES_DB}" -v ON_ERROR_STOP=1 -Atc "SELECT citus_version()" >/dev/null']
+    interval: 3s
+    timeout: 5s
+    retries: 40
+    start_period: 10s
+  networks: [cluster]
+
+services:
+  coordinator:
+    <<: *node
+    ports:
+      - "127.0.0.1:61432:5432"
+    volumes:
+      - coordinator-data:/var/lib/postgresql
+  worker-1:
+    <<: *node
+    volumes:
+      - worker-1-data:/var/lib/postgresql
+  worker-2:
+    <<: *node
+    volumes:
+      - worker-2-data:/var/lib/postgresql
+
+  worker-3:
+    <<: *node
+    volumes:
+      - worker-3-data:/var/lib/postgresql
+
+networks:
+  cluster:
+    name: coursework-citus-integrated-network
+
+volumes:
+  coordinator-data:
+    name: coursework-citus-integrated-coordinator-data
+  worker-1-data:
+    name: coursework-citus-integrated-worker-1-data
+  worker-2-data:
+    name: coursework-citus-integrated-worker-2-data
+  worker-3-data:
+    name: coursework-citus-integrated-worker-3-data

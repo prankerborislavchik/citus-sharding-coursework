@@ -1,0 +1,229 @@
+{
+  "checks": [
+    {
+      "path": "/api/health",
+      "at": "2026-10-23T12:15:15.441384+00:00",
+      "status": 200,
+      "observation_id": "888b5f47-2aeb-49f3-a5a8-2f0f9e8f25f3",
+      "seconds": 0.05740916702779941
+    },
+    {
+      "path": "/api/stores/1/products?limit=1",
+      "at": "2026-10-23T12:15:15.442152+00:00",
+      "status": 200,
+      "observation_id": "d00ec66d-b5d2-4674-b879-7f441a8814a6",
+      "seconds": 0.07395416600047611
+    },
+    {
+      "path": "/api/stores/2/products?limit=1",
+      "at": "2026-10-23T12:15:15.442241+00:00",
+      "status": 200,
+      "observation_id": "741dd0ba-fa96-4e45-9f05-af207473560e",
+      "seconds": 0.07043800002429634
+    },
+    {
+      "path": "/api/analytics",
+      "at": "2026-10-23T12:15:15.442310+00:00",
+      "status": 200,
+      "observation_id": "798b4060-a936-4a35-b2d9-65303083b22f",
+      "seconds": 0.1339997500181198
+    },
+    {
+      "path": "/api/health",
+      "at": "2026-10-23T12:15:17.580898+00:00",
+      "status": 200,
+      "observation_id": "fa3c2ef9-c18d-4289-99f5-ce258bf2f3f2",
+      "seconds": 0.02721683299751021
+    },
+    {
+      "path": "/api/stores/1/products?limit=1",
+      "at": "2026-10-23T12:15:17.581047+00:00",
+      "status": 200,
+      "observation_id": "1f71085d-6aab-4cee-ab19-20137d07abd6",
+      "seconds": 0.0502545409835875
+    },
+    {
+      "path": "/api/stores/2/products?limit=1",
+      "at": "2026-10-23T12:15:17.581137+00:00",
+      "status": 200,
+      "observation_id": "e1c7b0fd-84ce-4604-9c55-6c4c099146a0",
+      "seconds": 0.04838525000377558
+    },
+    {
+      "path": "/api/analytics",
+      "at": "2026-10-23T12:15:17.581206+00:00",
+      "status": 200,
+      "observation_id": "071d5778-b44e-439d-bd60-fc183915d36a",
+      "seconds": 0.15428979197167791
+    },
+    {
+      "path": "/api/health",
+      "at": "2026-10-23T12:15:19.739864+00:00",
+      "status": 200,
+      "observation_id": "439fda00-27d2-4686-a142-07fd7f1f0461",
+      "seconds": 0.0627645000058692
+    },
+    {
+      "path": "/api/stores/1/products?limit=1",
+      "at": "2026-10-23T12:15:19.740505+00:00",
+      "status": 200,
+      "observation_id": "be4e1649-e8ab-47a0-8eb2-499f61aca58c",
+      "seconds": 0.11006499998620711
+    },
+    {
+      "path": "/api/stores/2/products?limit=1",
+      "at": "2026-10-23T12:15:19.740748+00:00",
+      "status": 200,
+      "observation_id": "98a52753-30d2-433a-a0e9-0d6280ef4650",
+      "seconds": 0.1059892920020502
+    },
+    {
+      "path": "/api/analytics",
+      "at": "2026-10-23T12:15:19.740928+00:00",
+      "status": 200,
+      "observation_id": "ea9923a4-ad89-4b90-b1c1-53dfc7109e8b",
+      "seconds": 0.3590797499928158
+    },
+    {
+      "path": "/api/health",
+      "at": "2026-10-23T12:15:22.107384+00:00",
+      "status": 200,
+      "observation_id": "b650a562-58fc-4854-baf1-7ab58d49a4f1",
+      "seconds": 0.15377825000905432
+    },
+    {
+      "path": "/api/stores/1/products?limit=1",
+      "at": "2026-10-23T12:15:22.109622+00:00",
+      "status": 200,
+      "observation_id": "a99dd60d-0ef9-4e23-a4c6-33b8dd897469",
+      "seconds": 0.527240624971455
+    },
+    {
+      "path": "/api/stores/2/products?limit=1",
+      "at": "2026-10-23T12:15:22.110121+00:00",
+      "status": 200,
+      "observation_id": "eef43dba-1313-4ea0-8dba-d32d3311ee9c",
+      "seconds": 0.5754553330189083
+    },
+    {
+      "path": "/api/analytics",
+      "at": "2026-10-23T12:15:22.110375+00:00",
+      "status": 200,
+      "observation_id": "3391622c-b7d5-4247-afee-59b8bcc5c877",
+      "seconds": 1.0885646670067217
+    },
+    {
+      "path": "/api/health",
+      "at": "2026-10-23T12:15:25.206756+00:00",
+      "status": 200,
+      "observation_id": "dff5d7d8-dbcd-4373-bd37-4fb1b2324d2f",
+      "seconds": 0.031081957975402474
+    },
+    {
+      "path": "/api/stores/1/products?limit=1",
+      "at": "2026-10-23T12:15:25.207050+00:00",
+      "status": 200,
+      "observation_id": "4886b41c-1230-4bd6-992b-1326aa58256c",
+      "seconds": 0.05194337500142865
+    },
+    {
+      "path": "/api/stores/2/products?limit=1",
+      "at": "2026-10-23T12:15:25.207186+00:00",
+      "status": 200,
+      "observation_id": "d57c706d-21d1-4ed3-a86b-bca57ec2cacf",
+      "seconds": 0.05076245797681622
+    },
+    {
+      "path": "/api/analytics",
+      "at": "2026-10-23T12:15:25.207425+00:00",
+      "status": 200,
+      "observation_id": "d65edd65-309d-46c2-85f7-28db4c879b76",
+      "seconds": 0.17379387500113808
+    },
+    {
+      "path": "/api/health",
+      "at": "2026-10-23T12:15:27.389939+00:00",
+      "status": 200,
+      "observation_id": "558496a3-de1c-44de-9adb-37ba80f3bdc9",
+      "seconds": 0.04927858299924992
+    },
+    {
+      "path": "/api/stores/1/products?limit=1",
+      "at": "2026-10-23T12:15:27.392581+00:00",
+      "status": 200,
+      "observation_id": "fa716e29-1b2a-4d1c-b4da-82f632df94e9",
+      "seconds": 0.07288595900172368
+    },
+    {
+      "path": "/api/stores/2/products?limit=1",
+      "at": "2026-10-23T12:15:27.393983+00:00",
+      "status": 200,
+      "observation_id": "64b303af-faff-410d-9b60-510c4cdfd1a8",
+      "seconds": 0.06884079100564122
+    },
+    {
+      "path": "/api/analytics",
+      "at": "2026-10-23T12:15:27.394449+00:00",
+      "status": 200,
+      "observation_id": "a83185f0-1c31-4e31-97dd-4a3353359b41",
+      "seconds": 0.17321391697623767
+    },
+    {
+      "path": "/api/health",
+      "at": "2026-10-23T12:15:29.572437+00:00",
+      "status": 200,
+      "observation_id": "8093de98-82de-4856-8808-b87edbfd8ef8",
+      "seconds": 0.10904954199213535
+    },
+    {
+      "path": "/api/stores/1/products?limit=1",
+      "at": "2026-10-23T12:15:29.573833+00:00",
+      "status": 200,
+      "observation_id": "6bd03755-a06b-4dce-a5c7-e15f56166baf",
+      "seconds": 0.13778170899604447
+    },
+    {
+      "path": "/api/stores/2/products?limit=1",
+      "at": "2026-10-23T12:15:29.582685+00:00",
+      "status": 200,
+      "observation_id": "bdbbf460-ca57-47fa-8f0c-25e47742875c",
+      "seconds": 0.12772883399156854
+    },
+    {
+      "path": "/api/analytics",
+      "at": "2026-10-23T12:15:29.583961+00:00",
+      "status": 200,
+      "observation_id": "1a9a05ec-6d1b-4c2f-9fb1-dc217de028b6",
+      "seconds": 0.2656605829834007
+    },
+    {
+      "path": "/api/health",
+      "at": "2026-10-23T12:15:31.857318+00:00",
+      "status": 200,
+      "observation_id": "ed956ecc-ce07-4c8f-bb2b-c86333d51422",
+      "seconds": 0.31227699998999014
+    },
+    {
+      "path": "/api/stores/1/products?limit=1",
+      "at": "2026-10-23T12:15:31.859613+00:00",
+      "status": 200,
+      "observation_id": "3e19b165-1646-4ad5-a8bd-8a1e26f7c7b8",
+      "seconds": 0.5729335830255877
+    },
+    {
+      "path": "/api/stores/2/products?limit=1",
+      "at": "2026-10-23T12:15:31.861309+00:00",
+      "status": 200,
+      "observation_id": "7f87a013-66a0-481a-8985-875603a5069e",
+      "seconds": 0.539179207989946
+    },
+    {
+      "path": "/api/analytics",
+      "at": "2026-10-23T12:15:31.868184+00:00",
+      "status": 200,
+      "observation_id": "fe72a47b-3e71-45d7-809d-800600979cc8",
+      "seconds": 1.0253670410020277
+    }
+  ],
+  "all_200": true
+}

@@ -1,0 +1,26 @@
+# Local secrets, environments and run-time data
+**/.env
+**/.env.*
+**/.venv/
+**/venv/
+**/__pycache__/
+**/*.py[cod]
+**/.pytest_cache/
+**/.mypy_cache/
+**/.DS_Store
+**/*.pem
+**/*.key
+**/*.p12
+**/*.pfx
+source/bootstrap/citus-pilot/evidence/
+source/bootstrap/citus-shop/evidence/
+source/integrated/citus-integrated/evidence/
+source/integrated/citus-observability/state/
+source/integrated/citus-observability/evidence/
+**/.pgpass
+**/id_rsa
+**/id_ed25519
+**/node_modules/
+**/pgdata/
+**/postgres-data/
+**/*.sqlite3

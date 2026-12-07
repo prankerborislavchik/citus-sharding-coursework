@@ -1,0 +1,112 @@
+{
+  "run_id": "postgres-9600-1-insert-r5",
+  "backend": "postgres",
+  "orders": 9600,
+  "clients": 1,
+  "workload": "insert",
+  "repeat": 5,
+  "phase": "measured",
+  "operations": 1632,
+  "warmup_operations": 32,
+  "generator_protocol": "spawn-per-client/v1",
+  "samples_file": "postgres-9600-1-insert-r5.csv",
+  "status": "complete",
+  "validation": {
+    "ok": true,
+    "invariants": {
+      "orders_without_customer": 0,
+      "items_without_order": 0,
+      "items_without_product": 0,
+      "empty_orders": 0
+    },
+    "original_fingerprint_equal": true,
+    "committed_orders_equal": true,
+    "final_orders": 11264,
+    "final_items": 22528,
+    "read_responses_equal": true
+  },
+  "started_utc": "2026-10-22T23:29:36.197131+00:00",
+  "resources": [
+    {
+      "utc": "2026-10-22T23:29:42.235307+00:00",
+      "load": [
+        3.2255859375,
+        2.85986328125,
+        4.052734375
+      ],
+      "cpu_count": 10,
+      "swap": "vm.swapusage: total = 8192.00M  used = 6727.75M  free = 1464.25M  (encrypted)",
+      "vm_stat": "Mach Virtual Memory Statistics: (page size of 16384 bytes)\nPages free:                                     9472.\nPages active:                                 227890.\nPages inactive:                               220548.\nPages speculative:                               728.\nPages throttled:                                   0.\nPages wired down:                             186391.\nPages purgeable:                                2839.\n\"Translation faults\":                     3466934434.\nPages copy-on-write:                        31485646.\nPages zero filled:                        1724509784.\nPages reactivated:                        1858295933.\nPages purged:                               99499922.\nFile-backed pages:                            150211.\nAnonymous pages:                              298955.\nPages stored in compressor:                   736919.\nPages occupied by compressor:                 363804.\nDecompressions:                           1921563966.\nCompressions:                             2010333961.\nPageins:                                    98098671.\nPageouts:                                     372589.\nSwapins:                                    25013207.\nSwapouts:                                   27926019.",
+      "containers": [
+        {
+          "BlockIO": "25.4MB / 34.9MB",
+          "CPUPerc": "3.01%",
+          "Container": "979b0ebbc551c614c2a8fa2c22ec79cbe6f03a82ae3be67fbced6f630bd0f695",
+          "ID": "979b0ebbc551",
+          "MemPerc": "4.03%",
+          "MemUsage": "61.9MiB / 1.5GiB",
+          "Name": "coursework-citus-benchmark-bench-postgres-1",
+          "NetIO": "3MB / 24.4MB",
+          "PIDs": "10"
+        }
+      ],
+      "background_cpu_percent": 0,
+      "docker_stats_available": true
+    },
+    {
+      "utc": "2026-10-22T23:29:45.805811+00:00",
+      "load": [
+        3.2255859375,
+        2.85986328125,
+        4.052734375
+      ],
+      "cpu_count": 10,
+      "swap": "vm.swapusage: total = 8192.00M  used = 6727.75M  free = 1464.25M  (encrypted)",
+      "vm_stat": "Mach Virtual Memory Statistics: (page size of 16384 bytes)\nPages free:                                    14420.\nPages active:                                 215129.\nPages inactive:                               213623.\nPages speculative:                               691.\nPages throttled:                                   0.\nPages wired down:                             198105.\nPages purgeable:                                 160.\n\"Translation faults\":                     3467027595.\nPages copy-on-write:                        31489832.\nPages zero filled:                        1724559620.\nPages reactivated:                        1858327603.\nPages purged:                               99501053.\nFile-backed pages:                            146277.\nAnonymous pages:                              283166.\nPages stored in compressor:                   741641.\nPages occupied by compressor:                 366865.\nDecompressions:                           1921584138.\nCompressions:                             2010359728.\nPageins:                                    98107006.\nPageouts:                                     372589.\nSwapins:                                    25013235.\nSwapouts:                                   27926019.",
+      "containers": [
+        {
+          "BlockIO": "25.4MB / 57.3MB",
+          "CPUPerc": "3.50%",
+          "Container": "979b0ebbc551c614c2a8fa2c22ec79cbe6f03a82ae3be67fbced6f630bd0f695",
+          "ID": "979b0ebbc551",
+          "MemPerc": "4.03%",
+          "MemUsage": "61.93MiB / 1.5GiB",
+          "Name": "coursework-citus-benchmark-bench-postgres-1",
+          "NetIO": "5.69MB / 26.1MB",
+          "PIDs": "10"
+        }
+      ],
+      "background_cpu_percent": 0,
+      "docker_stats_available": true
+    }
+  ],
+  "swap_pages_per_second": 7.8544980426492,
+  "environment_ok": true,
+  "controlled": true,
+  "client_cpu_metrics": [
+    {
+      "client_id": 0,
+      "pid": 48079,
+      "backend_pid": 94,
+      "started_perf": 218565.761414666,
+      "finished_perf": 218568.274450666,
+      "cpu_seconds": 0.344636,
+      "elapsed_seconds": 2.5130360000184737,
+      "cpu_ratio": 0.1371393008287452
+    }
+  ],
+  "started_perf": 218565.761340666,
+  "connection_backend_pids": [
+    94
+  ],
+  "elapsed_seconds": 2.5131099999998696,
+  "client_cpu_seconds": 0.344636,
+  "generator_cpu_ratio": 0.1371393008287452,
+  "parent_cpu_seconds": 0.002124000000000237,
+  "parent_cpu_ratio": 0.0008451679393263116,
+  "parent_cpu_ok": true,
+  "generator_cpu_ok": true,
+  "measured_started_utc": "2026-10-22T23:29:42.259411+00:00",
+  "measured_finished_utc": "2026-10-22T23:29:44.772521+00:00",
+  "configuration_id": "f08be6b3856a0a8ecfb29043e2efe303668687f35de1bcabf5572ab07ed374ff"
+}

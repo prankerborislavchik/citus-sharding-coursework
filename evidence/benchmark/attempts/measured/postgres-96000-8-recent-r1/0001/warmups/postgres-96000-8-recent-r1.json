@@ -1,0 +1,427 @@
+{
+  "client_cpu_metrics": [
+    {
+      "client_id": 0,
+      "pid": 25255,
+      "backend_pid": 94,
+      "started_perf": 247787.15751625,
+      "finished_perf": 247787.209314375,
+      "cpu_seconds": 0.0013259999999999939,
+      "elapsed_seconds": 0.051798125001369044,
+      "cpu_ratio": 0.025599382216343683
+    },
+    {
+      "client_id": 1,
+      "pid": 25256,
+      "backend_pid": 100,
+      "started_perf": 247787.157529541,
+      "finished_perf": 247787.206197083,
+      "cpu_seconds": 0.0013639999999999763,
+      "elapsed_seconds": 0.04866754199611023,
+      "cpu_ratio": 0.028026893162366708
+    },
+    {
+      "client_id": 2,
+      "pid": 25257,
+      "backend_pid": 97,
+      "started_perf": 247787.157546208,
+      "finished_perf": 247787.204752333,
+      "cpu_seconds": 0.0013500000000000179,
+      "elapsed_seconds": 0.04720612498931587,
+      "cpu_ratio": 0.02859798384861207
+    },
+    {
+      "client_id": 3,
+      "pid": 25258,
+      "backend_pid": 95,
+      "started_perf": 247787.157553416,
+      "finished_perf": 247787.203774458,
+      "cpu_seconds": 0.0014290000000000136,
+      "elapsed_seconds": 0.04622104199370369,
+      "cpu_ratio": 0.030916654803988936
+    },
+    {
+      "client_id": 4,
+      "pid": 25259,
+      "backend_pid": 96,
+      "started_perf": 247787.157549583,
+      "finished_perf": 247787.207718333,
+      "cpu_seconds": 0.0014440000000000008,
+      "elapsed_seconds": 0.050168749992735684,
+      "cpu_ratio": 0.028782857858907957
+    },
+    {
+      "client_id": 5,
+      "pid": 25260,
+      "backend_pid": 98,
+      "started_perf": 247787.157575375,
+      "finished_perf": 247787.201374083,
+      "cpu_seconds": 0.0016660000000000008,
+      "elapsed_seconds": 0.04379870800767094,
+      "cpu_ratio": 0.0380376516975847
+    },
+    {
+      "client_id": 6,
+      "pid": 25261,
+      "backend_pid": 93,
+      "started_perf": 247787.157603666,
+      "finished_perf": 247787.200672791,
+      "cpu_seconds": 0.00138000000000002,
+      "elapsed_seconds": 0.04306912497850135,
+      "cpu_ratio": 0.03204151467411677
+    },
+    {
+      "client_id": 7,
+      "pid": 25262,
+      "backend_pid": 99,
+      "started_perf": 247787.157795541,
+      "finished_perf": 247787.208841791,
+      "cpu_seconds": 0.0012299999999999811,
+      "elapsed_seconds": 0.05104625000967644,
+      "cpu_ratio": 0.024095795475021563
+    }
+  ],
+  "generator_protocol": "spawn-per-client/v1",
+  "started_perf": 247787.15748275,
+  "connection_backend_pids": [
+    94,
+    100,
+    97,
+    95,
+    96,
+    98,
+    93,
+    99
+  ],
+  "elapsed_seconds": 0.05183162502362393,
+  "client_cpu_seconds": 0.011189000000000004,
+  "generator_cpu_ratio": 0.0380376516975847,
+  "parent_cpu_seconds": 0.0007679999999936626,
+  "parent_cpu_ratio": 0.014817208598874181,
+  "parent_cpu_ok": true,
+  "generator_cpu_ok": true,
+  "measured_started_utc": "2026-10-23T09:08:05.806462+00:00",
+  "measured_finished_utc": "2026-10-23T09:08:05.858294+00:00",
+  "samples": [
+    {
+      "run_id": "postgres-96000-8-recent-r1",
+      "client_id": 0,
+      "sequence": 0,
+      "phase": "warmup",
+      "latency_ms": 19.183124997653067,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "postgres-96000-8-recent-r1",
+      "client_id": 1,
+      "sequence": 1,
+      "phase": "warmup",
+      "latency_ms": 17.358207987854257,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "postgres-96000-8-recent-r1",
+      "client_id": 2,
+      "sequence": 2,
+      "phase": "warmup",
+      "latency_ms": 16.052958002546802,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "postgres-96000-8-recent-r1",
+      "client_id": 3,
+      "sequence": 3,
+      "phase": "warmup",
+      "latency_ms": 15.989208011887968,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "postgres-96000-8-recent-r1",
+      "client_id": 4,
+      "sequence": 4,
+      "phase": "warmup",
+      "latency_ms": 16.95291601936333,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "postgres-96000-8-recent-r1",
+      "client_id": 5,
+      "sequence": 5,
+      "phase": "warmup",
+      "latency_ms": 15.703334007412195,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "postgres-96000-8-recent-r1",
+      "client_id": 6,
+      "sequence": 6,
+      "phase": "warmup",
+      "latency_ms": 15.9140000178013,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "postgres-96000-8-recent-r1",
+      "client_id": 7,
+      "sequence": 7,
+      "phase": "warmup",
+      "latency_ms": 20.43304097605869,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "postgres-96000-8-recent-r1",
+      "client_id": 0,
+      "sequence": 8,
+      "phase": "warmup",
+      "latency_ms": 8.332584024174139,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "postgres-96000-8-recent-r1",
+      "client_id": 1,
+      "sequence": 9,
+      "phase": "warmup",
+      "latency_ms": 7.782416010741144,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "postgres-96000-8-recent-r1",
+      "client_id": 2,
+      "sequence": 10,
+      "phase": "warmup",
+      "latency_ms": 8.9129590196535,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "postgres-96000-8-recent-r1",
+      "client_id": 3,
+      "sequence": 11,
+      "phase": "warmup",
+      "latency_ms": 8.225291996495798,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "postgres-96000-8-recent-r1",
+      "client_id": 4,
+      "sequence": 12,
+      "phase": "warmup",
+      "latency_ms": 9.389500017277896,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "postgres-96000-8-recent-r1",
+      "client_id": 5,
+      "sequence": 13,
+      "phase": "warmup",
+      "latency_ms": 8.46375001128763,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "postgres-96000-8-recent-r1",
+      "client_id": 6,
+      "sequence": 14,
+      "phase": "warmup",
+      "latency_ms": 8.893332997104153,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "postgres-96000-8-recent-r1",
+      "client_id": 7,
+      "sequence": 15,
+      "phase": "warmup",
+      "latency_ms": 9.131333994446322,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "postgres-96000-8-recent-r1",
+      "client_id": 0,
+      "sequence": 16,
+      "phase": "warmup",
+      "latency_ms": 16.123332985443994,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "postgres-96000-8-recent-r1",
+      "client_id": 1,
+      "sequence": 17,
+      "phase": "warmup",
+      "latency_ms": 7.669541984796524,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "postgres-96000-8-recent-r1",
+      "client_id": 2,
+      "sequence": 18,
+      "phase": "warmup",
+      "latency_ms": 7.655666006030515,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "postgres-96000-8-recent-r1",
+      "client_id": 3,
+      "sequence": 19,
+      "phase": "warmup",
+      "latency_ms": 9.106708021136,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "postgres-96000-8-recent-r1",
+      "client_id": 4,
+      "sequence": 20,
+      "phase": "warmup",
+      "latency_ms": 8.372790995053947,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "postgres-96000-8-recent-r1",
+      "client_id": 5,
+      "sequence": 21,
+      "phase": "warmup",
+      "latency_ms": 7.4512920109555125,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "postgres-96000-8-recent-r1",
+      "client_id": 6,
+      "sequence": 22,
+      "phase": "warmup",
+      "latency_ms": 7.757082988973707,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "postgres-96000-8-recent-r1",
+      "client_id": 7,
+      "sequence": 23,
+      "phase": "warmup",
+      "latency_ms": 13.278833008371294,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "postgres-96000-8-recent-r1",
+      "client_id": 0,
+      "sequence": 24,
+      "phase": "warmup",
+      "latency_ms": 8.142874983604997,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "postgres-96000-8-recent-r1",
+      "client_id": 1,
+      "sequence": 25,
+      "phase": "warmup",
+      "latency_ms": 15.835707978112623,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "postgres-96000-8-recent-r1",
+      "client_id": 2,
+      "sequence": 26,
+      "phase": "warmup",
+      "latency_ms": 14.564125012839213,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "postgres-96000-8-recent-r1",
+      "client_id": 3,
+      "sequence": 27,
+      "phase": "warmup",
+      "latency_ms": 12.87879201117903,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "postgres-96000-8-recent-r1",
+      "client_id": 4,
+      "sequence": 28,
+      "phase": "warmup",
+      "latency_ms": 15.434457978699356,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "postgres-96000-8-recent-r1",
+      "client_id": 5,
+      "sequence": 29,
+      "phase": "warmup",
+      "latency_ms": 12.133582989918068,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "postgres-96000-8-recent-r1",
+      "client_id": 6,
+      "sequence": 30,
+      "phase": "warmup",
+      "latency_ms": 10.484333004569635,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "postgres-96000-8-recent-r1",
+      "client_id": 7,
+      "sequence": 31,
+      "phase": "warmup",
+      "latency_ms": 8.182833000319079,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    }
+  ]
+}

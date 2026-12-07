@@ -1,0 +1,117 @@
+INFO:     Started server process [59299]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8080 (Press CTRL+C to quit)
+INFO:     127.0.0.1:63146 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63240 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63324 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63410 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63494 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63531 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63575 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63661 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63739 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63816 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63884 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63935 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63979 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64120 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64182 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64257 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64330 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64340 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64416 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64490 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64570 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64672 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64754 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64828 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64837 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64912 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65008 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65105 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65195 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65287 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65319 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65372 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65448 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65528 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49212 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49311 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49397 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49432 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49485 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49571 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49626 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49722 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49823 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49888 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49906 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49966 - "GET /api/health HTTP/1.1" 200 OK
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:50030 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50105 - "GET /api/health HTTP/1.1" 200 OK
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:50208 - "GET /api/health HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:50230 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50361 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50441 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50515 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50581 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50589 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50646 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50717 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50791 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50881 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50982 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50991 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51060 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51122 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51194 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51252 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51321 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51360 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51366 - "GET /api/stores/1/orders/e50356ef-e16e-46d7-87da-a92e44ca9815 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51395 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51409 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51487 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51537 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51597 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51673 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51786 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51862 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51874 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51954 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52024 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52098 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52172 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52269 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52338 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52373 - "GET /api/health HTTP/1.1" 200 OK
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52436 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52506 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52580 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52659 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52735 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52764 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52821 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52898 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52953 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53019 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53093 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53149 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53199 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53279 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53342 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53432 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53458 - "GET /api/health HTTP/1.1" 200 OK
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:53616 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53711 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53755 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53771 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53828 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53903 - "GET /api/health HTTP/1.1" 200 OK

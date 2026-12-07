@@ -1,0 +1,26 @@
+{
+  "started_at": "2026-10-23T12:10:22.048418+00:00",
+  "checks": [
+    {
+      "name": "functional stage completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "isolated coordinator",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "correlations": [],
+  "connection_retries": [
+    {
+      "at": "2026-10-23T12:10:25.122763+00:00",
+      "error_type": "ConnectionTimeout"
+    }
+  ],
+  "success": false,
+  "error_type": "QueryCanceled",
+  "error": "canceling statement due to statement timeout",
+  "finished_at": "2026-10-23T12:10:41.644602+00:00"
+}

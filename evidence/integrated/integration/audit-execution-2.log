@@ -1,0 +1,11 @@
+PASS functional stage completed
+Traceback (most recent call last):
+  File "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-shop/audit_integrated.py", line 41, in <module>
+    with db.connect() as c:
+         ^^^^^^^^^^^^
+  File "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-shop/shop/db.py", line 31, in connect
+    return psycopg.connect(host='127.0.0.1', port=int(values.get('POSTGRES_PORT', '56432')), dbname='citus_pilot',
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-shop/.venv/lib/python3.12/site-packages/psycopg/connection.py", line 126, in connect
+    raise last_ex.with_traceback(None)
+psycopg.errors.ConnectionTimeout: connection timeout expired

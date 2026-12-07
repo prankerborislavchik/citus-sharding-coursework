@@ -1,0 +1,36 @@
+{
+  "read_order_finished_at": "2026-10-23T11:54:14.670087+00:00",
+  "url": "http://127.0.0.1:8080/api/stores/6/orders/dcb12094-4296-40ac-b808-955999e73a74",
+  "http_status": 200,
+  "observation_id": "0a7aa754-71e0-411a-870f-87d58384c9e1",
+  "order": {
+    "store_id": 6,
+    "order_id": "dcb12094-4296-40ac-b808-955999e73a74",
+    "customer_id": 1,
+    "customer_name": "Покупатель 01 · магазин 06",
+    "status": "new",
+    "created_at": "2026-10-23T11:52:25.046858+00:00",
+    "items": [
+      {
+        "line_no": 1,
+        "product_id": 1,
+        "title": "Essence Mascara Lash Princess",
+        "quantity": 1,
+        "unit_price": "9.99",
+        "line_total": "9.99"
+      }
+    ],
+    "total": "9.99"
+  },
+  "jobs": [
+    {
+      "job_id": 1,
+      "state": "finished",
+      "job_type": "rebalance",
+      "description": "Rebalance all colocation groups",
+      "started_at": "2026-10-23 11:52:07.890872+00:00",
+      "finished_at": "2026-10-23 11:54:03.751123+00:00"
+    }
+  ],
+  "read_jobs_finished_at": "2026-10-23T11:54:14.694015+00:00"
+}

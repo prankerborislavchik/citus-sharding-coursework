@@ -1,0 +1,259 @@
+INFO:     Started server process [53454]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8080 (Press CTRL+C to quit)
+INFO:     127.0.0.1:60148 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60148 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60148 - "GET /api/stores/1/customers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60148 - "GET /api/stores/1/products?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60148 - "POST /api/stores/1/requests HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:60148 - "GET /api/stores/1/requests/c9a83c3d-2a62-4ac2-a88e-430a27dbfe5a HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60148 - "GET /api/stores/1/requests/c9a83c3d-2a62-4ac2-a88e-430a27dbfe5a HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60148 - "GET /api/stores/1/requests/c9a83c3d-2a62-4ac2-a88e-430a27dbfe5a HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60148 - "GET /api/stores/1/requests/c9a83c3d-2a62-4ac2-a88e-430a27dbfe5a HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60326 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60148 - "GET /api/stores/1/orders/c9a83c3d-2a62-4ac2-a88e-430a27dbfe5a HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60148 - "POST /api/stores/1/requests HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:60148 - "POST /api/stores/1/requests HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:60148 - "POST /api/cluster/operations HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:60148 - "POST /api/cluster/operations HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:60377 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60148 - "GET /api/cluster/operations/f67ad122-2d95-43ec-ba7e-33182ffd80d6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60148 - "GET /api/cluster/operations/f67ad122-2d95-43ec-ba7e-33182ffd80d6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60420 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60148 - "GET /api/cluster/operations/f67ad122-2d95-43ec-ba7e-33182ffd80d6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60148 - "GET /api/cluster/operations/f67ad122-2d95-43ec-ba7e-33182ffd80d6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60148 - "GET /api/cluster/operations/f67ad122-2d95-43ec-ba7e-33182ffd80d6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60442 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60148 - "GET /api/cluster/operations/f67ad122-2d95-43ec-ba7e-33182ffd80d6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60148 - "GET /api/cluster/operations/f67ad122-2d95-43ec-ba7e-33182ffd80d6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60148 - "GET /api/cluster/operations/f67ad122-2d95-43ec-ba7e-33182ffd80d6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60148 - "GET /api/cluster/operations/f67ad122-2d95-43ec-ba7e-33182ffd80d6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60148 - "GET /api/cluster/operations/f67ad122-2d95-43ec-ba7e-33182ffd80d6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60148 - "GET /api/cluster/operations/f67ad122-2d95-43ec-ba7e-33182ffd80d6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60148 - "GET /api/cluster/operations/f67ad122-2d95-43ec-ba7e-33182ffd80d6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60148 - "POST /api/cluster/operations HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:60148 - "POST /api/cluster/operations HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:60148 - "GET /api/cluster/operations/21f4b0e8-6c48-455c-8716-b88b01af66b9 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60148 - "GET /api/cluster/operations/21f4b0e8-6c48-455c-8716-b88b01af66b9 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60148 - "GET /api/cluster/operations/21f4b0e8-6c48-455c-8716-b88b01af66b9 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60148 - "GET /api/cluster/operations/21f4b0e8-6c48-455c-8716-b88b01af66b9 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60562 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60148 - "GET /api/cluster/operations/21f4b0e8-6c48-455c-8716-b88b01af66b9 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60148 - "GET /api/cluster/operations/21f4b0e8-6c48-455c-8716-b88b01af66b9 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60148 - "GET /api/cluster/operations/21f4b0e8-6c48-455c-8716-b88b01af66b9 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60148 - "GET /api/cluster/operations/21f4b0e8-6c48-455c-8716-b88b01af66b9 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60148 - "GET /api/cluster/operations/21f4b0e8-6c48-455c-8716-b88b01af66b9 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60148 - "GET /api/cluster/operations/21f4b0e8-6c48-455c-8716-b88b01af66b9 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60635 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60148 - "POST /api/cluster/operations HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:60148 - "POST /api/cluster/operations HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:60688 - "GET /api/stores/2/customers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60687 - "GET /api/stores/3/customers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60148 - "GET /api/stores/1/customers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60688 - "GET /api/stores/2/products?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60687 - "GET /api/stores/3/products?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60148 - "GET /api/stores/1/products?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60688 - "POST /api/stores/2/requests HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:60713 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60688 - "GET /api/stores/4/customers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60148 - "POST /api/stores/1/requests HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:60687 - "POST /api/stores/3/requests HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:60687 - "GET /api/stores/6/customers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60688 - "GET /api/stores/4/products?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60148 - "GET /api/stores/5/customers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60687 - "GET /api/stores/6/products?limit=1 HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:60688 - "POST /api/stores/4/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:60148 - "GET /api/stores/5/products?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60688 - "GET /api/stores/6/products?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60148 - "POST /api/stores/5/requests HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:60688 - "POST /api/stores/6/requests HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:60814 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60851 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60904 - "GET /api/health HTTP/1.1" 200 OK
+cluster worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:61009 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61071 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61246 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61295 - "GET /api/health HTTP/1.1" 200 OK
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:61365 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61419 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61439 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61524 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61634 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61742 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61835 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61964 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61991 - "GET /api/stores/6/orders/dcb12094-4296-40ac-b808-955999e73a74 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62074 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62083 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62175 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62270 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62368 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62446 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62542 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62645 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62660 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62753 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62829 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62911 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62993 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63089 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63173 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63186 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63298 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63419 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63503 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63626 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63652 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63652 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63714 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63652 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63652 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63796 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63813 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63796 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63889 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63796 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63796 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63962 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63796 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63796 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63796 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64068 - "GET /api/health HTTP/1.1" 200 OK
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:63796 - "GET /api/cluster HTTP/1.1" 500 Internal Server Error
+queue worker will retry after ConnectionTimeout
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-shop/.venv/lib/python3.12/site-packages/uvicorn/protocols/http/h11_impl.py", line 411, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-shop/.venv/lib/python3.12/site-packages/uvicorn/middleware/proxy_headers.py", line 63, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-shop/.venv/lib/python3.12/site-packages/fastapi/applications.py", line 1194, in __call__
+    await super().__call__(scope, receive, send)
+  File "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-shop/.venv/lib/python3.12/site-packages/starlette/applications.py", line 96, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-shop/shop/observation.py", line 191, in __call__
+    await self.app(scope, receive, observed_send)
+  File "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-shop/.venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 186, in __call__
+    raise exc
+  File "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-shop/.venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-shop/.venv/lib/python3.12/site-packages/fastapi/telemetry/_asgi.py", line 151, in __call__
+    await self.app(scope, receive, send)
+  File "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-shop/.venv/lib/python3.12/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-shop/.venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-shop/.venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-shop/.venv/lib/python3.12/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-shop/.venv/lib/python3.12/site-packages/starlette/routing.py", line 678, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-shop/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 2811, in app
+    await route.handle(scope, receive, send)
+  File "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-shop/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 1330, in handle
+    await super().handle(scope, receive, send)
+  File "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-shop/.venv/lib/python3.12/site-packages/starlette/routing.py", line 284, in handle
+    await self.app(scope, receive, send)
+  File "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-shop/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 166, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-shop/.venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-shop/.venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-shop/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 152, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-shop/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 745, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-shop/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 374, in run_endpoint_function
+    return await run_in_threadpool(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-shop/.venv/lib/python3.12/site-packages/starlette/concurrency.py", line 34, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-shop/.venv/lib/python3.12/site-packages/anyio/to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-shop/.venv/lib/python3.12/site-packages/anyio/_backends/_asyncio.py", line 2706, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-shop/.venv/lib/python3.12/site-packages/anyio/_backends/_asyncio.py", line 1100, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-shop/.venv/lib/python3.12/site-packages/fastapi/telemetry/_api.py", line 244, in _run_sync_endpoint
+    return function(**arguments)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-shop/shop/cluster_api.py", line 15, in state
+    def state(): return cluster.state(db)
+                        ^^^^^^^^^^^^^^^^^
+  File "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-shop/shop/cluster.py", line 54, in state
+    runtime=containers()
+            ^^^^^^^^^^^^
+  File "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-shop/shop/cluster.py", line 38, in containers
+    output=docker('ps','--all','--format','json',timeout=10)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-shop/shop/cluster.py", line 32, in docker
+    r=subprocess.run(['docker','compose','--project-directory',str(LAB),'-f',str(LAB/'compose.yaml'),*args],capture_output=True,text=True,timeout=timeout)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.14/Frameworks/Python.framework/Versions/3.12/lib/python3.12/subprocess.py", line 550, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.14/Frameworks/Python.framework/Versions/3.12/lib/python3.12/subprocess.py", line 1209, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.14/Frameworks/Python.framework/Versions/3.12/lib/python3.12/subprocess.py", line 2116, in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+  File "/opt/homebrew/Cellar/python@3.12/3.12.14/Frameworks/Python.framework/Versions/3.12/lib/python3.12/subprocess.py", line 1253, in _check_timeout
+    raise TimeoutExpired(
+subprocess.TimeoutExpired: Command '['docker', 'compose', '--project-directory', '<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-integrated', '-f', '<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-integrated/compose.yaml', 'ps', '--all', '--format', 'json']' timed out after 10 seconds
+INFO:     127.0.0.1:64115 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64157 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64115 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64297 - "GET /?store=6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64297 - "GET /static/app.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:64299 - "GET /static/style.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:64301 - "GET /static/queue.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:64300 - "GET /static/cluster.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:64300 - "GET /api/stores/6/customers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64299 - "GET /api/stores/6/orders?limit=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64115 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64297 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64302 - "GET /api/stores/6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64323 - "GET /api/stores/1/requests/c9a83c3d-2a62-4ac2-a88e-430a27dbfe5a HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64301 - "GET /api/stores/6/products?q=&category=&limit=24&offset=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64323 - "GET /api/stores/2/requests/71b8738b-bc4e-4358-a969-28b4d8232e53 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64323 - "GET /api/stores/2/orders/71b8738b-bc4e-4358-a969-28b4d8232e53 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64323 - "GET /api/stores/1/requests/736fae90-e99e-46db-97f7-3a5a50c1c947 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64323 - "GET /api/stores/1/orders/736fae90-e99e-46db-97f7-3a5a50c1c947 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64323 - "GET /api/stores/3/requests/9a19b05f-bee7-43c5-829d-127386426ec9 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64323 - "GET /api/stores/3/orders/9a19b05f-bee7-43c5-829d-127386426ec9 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64323 - "GET /api/stores/5/requests/a83125f6-a594-40fd-9e32-b9f48f4692ef HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64323 - "GET /api/stores/5/orders/a83125f6-a594-40fd-9e32-b9f48f4692ef HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64323 - "GET /api/stores/6/requests/dcb12094-4296-40ac-b808-955999e73a74 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64302 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64301 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64323 - "GET /api/stores/6/orders/dcb12094-4296-40ac-b808-955999e73a74 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64323 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64377 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64323 - "POST /api/cluster/operations HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:64323 - "POST /api/cluster/operations HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:64323 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64323 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64301 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64301 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64323 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64323 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64323 - "POST /api/workers/worker-2/stop HTTP/1.1" 409 Conflict

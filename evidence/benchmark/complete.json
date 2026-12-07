@@ -1,0 +1,7 @@
+{
+  "complete": true,
+  "series": 120,
+  "finished_utc": "2026-10-23T09:22:51.925353+00:00",
+  "continuation_policy": "first-valid-environment-only/v1",
+  "rejected_attempts": 9
+}

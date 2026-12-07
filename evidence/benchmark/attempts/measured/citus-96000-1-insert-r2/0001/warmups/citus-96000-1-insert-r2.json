@@ -1,0 +1,350 @@
+{
+  "client_cpu_metrics": [
+    {
+      "client_id": 0,
+      "pid": 58608,
+      "backend_pid": 180,
+      "started_perf": 220485.281605708,
+      "finished_perf": 220485.417797166,
+      "cpu_seconds": 0.008226999999999998,
+      "elapsed_seconds": 0.13619145800475962,
+      "cpu_ratio": 0.06040760647200415
+    }
+  ],
+  "generator_protocol": "spawn-per-client/v1",
+  "started_perf": 220485.281591916,
+  "connection_backend_pids": [
+    180
+  ],
+  "elapsed_seconds": 0.13620525001897477,
+  "client_cpu_seconds": 0.008226999999999998,
+  "generator_cpu_ratio": 0.06040760647200415,
+  "parent_cpu_seconds": 0.00016700000000469117,
+  "parent_cpu_ratio": 0.0012260907709609314,
+  "parent_cpu_ok": true,
+  "generator_cpu_ok": true,
+  "measured_started_utc": "2026-10-23T00:01:41.801015+00:00",
+  "measured_finished_utc": "2026-10-23T00:01:41.937220+00:00",
+  "samples": [
+    {
+      "run_id": "citus-96000-1-insert-r2",
+      "client_id": 0,
+      "sequence": 0,
+      "phase": "warmup",
+      "latency_ms": 32.58108301088214,
+      "status": "ok",
+      "error": "",
+      "order_id": "b7617e5c-3339-5419-ad1e-befa46d0c3c3"
+    },
+    {
+      "run_id": "citus-96000-1-insert-r2",
+      "client_id": 0,
+      "sequence": 1,
+      "phase": "warmup",
+      "latency_ms": 5.717583990190178,
+      "status": "ok",
+      "error": "",
+      "order_id": "c8ff51b9-791b-59cb-8e12-208e9f2fe37f"
+    },
+    {
+      "run_id": "citus-96000-1-insert-r2",
+      "client_id": 0,
+      "sequence": 2,
+      "phase": "warmup",
+      "latency_ms": 9.965250006644055,
+      "status": "ok",
+      "error": "",
+      "order_id": "130a632c-7c2d-55ce-b0c2-c98133c8bac8"
+    },
+    {
+      "run_id": "citus-96000-1-insert-r2",
+      "client_id": 0,
+      "sequence": 3,
+      "phase": "warmup",
+      "latency_ms": 4.011500015622005,
+      "status": "ok",
+      "error": "",
+      "order_id": "81d54894-0e92-588a-b9c5-41b21559395b"
+    },
+    {
+      "run_id": "citus-96000-1-insert-r2",
+      "client_id": 0,
+      "sequence": 4,
+      "phase": "warmup",
+      "latency_ms": 3.5303749900776893,
+      "status": "ok",
+      "error": "",
+      "order_id": "a3d76d6a-44e6-5ccf-b4db-76c166cd1c79"
+    },
+    {
+      "run_id": "citus-96000-1-insert-r2",
+      "client_id": 0,
+      "sequence": 5,
+      "phase": "warmup",
+      "latency_ms": 3.6401669785846025,
+      "status": "ok",
+      "error": "",
+      "order_id": "2eff11c4-a5f1-5dfb-b801-0334e0468f74"
+    },
+    {
+      "run_id": "citus-96000-1-insert-r2",
+      "client_id": 0,
+      "sequence": 6,
+      "phase": "warmup",
+      "latency_ms": 3.344916010973975,
+      "status": "ok",
+      "error": "",
+      "order_id": "559ffbe0-1653-50c8-8337-5066f9eb7ab5"
+    },
+    {
+      "run_id": "citus-96000-1-insert-r2",
+      "client_id": 0,
+      "sequence": 7,
+      "phase": "warmup",
+      "latency_ms": 3.3075000101234764,
+      "status": "ok",
+      "error": "",
+      "order_id": "b2bd81b2-e744-5c41-a99e-116549afc525"
+    },
+    {
+      "run_id": "citus-96000-1-insert-r2",
+      "client_id": 0,
+      "sequence": 8,
+      "phase": "warmup",
+      "latency_ms": 3.74625000404194,
+      "status": "ok",
+      "error": "",
+      "order_id": "abdc3a8d-60fe-5a9a-9604-33a070ea862e"
+    },
+    {
+      "run_id": "citus-96000-1-insert-r2",
+      "client_id": 0,
+      "sequence": 9,
+      "phase": "warmup",
+      "latency_ms": 3.376000007847324,
+      "status": "ok",
+      "error": "",
+      "order_id": "6eee67fd-e963-58aa-b042-0a15de3b09c5"
+    },
+    {
+      "run_id": "citus-96000-1-insert-r2",
+      "client_id": 0,
+      "sequence": 10,
+      "phase": "warmup",
+      "latency_ms": 3.4940420009661466,
+      "status": "ok",
+      "error": "",
+      "order_id": "9542de39-568e-50d9-9b57-59235b5f670d"
+    },
+    {
+      "run_id": "citus-96000-1-insert-r2",
+      "client_id": 0,
+      "sequence": 11,
+      "phase": "warmup",
+      "latency_ms": 2.446416998282075,
+      "status": "ok",
+      "error": "",
+      "order_id": "64a825bc-3908-5a59-97d8-8f30d3c76dab"
+    },
+    {
+      "run_id": "citus-96000-1-insert-r2",
+      "client_id": 0,
+      "sequence": 12,
+      "phase": "warmup",
+      "latency_ms": 4.026124981464818,
+      "status": "ok",
+      "error": "",
+      "order_id": "4882ca33-d3a1-5733-ac49-bf2ed113ef90"
+    },
+    {
+      "run_id": "citus-96000-1-insert-r2",
+      "client_id": 0,
+      "sequence": 13,
+      "phase": "warmup",
+      "latency_ms": 2.671499998541549,
+      "status": "ok",
+      "error": "",
+      "order_id": "fe7fac25-315d-5af4-9105-3d5efc6c62e4"
+    },
+    {
+      "run_id": "citus-96000-1-insert-r2",
+      "client_id": 0,
+      "sequence": 14,
+      "phase": "warmup",
+      "latency_ms": 2.5076250021811575,
+      "status": "ok",
+      "error": "",
+      "order_id": "f5d9dc88-d4ef-5aed-acd2-f7b1cb6dcdb7"
+    },
+    {
+      "run_id": "citus-96000-1-insert-r2",
+      "client_id": 0,
+      "sequence": 15,
+      "phase": "warmup",
+      "latency_ms": 3.429500007769093,
+      "status": "ok",
+      "error": "",
+      "order_id": "1e1738fa-0398-5c2b-88eb-80552b2e5352"
+    },
+    {
+      "run_id": "citus-96000-1-insert-r2",
+      "client_id": 0,
+      "sequence": 16,
+      "phase": "warmup",
+      "latency_ms": 2.4219999904744327,
+      "status": "ok",
+      "error": "",
+      "order_id": "d1cbac86-a44e-5825-b227-c30b1f38f635"
+    },
+    {
+      "run_id": "citus-96000-1-insert-r2",
+      "client_id": 0,
+      "sequence": 17,
+      "phase": "warmup",
+      "latency_ms": 2.569499978562817,
+      "status": "ok",
+      "error": "",
+      "order_id": "cdd388ed-62bf-5fab-b557-82c05f165bc5"
+    },
+    {
+      "run_id": "citus-96000-1-insert-r2",
+      "client_id": 0,
+      "sequence": 18,
+      "phase": "warmup",
+      "latency_ms": 3.790208022110164,
+      "status": "ok",
+      "error": "",
+      "order_id": "2ddb77c5-ac6a-5f80-a97b-6f1dc07471bc"
+    },
+    {
+      "run_id": "citus-96000-1-insert-r2",
+      "client_id": 0,
+      "sequence": 19,
+      "phase": "warmup",
+      "latency_ms": 2.782374998787418,
+      "status": "ok",
+      "error": "",
+      "order_id": "431d4fc7-47e1-5611-929c-3045d5d94c8f"
+    },
+    {
+      "run_id": "citus-96000-1-insert-r2",
+      "client_id": 0,
+      "sequence": 20,
+      "phase": "warmup",
+      "latency_ms": 2.3602499859407544,
+      "status": "ok",
+      "error": "",
+      "order_id": "0a4e2332-4d5a-5376-b2df-be5fe1622dce"
+    },
+    {
+      "run_id": "citus-96000-1-insert-r2",
+      "client_id": 0,
+      "sequence": 21,
+      "phase": "warmup",
+      "latency_ms": 2.370708010857925,
+      "status": "ok",
+      "error": "",
+      "order_id": "213449b4-3534-5996-bf32-a9d650848d26"
+    },
+    {
+      "run_id": "citus-96000-1-insert-r2",
+      "client_id": 0,
+      "sequence": 22,
+      "phase": "warmup",
+      "latency_ms": 2.481457981048152,
+      "status": "ok",
+      "error": "",
+      "order_id": "14e2003b-b601-54d2-852e-048b3e89d2e7"
+    },
+    {
+      "run_id": "citus-96000-1-insert-r2",
+      "client_id": 0,
+      "sequence": 23,
+      "phase": "warmup",
+      "latency_ms": 3.575333015760407,
+      "status": "ok",
+      "error": "",
+      "order_id": "a10faa7d-3e2c-55d9-a91e-a251db31f7d9"
+    },
+    {
+      "run_id": "citus-96000-1-insert-r2",
+      "client_id": 0,
+      "sequence": 24,
+      "phase": "warmup",
+      "latency_ms": 3.1610410078428686,
+      "status": "ok",
+      "error": "",
+      "order_id": "b01df836-3d85-510a-9520-bf8f4551eed2"
+    },
+    {
+      "run_id": "citus-96000-1-insert-r2",
+      "client_id": 0,
+      "sequence": 25,
+      "phase": "warmup",
+      "latency_ms": 2.6159160188399255,
+      "status": "ok",
+      "error": "",
+      "order_id": "a0501468-20d3-5ffb-95da-927fb12a8c22"
+    },
+    {
+      "run_id": "citus-96000-1-insert-r2",
+      "client_id": 0,
+      "sequence": 26,
+      "phase": "warmup",
+      "latency_ms": 2.595083002233878,
+      "status": "ok",
+      "error": "",
+      "order_id": "624eaf98-0563-56fd-8034-547bf04be9b8"
+    },
+    {
+      "run_id": "citus-96000-1-insert-r2",
+      "client_id": 0,
+      "sequence": 27,
+      "phase": "warmup",
+      "latency_ms": 3.324249992147088,
+      "status": "ok",
+      "error": "",
+      "order_id": "e2530cd6-322a-5464-8b1c-8d43d4e1fdb1"
+    },
+    {
+      "run_id": "citus-96000-1-insert-r2",
+      "client_id": 0,
+      "sequence": 28,
+      "phase": "warmup",
+      "latency_ms": 2.401459001703188,
+      "status": "ok",
+      "error": "",
+      "order_id": "e6aa6cc7-aeda-5adf-b8ff-5796f542c9a5"
+    },
+    {
+      "run_id": "citus-96000-1-insert-r2",
+      "client_id": 0,
+      "sequence": 29,
+      "phase": "warmup",
+      "latency_ms": 2.511375001631677,
+      "status": "ok",
+      "error": "",
+      "order_id": "a32f7205-d3a4-5af4-94d0-fc8e6632abb8"
+    },
+    {
+      "run_id": "citus-96000-1-insert-r2",
+      "client_id": 0,
+      "sequence": 30,
+      "phase": "warmup",
+      "latency_ms": 3.0000830010976642,
+      "status": "ok",
+      "error": "",
+      "order_id": "8abae859-65da-5588-939a-5703b478fbf9"
+    },
+    {
+      "run_id": "citus-96000-1-insert-r2",
+      "client_id": 0,
+      "sequence": 31,
+      "phase": "warmup",
+      "latency_ms": 2.4040419957600534,
+      "status": "ok",
+      "error": "",
+      "order_id": "c2249fef-8c28-59b1-840e-ac17ce76c382"
+    }
+  ]
+}

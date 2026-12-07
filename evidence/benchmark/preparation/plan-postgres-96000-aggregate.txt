@@ -1,0 +1,41 @@
+Sort (actual time=93.081..93.083 rows=32.00 loops=1)
+  Output: s.store_id, s.name, (count(o.order_id)), (COALESCE(sum((sum((i.unit_price * (i.quantity)::numeric)))), '0'::numeric))
+  Sort Key: s.store_id
+  Sort Method: quicksort  Memory: 27kB
+  Buffers: shared hit=190395
+  ->  HashAggregate (actual time=93.071..93.075 rows=32.00 loops=1)
+        Output: s.store_id, s.name, count(o.order_id), COALESCE(sum((sum((i.unit_price * (i.quantity)::numeric)))), '0'::numeric)
+        Group Key: s.store_id
+        Batches: 1  Memory Usage: 40kB
+        Buffers: shared hit=190395
+        ->  Hash Right Join (actual time=0.035..87.245 rows=96000.00 loops=1)
+              Output: s.store_id, s.name, o.order_id, (sum((i.unit_price * (i.quantity)::numeric)))
+              Inner Unique: true
+              Hash Cond: (o.store_id = s.store_id)
+              Buffers: shared hit=190395
+              ->  GroupAggregate (actual time=0.026..80.900 rows=96000.00 loops=1)
+                    Output: o.store_id, o.order_id, sum((i.unit_price * (i.quantity)::numeric))
+                    Group Key: o.store_id, o.order_id
+                    Buffers: shared hit=190394
+                    ->  Merge Join (actual time=0.019..52.254 rows=192000.00 loops=1)
+                          Output: o.store_id, o.order_id, i.unit_price, i.quantity
+                          Merge Cond: ((o.store_id = i.store_id) AND (o.order_id = i.order_id))
+                          Buffers: shared hit=190394
+                          ->  Index Only Scan using orders_pkey on shop.orders o (actual time=0.009..14.405 rows=96000.00 loops=1)
+                                Output: o.store_id, o.order_id
+                                Heap Fetches: 96000
+                                Index Searches: 1
+                                Buffers: shared hit=93464
+                          ->  Index Scan using order_items_pkey on shop.order_items i (actual time=0.008..18.840 rows=192000.00 loops=1)
+                                Output: i.store_id, i.order_id, i.line_no, i.product_id, i.title, i.quantity, i.unit_price
+                                Index Searches: 1
+                                Buffers: shared hit=96930
+              ->  Hash (actual time=0.007..0.007 rows=32.00 loops=1)
+                    Output: s.store_id, s.name
+                    Buckets: 1024  Batches: 1  Memory Usage: 10kB
+                    Buffers: shared hit=1
+                    ->  Seq Scan on shop.stores s (actual time=0.003..0.004 rows=32.00 loops=1)
+                          Output: s.store_id, s.name
+                          Buffers: shared hit=1
+Planning Time: 0.141 ms
+Execution Time: 93.128 ms

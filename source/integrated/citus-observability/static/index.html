@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Наблюдение за стендом</title>
+  <link rel="stylesheet" href="/static/styles.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <main>
+    <header class="hero">
+      <div><p class="eyebrow">КУРСОВАЯ БД · CITUS</p><h1>Наблюдение за стендом</h1>
+        <p class="intro">Работай с магазином и узлами вручную. История собирается постоянно — интересный промежуток можно сохранить после действий.</p></div>
+      <nav aria-label="Приложения стенда"><a class="button primary" href="http://127.0.0.1:3008/d/citus-observation" target="_blank" rel="noopener">Открыть Grafana ↗</a><a class="button" href="http://127.0.0.1:8080" target="_blank" rel="noopener">Магазин ↗</a></nav>
+    </header>
+
+    <section class="card" aria-labelledby="status-title">
+      <div class="section-heading"><h2 id="status-title">Последние наблюдения</h2><button id="refresh-status" class="quiet" type="button">Обновить</button></div>
+      <p id="status-message" class="message" role="status">Загружаем состояние наблюдателя…</p>
+      <div id="probe-list" class="probe-grid"></div>
+      <p id="sample-counts" class="muted"></p>
+      <p class="note">Неуспешная проверка означает, что обращение не удалось. Причину уточняют по журналу. Старые и отсутствующие измерения не считаются успешными.</p>
+      <p id="queue-note" class="note">Свежий снимок очереди недоступен. Исторические результаты сохранены; пробел не означает пустую очередь.</p>
+    </section>
+
+    <div class="forms-grid">
+      <section class="card" aria-labelledby="save-title">
+        <p class="eyebrow">НЕОБЯЗАТЕЛЬНО</p><h2 id="save-title">Сохранить промежуток</h2>
+        <p>Выбери уже прошедшее время и дай ему название. Это закладка на историю, она не запускает действий с узлами.</p>
+        <form id="interval-form">
+          <label for="interval-name">Название</label><input id="interval-name" name="name" type="text" maxlength="120" required placeholder="Например, остановка worker-2 под нагрузкой">
+          <div class="dates"><div><label for="interval-start">Начало</label><input id="interval-start" name="start_at" type="datetime-local" step="1" required></div><div><label for="interval-end">Конец</label><input id="interval-end" name="end_at" type="datetime-local" step="1" required></div></div>
+          <p id="timezone-note" class="muted"></p>
+          <div class="actions"><button type="submit" class="primary">Сохранить промежуток</button><button id="last-fifteen" type="button" class="quiet">Последние 15 минут</button></div>
+          <p id="interval-message" class="message" role="status"></p>
+        </form>
+      </section>
+      <section class="card" aria-labelledby="event-title">
+        <p class="eyebrow">ЗАПИСЬ В ЖУРНАЛ</p><h2 id="event-title">Отметить ручное действие</h2>
+        <p>Если действие не попало в журнал автоматически, добавь пояснение. Отметка появится на графиках как сообщение пользователя.</p>
+        <form id="event-form">
+          <label for="event-message">Что произошло</label><textarea id="event-message" name="message" maxlength="1000" rows="3" required placeholder="Например, вручную остановил worker-2"></textarea>
+          <label for="event-time">Время события <span class="muted">· пусто — сейчас</span></label><input id="event-time" name="occurred_at" type="datetime-local" step="1">
+          <div class="actions"><button type="submit">Добавить отметку</button></div>
+          <p id="event-result" class="message" role="status"></p>
+        </form>
+      </section>
+    </div>
+
+    <section class="card" aria-labelledby="intervals-title">
+      <div class="section-heading"><div><h2 id="intervals-title">Сохранённые промежутки</h2><p class="muted">Графики открываются с точными границами. Первый экспорт импортирует накопленный журнал и фиксирует полученные записи. Дождись окончания своих запросов: ещё выполняющиеся и позднее доставленные обращения в этот ZIP не добавятся. Повторное скачивание возвращает тот же архив.</p></div><button id="refresh-intervals" class="quiet" type="button">Обновить список</button></div>
+      <p id="list-message" class="message" role="status">Загружаем список…</p>
+      <div id="interval-list" class="interval-list"></div>
+    </section>
+    <footer>История хранится отдельно от магазина и переживает штатный перезапуск. Сон Mac или остановка наблюдателя оставляют разрыв. Очистка истории не выполняется на этой странице.</footer>
+  </main>
+</body>
+</html>

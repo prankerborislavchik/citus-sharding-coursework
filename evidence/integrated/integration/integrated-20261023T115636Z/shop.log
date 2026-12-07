@@ -1,0 +1,1328 @@
+INFO:     Started server process [54837]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8080 (Press CTRL+C to quit)
+INFO:     127.0.0.1:64543 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64563 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64581 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64563 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64625 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/stores/6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64563 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64670 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64563 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64563 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64742 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64563 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64817 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64563 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64563 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64885 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64915 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65002 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64915 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64915 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/stores/6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65086 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64915 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64915 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65173 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64915 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65270 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64915 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64915 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65342 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64915 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64915 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65420 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64915 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64915 - "GET /api/stores/6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65492 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65507 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/fc7cd1ea-b34f-45f8-9ff0-22aeb7c74179 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "POST /api/cluster/operations HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:64543 - "POST /api/cluster/operations HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/093a1896-9238-4daa-8368-34b0be9341b2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65492 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/093a1896-9238-4daa-8368-34b0be9341b2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/093a1896-9238-4daa-8368-34b0be9341b2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/093a1896-9238-4daa-8368-34b0be9341b2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "POST /api/cluster/operations HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:64543 - "POST /api/cluster/operations HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/5e74bda0-a98d-4fbd-8ee2-54be658b6929 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/5e74bda0-a98d-4fbd-8ee2-54be658b6929 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65492 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/5e74bda0-a98d-4fbd-8ee2-54be658b6929 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/5e74bda0-a98d-4fbd-8ee2-54be658b6929 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49226 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/5e74bda0-a98d-4fbd-8ee2-54be658b6929 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65492 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/5e74bda0-a98d-4fbd-8ee2-54be658b6929 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/5e74bda0-a98d-4fbd-8ee2-54be658b6929 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/5e74bda0-a98d-4fbd-8ee2-54be658b6929 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/5e74bda0-a98d-4fbd-8ee2-54be658b6929 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/5e74bda0-a98d-4fbd-8ee2-54be658b6929 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65492 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster/operations/5e74bda0-a98d-4fbd-8ee2-54be658b6929 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64543 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65492 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65492 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49306 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65492 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49364 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49373 - "GET /api/stores/2/customers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65492 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49372 - "GET /api/stores/2/customers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49371 - "GET /api/stores/2/customers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49369 - "GET /api/stores/2/customers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49370 - "GET /api/stores/2/customers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49368 - "GET /api/stores/2/customers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49373 - "GET /api/stores/2/products?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49368 - "GET /api/stores/2/products?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49369 - "GET /api/stores/2/products?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49372 - "GET /api/stores/2/products?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49371 - "GET /api/stores/2/products?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49370 - "GET /api/stores/2/products?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49373 - "POST /api/stores/2/requests HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:49370 - "POST /api/stores/2/requests HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:49371 - "POST /api/stores/2/requests HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:49368 - "POST /api/stores/2/requests HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:49369 - "POST /api/stores/2/requests HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:49372 - "POST /api/stores/2/requests HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:65492 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49460 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65492 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49368 - "POST /api/workers/worker-2/stop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49368 - "GET /api/stores/2/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49484 - "GET /api/stores/2/products HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:49368 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49486 - "GET /api/analytics HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:49485 - "GET /api/stores/1/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49499 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65492 - "GET /api/stores/6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49368 - "POST /api/cluster/operations HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:64569 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49368 - "POST /api/stores/2/requests/999821cc-ea01-4dbe-a36e-0a2efd2d898a/cancel HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:49368 - "GET /api/stores/1/customers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49368 - "GET /api/stores/1/products?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65492 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49368 - "POST /api/stores/1/requests HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:64569 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49549 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49368 - "GET /api/stores/1/requests/9d047273-afbc-473b-a519-b901841abd02 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49368 - "GET /api/stores/1/requests/9d047273-afbc-473b-a519-b901841abd02 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49368 - "GET /api/stores/1/requests/9d047273-afbc-473b-a519-b901841abd02 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49368 - "GET /api/stores/1/requests/9d047273-afbc-473b-a519-b901841abd02 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49368 - "GET /api/stores/1/requests/9d047273-afbc-473b-a519-b901841abd02 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49368 - "GET /api/stores/1/requests/9d047273-afbc-473b-a519-b901841abd02 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49368 - "GET /api/stores/1/orders/9d047273-afbc-473b-a519-b901841abd02 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49646 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49744 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49760 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49760 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49760 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49819 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49760 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49760 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49892 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49928 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49760 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/stores/6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49928 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49760 - "GET /api/stores/6/orders/dcb12094-4296-40ac-b808-955999e73a74 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49760 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49990 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49760 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49760 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50082 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49760 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49760 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50161 - "GET /api/health HTTP/1.1" 200 OK
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:64569 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49760 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49760 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50234 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50246 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/stores/6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49760 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49760 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49760 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49760 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50406 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49760 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49760 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49760 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50471 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49760 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49760 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/cluster HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50540 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49760 - "GET /api/stores/6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/workers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50577 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50647 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50803 - "GET /?store=2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50809 - "GET /static/cluster.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50811 - "GET /static/queue.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50810 - "GET /static/app.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50803 - "GET /static/style.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:64569 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50811 - "GET /api/stores/2/orders?limit=10 HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:64569 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50803 - "GET /api/stores/2/customers HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:50810 - "GET /api/stores/2/products?q=&category=&limit=24&offset=0 HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:50813 - "GET /api/stores/2 HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:50809 - "GET /api/stores/2/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50824 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64569 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50803 - "GET /api/stores/2/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50810 - "GET /api/stores/2/requests/29ce9853-e37d-4b84-ab61-3acb2ee28e43 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50813 - "GET /api/stores/2/requests/af899f29-8ce7-4fed-80bf-d284e05e4b73 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50809 - "GET /api/stores/2/requests/48f09b1c-b5ed-478a-8506-5a5eb6935884 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50813 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50809 - "GET /api/stores/2/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50878 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50810 - "GET /api/stores/2/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50813 - "GET /api/stores/2/requests/999821cc-ea01-4dbe-a36e-0a2efd2d898a HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50809 - "GET /api/stores/2/requests/0c1790dc-555b-4818-b3e4-4d0690d7e240 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50813 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50809 - "GET /api/stores/2/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50948 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50809 - "GET /api/stores/2/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50810 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50813 - "GET /api/stores/6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50913 - "POST /api/workers/worker-2/start HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50813 - "GET /api/stores/2/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50810 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50913 - "GET /api/workers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50813 - "GET /api/stores/2/requests/48f09b1c-b5ed-478a-8506-5a5eb6935884 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50809 - "GET /api/stores/2/requests/af899f29-8ce7-4fed-80bf-d284e05e4b73 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50999 - "GET /api/stores/2/requests/29ce9853-e37d-4b84-ab61-3acb2ee28e43 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50913 - "GET /api/workers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50999 - "GET /api/stores/2/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50809 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51044 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50913 - "GET /api/workers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50913 - "GET /api/workers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50809 - "GET /api/stores/2/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50999 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50913 - "GET /api/stores/2/requests/29ce9853-e37d-4b84-ab61-3acb2ee28e43 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50999 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51129 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50809 - "GET /api/stores/2/requests/0c1790dc-555b-4818-b3e4-4d0690d7e240 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51135 - "GET /api/stores/2/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50999 - "GET /api/stores/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51140 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51100 - "GET /api/stores/2/requests/999821cc-ea01-4dbe-a36e-0a2efd2d898a HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50913 - "GET /api/stores/2/requests/0c1790dc-555b-4818-b3e4-4d0690d7e240 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50913 - "GET /api/stores/2/requests/48f09b1c-b5ed-478a-8506-5a5eb6935884 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50913 - "GET /api/stores/2/requests/999821cc-ea01-4dbe-a36e-0a2efd2d898a HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50913 - "GET /api/stores/2/requests/d9f163de-d155-4e3e-ad28-fdbff26c72a5 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50913 - "GET /api/stores/2/orders/d9f163de-d155-4e3e-ad28-fdbff26c72a5 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51100 - "GET /api/stores/2/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51140 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50913 - "GET /api/stores/2/requests/af899f29-8ce7-4fed-80bf-d284e05e4b73 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50913 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50913 - "GET /api/stores/2/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50913 - "GET /api/stores/1/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50913 - "GET /api/analytics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50913 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51140 - "GET /api/stores/2/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51100 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50913 - "GET /api/stores/2/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50913 - "GET /api/stores/1/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51245 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51140 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51100 - "GET /api/stores/2/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50913 - "GET /api/analytics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51100 - "GET /api/stores/2/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51140 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50913 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50913 - "GET /api/stores/2/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50913 - "GET /api/stores/1/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50913 - "GET /api/analytics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51140 - "GET /api/stores/2/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51326 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51100 - "GET /api/stores/6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51326 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51100 - "GET /api/stores/2/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51375 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51100 - "GET /api/stores/2/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51326 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51100 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51326 - "GET /api/stores/2/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51447 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51326 - "GET /api/stores/2/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51326 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51326 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51508 - "GET /api/stores/2/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51513 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51326 - "GET /api/stores/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51326 - "GET /api/stores/2/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51536 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51513 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51513 - "GET /api/stores/2/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51326 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51326 - "GET /api/stores/2/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51513 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51513 - "GET /api/stores/2/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51326 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51623 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51326 - "GET /api/stores/2/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51637 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51513 - "GET /api/stores/6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51637 - "GET /api/stores/2/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51326 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51326 - "GET /api/stores/2/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51637 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51637 - "GET /api/stores/2/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51717 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51326 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:51326 - "GET /api/stores/2/requests HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:51637 - "GET /api/stores/6/requests HTTP/1.1" 503 Service Unavailable
+cluster worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:51740 - "GET /api/health HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:51746 - "GET /api/stores/2 HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:51637 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51740 - "GET /api/stores/2/requests HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:51740 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51740 - "GET /api/stores/2/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51637 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51637 - "GET /api/stores/2/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51740 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51637 - "GET /api/stores/2/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51637 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51804 - "GET /api/stores/6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51804 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51637 - "GET /api/stores/2/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51858 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51637 - "GET /api/stores/2/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51804 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51637 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51804 - "GET /api/stores/2/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51939 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51804 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51937 - "GET /api/stores/2/requests HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:51804 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:51637 - "GET /api/stores/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51804 - "GET /api/stores/2/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51804 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51976 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51804 - "GET /api/stores/2/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51637 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51637 - "GET /api/stores/2/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52015 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51804 - "GET /api/stores/6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52015 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51804 - "GET /api/stores/2/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52092 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52186 - "GET /api/stores/2/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52187 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52187 - "GET /?store=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52237 - "GET /static/app.js HTTP/1.1" 304 Not Modified
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52187 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52186 - "GET /api/stores/2/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52236 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52243 - "GET /api/stores/1/products?q=&category=&limit=24&offset=0 HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:52236 - "GET /api/stores/1 HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:52235 - "GET /api/stores/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52243 - "GET /api/stores/2/requests HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:52186 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52236 - "GET /api/stores/6/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52236 - "GET /api/stores/2/requests HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:52186 - "GET /api/stores/6/requests HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:52243 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:52237 - "GET /api/stores/1/customers HTTP/1.1" 200 OK
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52237 - "GET /api/stores/2/requests HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:52243 - "GET /api/stores/6 HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:52186 - "GET /api/stores/6/requests HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:52236 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52236 - "GET /api/stores/2/requests HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:52186 - "GET /api/stores/6/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52243 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52243 - "GET /api/stores/2/requests HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:52186 - "GET /api/stores/6/requests HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:52236 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52356 - "GET /api/health HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:52358 - "GET /api/stores/2 HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:52186 - "GET /api/stores/1 HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52356 - "GET /api/stores/2/requests HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:52358 - "GET /api/stores/6/requests HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:52236 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52236 - "GET /api/stores/2/requests HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:52358 - "GET /api/stores/6/requests HTTP/1.1" 503 Service Unavailable
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52356 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52356 - "GET /api/stores/2/requests HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:52358 - "GET /api/stores/6 HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:52236 - "GET /api/stores/6/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52412 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52236 - "GET /api/stores/6/requests HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:52412 - "GET /api/stores/2/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52358 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+cluster worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52358 - "GET /api/stores/2/requests HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:52412 - "GET /api/stores/6/requests HTTP/1.1" 503 Service Unavailable
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52236 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52453 - "GET /api/health HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:52456 - "GET /api/stores/2 HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:52412 - "GET /api/stores/1 HTTP/1.1" 503 Service Unavailable
+cluster worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52453 - "GET /api/stores/2/requests HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:52236 - "GET /api/stores/6/requests HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:52456 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52456 - "GET /api/stores/2/requests HTTP/1.1" 503 Service Unavailable
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52453 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52453 - "GET /api/stores/2/requests HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:52456 - "GET /api/stores/6 HTTP/1.1" 503 Service Unavailable
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52531 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52531 - "GET /api/stores/2/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52456 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+cluster worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52456 - "GET /api/stores/2/requests HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:52531 - "GET /api/stores/6/requests HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:52577 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52586 - "GET /api/stores/2 HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:52583 - "GET /api/health HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52577 - "GET /api/stores/1 HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:52583 - "GET /api/stores/2/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52586 - "GET /api/stores/6/requests HTTP/1.1" 503 Service Unavailable
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52577 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52577 - "GET /api/stores/2/requests HTTP/1.1" 503 Service Unavailable
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52577 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52652 - "GET /api/stores/6 HTTP/1.1" 503 Service Unavailable
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52655 - "GET /api/stores/2/requests HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:52657 - "GET /api/stores/6/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52657 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52657 - "GET /api/health HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:52655 - "GET /api/stores/2/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52704 - "GET /api/stores/6/requests HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:52716 - "GET /api/stores/2 HTTP/1.1" 503 Service Unavailable
+cluster worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52721 - "GET /api/stores/1 HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:52722 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52716 - "GET /api/stores/2/requests HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:52704 - "GET /api/stores/6/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52722 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+cluster worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52722 - "GET /api/stores/2/requests HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:52704 - "GET /api/stores/6/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52716 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52704 - "GET /api/stores/6 HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52704 - "GET /api/stores/6/requests HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:52716 - "GET /api/stores/2/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52856 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+cluster worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52716 - "GET /api/stores/2/requests HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:52856 - "GET /api/stores/6/requests HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:52704 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:52856 - "GET /api/stores/2/requests HTTP/1.1" 200 OK
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52913 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:52918 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52716 - "GET /api/stores/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52704 - "GET /api/stores/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52919 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52716 - "GET /api/stores/2/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52918 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52919 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52716 - "GET /api/stores/2/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52716 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52716 - "GET /api/stores/2/requests HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:52919 - "GET /api/stores/6/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52918 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52716 - "GET /api/stores/6 HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:52919 - "GET /api/stores/6/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52918 - "GET /api/stores/2/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52716 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52716 - "GET /api/stores/2/requests HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:52918 - "GET /api/stores/6/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52919 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52918 - "GET /api/health HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:53045 - "GET /api/stores/1 HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:52918 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52918 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+cluster worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52918 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+cluster worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52918 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+cluster worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52918 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+cluster worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:52918 - "GET /api/health HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:53164 - "GET /api/stores/1 HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:53165 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:53165 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+cluster worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:53165 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53165 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:53165 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:53165 - "GET /api/health HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:53263 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:53262 - "GET /api/stores/1 HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:53262 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after QueryCanceled
+queue worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:53262 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:53262 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:53262 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:53262 - "GET /api/health HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:53403 - "GET /api/stores/1 HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:53404 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:53404 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:53404 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:53404 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:53404 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53404 - "GET /api/health HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:53542 - "GET /api/stores/1 HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:53543 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:53543 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53543 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:53543 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:53543 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+cluster worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:53543 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+cluster worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:53543 - "GET /api/health HTTP/1.1" 503 Service Unavailable
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:53670 - "GET /api/stores/1 HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:53671 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:53671 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:53671 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+cluster worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:53671 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+cluster worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:53671 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:53755 - "GET /api/health HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:53671 - "GET /api/stores/1 HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:53760 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:53760 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:53760 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:53760 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:53760 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+cluster worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:53760 - "GET /api/health HTTP/1.1" 503 Service Unavailable
+cluster worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:53913 - "GET /api/stores/1 HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:53914 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+cluster worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:53914 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:53950 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53914 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53914 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53914 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:53914 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:54006 - "GET /api/health HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:53914 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54012 - "GET /api/stores/1 HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:53914 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:53914 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:53914 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:53914 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+cluster worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:53914 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+cluster worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:53914 - "GET /api/health HTTP/1.1" 503 Service Unavailable
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:54114 - "GET /api/stores/1 HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:54115 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:54115 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:54115 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:54309 - "GET /api/health HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:54115 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54319 - "GET /api/stores/1 HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:54115 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:54115 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:54115 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:54115 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:54115 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:54406 - "GET /api/health HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:54413 - "GET /api/stores/1 HTTP/1.1" 503 Service Unavailable
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:54406 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:54406 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54406 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54460 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54406 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54406 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54406 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54493 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54406 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54493 - "GET /api/stores/1/orders/c9a83c3d-2a62-4ac2-a88e-430a27dbfe5a HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54406 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+cluster worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:54535 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54406 - "GET /api/stores/1 HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:54535 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54535 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54535 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54535 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54535 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:54535 - "GET /api/health HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:54665 - "GET /api/stores/1 HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after ConnectionTimeout
+cluster worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:54700 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54745 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54811 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54883 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54898 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54974 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55033 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55096 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55157 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55188 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55241 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55305 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55405 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55482 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55548 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55556 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55696 - "GET /api/health HTTP/1.1" 200 OK
+queue worker will retry after OperationalError
+queue worker will retry after OperationalError
+cluster worker will retry after OperationalError
+queue worker will retry after OperationalError
+cluster worker will retry after OperationalError
+queue worker will retry after OperationalError
+queue worker will retry after OperationalError
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+cluster worker will retry after OperationalError
+queue worker will retry after OperationalError
+queue worker will retry after OperationalError
+cluster worker will retry after OperationalError
+queue worker will retry after OperationalError
+queue worker will retry after OperationalError
+cluster worker will retry after OperationalError
+queue worker will retry after OperationalError
+queue worker will retry after OperationalError
+cluster worker will retry after OperationalError
+queue worker will retry after OperationalError
+queue worker will retry after OperationalError
+cluster worker will retry after OperationalError
+queue worker will retry after OperationalError
+queue worker will retry after OperationalError
+cluster worker will retry after OperationalError
+queue worker will retry after OperationalError
+queue worker will retry after OperationalError
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:55783 - "GET /api/health HTTP/1.1" 503 Service Unavailable
+cluster worker will retry after OperationalError
+queue worker will retry after OperationalError
+queue worker will retry after OperationalError
+cluster worker will retry after OperationalError
+queue worker will retry after OperationalError
+queue worker will retry after OperationalError
+cluster worker will retry after OperationalError
+queue worker will retry after OperationalError
+queue worker will retry after OperationalError
+cluster worker will retry after OperationalError
+queue worker will retry after OperationalError
+queue worker will retry after OperationalError
+cluster worker will retry after OperationalError
+queue worker will retry after OperationalError
+queue worker will retry after OperationalError
+cluster worker will retry after OperationalError
+queue worker will retry after OperationalError
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after OperationalError
+cluster worker will retry after OperationalError
+queue worker will retry after OperationalError
+queue worker will retry after OperationalError
+cluster worker will retry after OperationalError
+queue worker will retry after OperationalError
+queue worker will retry after OperationalError
+cluster worker will retry after OperationalError
+queue worker will retry after OperationalError
+queue worker will retry after OperationalError
+cluster worker will retry after OperationalError
+queue worker will retry after OperationalError
+INFO:     127.0.0.1:55869 - "GET /api/health HTTP/1.1" 503 Service Unavailable
+queue worker will retry after OperationalError
+cluster worker will retry after OperationalError
+queue worker will retry after OperationalError
+queue worker will retry after OperationalError
+cluster worker will retry after OperationalError
+queue worker will retry after OperationalError
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after OperationalError
+cluster worker will retry after OperationalError
+queue worker will retry after OperationalError
+queue worker will retry after OperationalError
+cluster worker will retry after OperationalError
+queue worker will retry after OperationalError
+queue worker will retry after OperationalError
+cluster worker will retry after OperationalError
+queue worker will retry after OperationalError
+queue worker will retry after OperationalError
+cluster worker will retry after OperationalError
+queue worker will retry after OperationalError
+queue worker will retry after OperationalError
+cluster worker will retry after OperationalError
+queue worker will retry after OperationalError
+queue worker will retry after OperationalError
+cluster worker will retry after OperationalError
+queue worker will retry after OperationalError
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 503 Service Unavailable
+queue worker will retry after OperationalError
+cluster worker will retry after OperationalError
+INFO:     127.0.0.1:55955 - "GET /api/health HTTP/1.1" 503 Service Unavailable
+queue worker will retry after OperationalError
+queue worker will retry after OperationalError
+cluster worker will retry after OperationalError
+queue worker will retry after OperationalError
+INFO:     127.0.0.1:55973 - "GET /api/health HTTP/1.1" 503 Service Unavailable
+queue worker will retry after OperationalError
+INFO:     127.0.0.1:55978 - "GET /api/health HTTP/1.1" 503 Service Unavailable
+cluster worker will retry after OperationalError
+INFO:     127.0.0.1:54666 - "GET /api/health HTTP/1.1" 503 Service Unavailable
+queue worker will retry after OperationalError
+queue worker will retry after OperationalError
+cluster worker will retry after OperationalError
+queue worker will retry after OperationalError
+INFO:     127.0.0.1:55991 - "GET /api/health HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:56003 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56007 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56062 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56144 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56268 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56391 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56533 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56626 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56661 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56715 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56839 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56930 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57012 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57086 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57136 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57135 - "GET /api/stores/2/products?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57138 - "GET /api/stores/1/products?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57137 - "GET /api/analytics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57216 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57214 - "GET /api/stores/2/products?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57213 - "GET /api/stores/1/products?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57215 - "GET /api/analytics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57224 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57263 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57260 - "GET /api/stores/2/products?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57261 - "GET /api/stores/1/products?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57271 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57262 - "GET /api/analytics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57316 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57315 - "GET /api/stores/1/products?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57317 - "GET /api/stores/2/products?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57318 - "GET /api/analytics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57338 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57372 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57371 - "GET /api/stores/2/products?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57370 - "GET /api/stores/1/products?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57369 - "GET /api/analytics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57420 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57422 - "GET /api/stores/2/products?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57419 - "GET /api/stores/1/products?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57421 - "GET /api/analytics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57437 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57473 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57474 - "GET /api/stores/2/products?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57472 - "GET /api/stores/1/products?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57471 - "GET /api/analytics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57507 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57508 - "GET /api/stores/2/products?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57509 - "GET /api/stores/1/products?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57510 - "GET /api/analytics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57529 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57629 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57721 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57811 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57838 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57889 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /?store=1 HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57950 - "GET /static/queue.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:54666 - "GET /static/style.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:54666 - "GET /static/cluster.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57950 - "GET /static/app.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57955 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57956 - "GET /api/stores/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57950 - "GET /api/stores/1/customers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /api/stores/1/products?q=&category=&limit=24&offset=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57954 - "GET /api/stores/1/orders?limit=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57979 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57954 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57954 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58076 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57954 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58145 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57954 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57954 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57954 - "POST /api/stores/1/requests HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:57954 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57954 - "GET /api/stores/1/requests/e50356ef-e16e-46d7-87da-a92e44ca9815 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57954 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58249 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57954 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57954 - "GET /api/stores/1/orders/e50356ef-e16e-46d7-87da-a92e44ca9815 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58299 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58290 - "GET /api/stores/1/orders?limit=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58318 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58290 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58290 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58391 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58435 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58290 - "GET /api/stores/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58290 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58465 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58290 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58540 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58290 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58290 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58693 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58290 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58290 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58761 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58290 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58290 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58290 - "GET /?store=1 HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58806 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58807 - "GET /api/stores/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58290 - "GET /api/stores/1/customers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58804 - "GET /api/stores/1/products?q=&category=&limit=24&offset=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58805 - "GET /api/stores/1/orders?limit=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58851 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58805 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58805 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58923 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58805 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58805 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58992 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58805 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59070 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58805 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58805 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58805 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59219 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58805 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58805 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/stores/1/orders/e50356ef-e16e-46d7-87da-a92e44ca9815 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58805 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/stores/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59331 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59404 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59481 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59572 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59675 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59793 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59823 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/stores/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59882 - "GET /api/stores/1/requests/e50356ef-e16e-46d7-87da-a92e44ca9815 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59885 - "GET /api/stores/1/orders/e50356ef-e16e-46d7-87da-a92e44ca9815 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59905 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59993 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60075 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60153 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60267 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/stores/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60272 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60350 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60417 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60486 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60572 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60631 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/stores/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60643 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60709 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60782 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60879 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60958 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61038 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61125 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/stores/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61130 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61217 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61289 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61395 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59289 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61505 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61587 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61649 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61661 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61719 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61794 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61893 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61980 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62007 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62054 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62120 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62197 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62296 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62412 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62486 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62512 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62563 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62639 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62711 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62762 - "GET / HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62762 - "GET /static/style.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62766 - "GET /static/queue.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62766 - "GET /static/app.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62762 - "GET /static/cluster.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62762 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62766 - "GET /api/stores HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62773 - "GET /api/workers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62812 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62902 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62977 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [54837]

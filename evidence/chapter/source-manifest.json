@@ -1,0 +1,197 @@
+[
+  {
+    "path": "assets/dbeaver-distribution-original.png",
+    "source": "<HOME>/Documents/obsidian-vault/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/sources/web-20261020/screenshots/06-dbeaver-distribution.png",
+    "sha256": "7eba22a16b412f060971b9044a1cbe1b39f63d91b02e09b5028ece06ed0f488a"
+  },
+  {
+    "path": "assets/benchmark-throughput-original.png",
+    "source": "<HOME>/Documents/obsidian-vault/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/benchmark-20261023/throughput.png",
+    "sha256": "01543cc8bbfd40b0054dc2b0acee29d3773b38c4acf288ab0dc4272021e82a2d"
+  },
+  {
+    "path": "evidence/web-result.md",
+    "source": "<HOME>/Documents/obsidian-vault/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/sources/Веб-заказ Citus — 20 октября 2026.md",
+    "sha256": "261930d2f3d2c212823cf18b1148dcc99e10922979a0310be6d4edd3a2e939fa"
+  },
+  {
+    "path": "evidence/migration.json",
+    "source": "<HOME>/Documents/obsidian-vault/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/sources/web-20261020/migration-20261020T193940.413414Z/migration.json",
+    "sha256": "da9ca0c308f24b0482c9dd78af8261c2b7f774e43a6ab53d8c6a3774e3e46c67"
+  },
+  {
+    "path": "evidence/web-verification.json",
+    "source": "<HOME>/Documents/obsidian-vault/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/sources/web-20261020/verification-20261020T194025.583280Z/verification.json",
+    "sha256": "33df4d415fdd0e6d128a5992fc9eeb3314328c86b1bc4b13ca0f32b04ef5476e"
+  },
+  {
+    "path": "evidence/explain-store-orders.txt",
+    "source": "<HOME>/Documents/obsidian-vault/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/sources/web-20261020/verification-20261020T194025.583280Z/explain-store-orders.txt",
+    "sha256": "17db43f254ff70bee995a39cc574b2bb1b2f7f07e0dd6a50f55435a0be665766"
+  },
+  {
+    "path": "evidence/explain-all-store-revenue.txt",
+    "source": "<HOME>/Documents/obsidian-vault/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/sources/web-20261020/verification-20261020T194025.583280Z/explain-all-store-revenue.txt",
+    "sha256": "e79aa4087d96575177550a53ef0a7fb3cc45c9d21cf8600bbeac3659504ac526"
+  },
+  {
+    "path": "evidence/live-acceptance.json",
+    "source": "<HOME>/Documents/obsidian-vault/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/sources/web-20261020/live-acceptance.json",
+    "sha256": "16ae0d5136e3eaf4ab0404921d5ffa16c9ad90e3face07094bf0af2d1690a60a"
+  },
+  {
+    "path": "evidence/showcase.sql",
+    "source": "<HOME>/Documents/obsidian-vault/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/sources/web-20261020/showcase.sql",
+    "sha256": "4312816523ecc96cae7f5d50161d02daed906917bbbfde69bcc4681bd6ab7ca6"
+  },
+  {
+    "path": "evidence/operations-result.md",
+    "source": "<HOME>/Documents/obsidian-vault/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/sources/Управление узлами и очередь Citus — 23 октября 2026.md",
+    "sha256": "e6f03bc27abb36c1b25ecb59cac4e90927d13b10c6f196ee0c59d2a66a0b9a60"
+  },
+  {
+    "path": "evidence/operations.json",
+    "source": "<HOME>/Documents/obsidian-vault/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/sources/nodes-20261022/operations-20261022T211020Z.json",
+    "sha256": "403b122c5f2821ef162d65e10f8ca0079644c841c0bd39aa95c17826d8349173"
+  },
+  {
+    "path": "evidence/queue-checks.json",
+    "source": "<HOME>/Documents/obsidian-vault/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/sources/nodes-20261022/queue-checks.json",
+    "sha256": "1242331422ebeff7768e1fa07b5c61bb96e46493995961bdd83f47b652217d90"
+  },
+  {
+    "path": "evidence/original-data-audit.json",
+    "source": "<HOME>/Documents/obsidian-vault/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/sources/nodes-20261022/original-data-audit.json",
+    "sha256": "29395729781882547704df04047a6fdc8706d676624cd8eb0c62854f23fcf7fd"
+  },
+  {
+    "path": "evidence/observation-result.md",
+    "source": "<HOME>/Documents/obsidian-vault/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/sources/История наблюдений Citus — реализация и проверка 05.md",
+    "sha256": "656c72d1d867d096e7b915d4793852a03a0d8b19145157825839a80b9dfeb250"
+  },
+  {
+    "path": "evidence/observation-acceptance.json",
+    "source": "<HOME>/Documents/obsidian-vault/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/sources/observability-20261022/acceptance.json",
+    "sha256": "f0c56cb04ce512cc7a5ea273a047dade8f8a97e7558d98af37a6ccecf8adf445"
+  },
+  {
+    "path": "evidence/metric-definitions.md",
+    "source": "<HOME>/Documents/obsidian-vault/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/sources/observability-20261022/metric-definitions.md",
+    "sha256": "be9e7b02d675ffc5b5d7384a829d4cf3e5f6bc303ba1f732034f8bff8af2dee0"
+  },
+  {
+    "path": "evidence/failure-result.md",
+    "source": "<HOME>/Documents/obsidian-vault/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/sources/Остановка и возврат Citus — 22 октября 2026.md",
+    "sha256": "7053ec0b7a92abd4a6664f465c90a82101b65fda43edea282213255bf19ba465"
+  },
+  {
+    "path": "evidence/failure-report.json",
+    "source": "<HOME>/Documents/obsidian-vault/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/sources/failure-20261022/report.json",
+    "sha256": "caeeeba6f76909fd3db0386bd888536894d977e21f6361eccd6c5d699fa30dc3"
+  },
+  {
+    "path": "evidence/failure-ui-result.json",
+    "source": "<HOME>/Documents/obsidian-vault/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/sources/failure-20261022/ui-result.json",
+    "sha256": "30788ebb4157cbd0887a48d05a0b13b0b379281c9530b7e8ad450a6ba70a2e32"
+  },
+  {
+    "path": "evidence/benchmark-analysis.md",
+    "source": "<HOME>/Documents/obsidian-vault/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/benchmark-20261023/analysis.md",
+    "sha256": "a1b4274fd3886277e0bce467236d9e7c039e8fd27f1f49815ecd25e981f3d871"
+  },
+  {
+    "path": "evidence/benchmark-summary.csv",
+    "source": "<HOME>/Documents/obsidian-vault/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/benchmark-20261023/summary.csv",
+    "sha256": "d2d71d2fe24da070b013e23dc08883dde37440faef946bc0425ed5e7167d5a6a"
+  },
+  {
+    "path": "evidence/benchmark-comparison.json",
+    "source": "<HOME>/Documents/obsidian-vault/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/benchmark-20261023/comparison-analysis.json",
+    "sha256": "065e1dc1faee6819fbd29a40d3e71ca655068ba7bf0e17151f6d822b7d319aa1"
+  },
+  {
+    "path": "evidence/benchmark-configuration.json",
+    "source": "<HOME>/Documents/obsidian-vault/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/benchmark-20261023/configuration.json",
+    "sha256": "bb2a49df3f745d951719f59073495dc507943d247b7e994a7377f7122d1ee84b"
+  },
+  {
+    "path": "evidence/benchmark-summary-runs.csv",
+    "source": "<HOME>/Documents/obsidian-vault/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/benchmark-20261023/summary-runs.csv",
+    "sha256": "b03fc744bef8c261f4f208b7ace85bd76b09ceeb612455faacd5c6a90cd66234"
+  },
+  {
+    "path": "evidence/benchmark-rejected.csv",
+    "source": "<HOME>/Documents/obsidian-vault/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/benchmark-20261023/rejected-attempts.csv",
+    "sha256": "63b6f71194e5ad68224e626daa30688c77d99eae0e398b47f847150b66289f16"
+  },
+  {
+    "path": "assets/dbeaver-integrated-original.png",
+    "source": "<HOME>/Documents/obsidian-vault/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/sources/integration-20261023/screenshots/01-dbeaver-integrated-schema.png",
+    "sha256": "38e47313b4c25ec292350d5d029df33f89243f218ce5c9cae76f289abd694763"
+  },
+  {
+    "path": "evidence/integrated-commit-window.json",
+    "source": "<HOME>/Documents/obsidian-vault/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/sources/integration-20261023/root-commit-window.json",
+    "sha256": "fb11ad4e4d7bd882dabdec48aab126ddd2fda54aeb36082690f02208dfd1068f"
+  },
+  {
+    "path": "assets/integrated-cluster-original.png",
+    "source": "<HOME>/Documents/obsidian-vault/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/sources/integration-20261023/screenshots/02-cluster-three-workers.png",
+    "sha256": "7c17b644d9ef1eb5fa522b51a72f220e056827582c41ae772fe93b5e1b44a213"
+  },
+  {
+    "path": "evidence/integrated-functional-report.json",
+    "source": "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-integrated/evidence/integrated-20261023T115636Z/report.json",
+    "sha256": "c7ceb5d6853f0aef088448c0bd4e31abc22dcf4fb9e4d121ea70323f96c399c2"
+  },
+  {
+    "path": "assets/integrated-outage-original.png",
+    "source": "<HOME>/Documents/obsidian-vault/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/sources/integration-20261023/screenshots/03-worker-outage-overview.png",
+    "sha256": "4482a7570da49d9165facde0d2b78ea129b4ef4e9485b4d1038f4480f04fb251"
+  },
+  {
+    "path": "assets/integrated-receipt-original.png",
+    "source": "<HOME>/Documents/obsidian-vault/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/sources/integration-20261023/screenshots/04-affected-store-unresolved.png",
+    "sha256": "aaa3321fb40829076c02ea625c9b23e3427385184282e978c870f870450267ca"
+  },
+  {
+    "path": "evidence/integrated-audit.json",
+    "source": "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-integrated/evidence/integrated-20261023T115636Z/integration-audit.json",
+    "sha256": "2c9ab6aac492144fd3f0ff930c1aad498aec88b0c657ace0206abc95f104b5be"
+  },
+  {
+    "path": "assets/integrated-ui-completed-original.png",
+    "source": "<HOME>/Documents/obsidian-vault/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/sources/integration-20261023/screenshots/05-ui-order-completed.png",
+    "sha256": "2c0fc6c9398ffe243d57c107a862e302727e57ed7b2ea7b497969d5633915a04"
+  },
+  {
+    "path": "assets/integrated-ui-reload-original.png",
+    "source": "<HOME>/Documents/obsidian-vault/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/sources/integration-20261023/screenshots/06-ui-order-after-reload.png",
+    "sha256": "d15afa3abb9548d9a3d4f256bbd72c7462ae605acf2842e10b4387e98cb73364"
+  },
+  {
+    "path": "assets/integrated-grafana-original.png",
+    "source": "<HOME>/Documents/obsidian-vault/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/sources/integration-20261023/screenshots/07-grafana-queue-fault-interval.png",
+    "sha256": "50fa80ed0a47cdead1cd993a9b4d9f0cd24e94bb2d98a808e7f72659f9c33dda"
+  },
+  {
+    "path": "evidence/integrated-compose.yaml",
+    "source": "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-integrated/compose.yaml",
+    "sha256": "4e4da113fd35cc0778ae6ec1ea8c5545170f17d27d556f0941412c8d72ea89de"
+  },
+  {
+    "path": "evidence/integrated-README.md",
+    "source": "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-integrated/README.md",
+    "sha256": "0dbd66c4c4d1f73b504b1533ce9c123ef7e808d42487f2d9a4bbe7cefa384e0b"
+  },
+  {
+    "path": "evidence/integrated-final-ledger.json",
+    "source": "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-integrated/evidence/final-ledger.json",
+    "sha256": "a3aec3e11ec2e3d5ffec684f93d84791b1e4d29c528e00422490559150e13803"
+  },
+  {
+    "path": "evidence/integrated-export-verification.json",
+    "source": "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-integrated/evidence/interval-export-verification.json",
+    "sha256": "90dccdf90d1dfd27b6d23ff8a36e0bf70a64e512b705a7ca6de72a1544dfab62"
+  }
+]

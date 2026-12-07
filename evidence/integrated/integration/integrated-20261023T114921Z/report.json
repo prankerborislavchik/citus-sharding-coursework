@@ -1,0 +1,966 @@
+{
+  "run": "integrated-20261023T114921Z",
+  "started_at": "2026-10-23T11:49:21.587167+00:00",
+  "checks": [
+    {
+      "name": "isolated port",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "coordinator health contract",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "queue completes normal order",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "receipt replay preserves one order",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "different intent cannot reuse key",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "operation idempotency start",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "operation start worker-3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "operation idempotency add",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "operation add worker-3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "operation idempotency rebalance",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "receipts": [
+    {
+      "store_id": 1,
+      "id": "c9a83c3d-2a62-4ac2-a88e-430a27dbfe5a",
+      "body": {
+        "idempotency_key": "c9a83c3d-2a62-4ac2-a88e-430a27dbfe5a",
+        "customer_id": 1,
+        "items": [
+          {
+            "product_id": 1,
+            "quantity": 1
+          }
+        ],
+        "expected_total": "9.99"
+      },
+      "accepted": {
+        "request_id": "c9a83c3d-2a62-4ac2-a88e-430a27dbfe5a",
+        "store_id": 1,
+        "customer_id": 1,
+        "status": "queued",
+        "accepted_at": "2026-10-23T11:50:59.875594+00:00",
+        "expires_at": "2026-10-23T11:52:59.875594+00:00",
+        "updated_at": "2026-10-23T11:50:59.875610+00:00",
+        "items": [
+          {
+            "title": "Essence Mascara Lash Princess",
+            "quantity": 1,
+            "line_total": "9.99",
+            "product_id": 1,
+            "unit_price": "9.99"
+          }
+        ],
+        "first_attempt_at": null,
+        "decided_at": null,
+        "resolved_at": null,
+        "total": "9.99",
+        "order_id": null,
+        "attempts": 0,
+        "cancel_requested": false,
+        "terminal": false,
+        "needs_reconciliation": false,
+        "reason": null
+      }
+    },
+    {
+      "store_id": 2,
+      "id": "71b8738b-bc4e-4358-a969-28b4d8232e53",
+      "body": {
+        "idempotency_key": "71b8738b-bc4e-4358-a969-28b4d8232e53",
+        "customer_id": 1,
+        "items": [
+          {
+            "product_id": 1,
+            "quantity": 1
+          }
+        ],
+        "expected_total": "9.99"
+      },
+      "accepted": {
+        "request_id": "71b8738b-bc4e-4358-a969-28b4d8232e53",
+        "store_id": 2,
+        "customer_id": 1,
+        "status": "queued",
+        "accepted_at": "2026-10-23T11:51:59.616920+00:00",
+        "expires_at": "2026-10-23T11:53:59.616920+00:00",
+        "updated_at": "2026-10-23T11:51:59.616923+00:00",
+        "items": [
+          {
+            "title": "Essence Mascara Lash Princess",
+            "quantity": 1,
+            "line_total": "9.99",
+            "product_id": 1,
+            "unit_price": "9.99"
+          }
+        ],
+        "first_attempt_at": null,
+        "decided_at": null,
+        "resolved_at": null,
+        "total": "9.99",
+        "order_id": null,
+        "attempts": 0,
+        "cancel_requested": false,
+        "terminal": false,
+        "needs_reconciliation": false,
+        "reason": null
+      }
+    },
+    {
+      "store_id": 1,
+      "id": "736fae90-e99e-46db-97f7-3a5a50c1c947",
+      "body": {
+        "idempotency_key": "736fae90-e99e-46db-97f7-3a5a50c1c947",
+        "customer_id": 1,
+        "items": [
+          {
+            "product_id": 1,
+            "quantity": 1
+          }
+        ],
+        "expected_total": "9.99"
+      },
+      "accepted": {
+        "request_id": "736fae90-e99e-46db-97f7-3a5a50c1c947",
+        "store_id": 1,
+        "customer_id": 1,
+        "status": "queued",
+        "accepted_at": "2026-10-23T11:51:59.989774+00:00",
+        "expires_at": "2026-10-23T11:53:59.989774+00:00",
+        "updated_at": "2026-10-23T11:51:59.989777+00:00",
+        "items": [
+          {
+            "title": "Essence Mascara Lash Princess",
+            "quantity": 1,
+            "line_total": "9.99",
+            "product_id": 1,
+            "unit_price": "9.99"
+          }
+        ],
+        "first_attempt_at": null,
+        "decided_at": null,
+        "resolved_at": null,
+        "total": "9.99",
+        "order_id": null,
+        "attempts": 0,
+        "cancel_requested": false,
+        "terminal": false,
+        "needs_reconciliation": false,
+        "reason": null
+      }
+    },
+    {
+      "store_id": 3,
+      "id": "9a19b05f-bee7-43c5-829d-127386426ec9",
+      "body": {
+        "idempotency_key": "9a19b05f-bee7-43c5-829d-127386426ec9",
+        "customer_id": 1,
+        "items": [
+          {
+            "product_id": 1,
+            "quantity": 1
+          }
+        ],
+        "expected_total": "9.99"
+      },
+      "accepted": {
+        "request_id": "9a19b05f-bee7-43c5-829d-127386426ec9",
+        "store_id": 3,
+        "customer_id": 1,
+        "status": "queued",
+        "accepted_at": "2026-10-23T11:51:59.993738+00:00",
+        "expires_at": "2026-10-23T11:53:59.993738+00:00",
+        "updated_at": "2026-10-23T11:51:59.993741+00:00",
+        "items": [
+          {
+            "title": "Essence Mascara Lash Princess",
+            "quantity": 1,
+            "line_total": "9.99",
+            "product_id": 1,
+            "unit_price": "9.99"
+          }
+        ],
+        "first_attempt_at": null,
+        "decided_at": null,
+        "resolved_at": null,
+        "total": "9.99",
+        "order_id": null,
+        "attempts": 0,
+        "cancel_requested": false,
+        "terminal": false,
+        "needs_reconciliation": false,
+        "reason": null
+      }
+    },
+    {
+      "store_id": 5,
+      "id": "a83125f6-a594-40fd-9e32-b9f48f4692ef",
+      "body": {
+        "idempotency_key": "a83125f6-a594-40fd-9e32-b9f48f4692ef",
+        "customer_id": 1,
+        "items": [
+          {
+            "product_id": 1,
+            "quantity": 1
+          }
+        ],
+        "expected_total": "9.99"
+      },
+      "accepted": {
+        "request_id": "a83125f6-a594-40fd-9e32-b9f48f4692ef",
+        "store_id": 5,
+        "customer_id": 1,
+        "status": "queued",
+        "accepted_at": "2026-10-23T11:52:14.904555+00:00",
+        "expires_at": "2026-10-23T11:54:14.904555+00:00",
+        "updated_at": "2026-10-23T11:52:14.904559+00:00",
+        "items": [
+          {
+            "title": "Essence Mascara Lash Princess",
+            "quantity": 1,
+            "line_total": "9.99",
+            "product_id": 1,
+            "unit_price": "9.99"
+          }
+        ],
+        "first_attempt_at": null,
+        "decided_at": null,
+        "resolved_at": null,
+        "total": "9.99",
+        "order_id": null,
+        "attempts": 0,
+        "cancel_requested": false,
+        "terminal": false,
+        "needs_reconciliation": false,
+        "reason": null
+      }
+    },
+    {
+      "store_id": 6,
+      "id": "dcb12094-4296-40ac-b808-955999e73a74",
+      "body": {
+        "idempotency_key": "dcb12094-4296-40ac-b808-955999e73a74",
+        "customer_id": 1,
+        "items": [
+          {
+            "product_id": 1,
+            "quantity": 1
+          }
+        ],
+        "expected_total": "9.99"
+      },
+      "accepted": {
+        "request_id": "dcb12094-4296-40ac-b808-955999e73a74",
+        "store_id": 6,
+        "customer_id": 1,
+        "status": "queued",
+        "accepted_at": "2026-10-23T11:52:15.963742+00:00",
+        "expires_at": "2026-10-23T11:54:15.963742+00:00",
+        "updated_at": "2026-10-23T11:52:15.963750+00:00",
+        "items": [
+          {
+            "title": "Essence Mascara Lash Princess",
+            "quantity": 1,
+            "line_total": "9.99",
+            "product_id": 1,
+            "unit_price": "9.99"
+          }
+        ],
+        "first_attempt_at": null,
+        "decided_at": null,
+        "resolved_at": null,
+        "total": "9.99",
+        "order_id": null,
+        "attempts": 0,
+        "cancel_requested": false,
+        "terminal": false,
+        "needs_reconciliation": false,
+        "reason": null
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "f67ad122-2d95-43ec-ba7e-33182ffd80d6",
+      "idempotency_key": "b5fbd911-926e-4621-9cae-6e39a1b75f3e",
+      "action": "start",
+      "node": "worker-3",
+      "status": "succeeded",
+      "stage": "finished",
+      "job_id": null,
+      "error": null,
+      "created_at": "2026-10-23T11:51:14.121236+00:00",
+      "updated_at": "2026-10-23T11:51:29.125673+00:00",
+      "events": [
+        {
+          "time": "2026-10-23T11:51:15.871467+00:00",
+          "message": "Начальное размещение сохранено; порядок действий проверен."
+        },
+        {
+          "time": "2026-10-23T11:51:15.908806+00:00",
+          "message": "Запускаем контейнер с прежним томом. Подключение к Citus выполняется отдельно."
+        },
+        {
+          "time": "2026-10-23T11:51:29.125673+00:00",
+          "message": "Операция завершена; итоговое размещение сохранено."
+        }
+      ],
+      "before_state": {
+        "nodes": [
+          {
+            "host": "worker-1",
+            "active": true,
+            "nodeid": 2,
+            "groupid": 1,
+            "should_have_shards": true
+          },
+          {
+            "host": "worker-2",
+            "active": true,
+            "nodeid": 3,
+            "groupid": 2,
+            "should_have_shards": true
+          }
+        ],
+        "placements": [
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "pilot.persistence_probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "pilot.probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.customers",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.order_items",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-1",
+            "table": "shop.order_statuses",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.orders",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-1",
+            "table": "shop.product_categories",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.products",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.request_outcomes",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.stores",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "pilot.persistence_probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "pilot.probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.customers",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.order_items",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-2",
+            "table": "shop.order_statuses",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.orders",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-2",
+            "table": "shop.product_categories",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.products",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.request_outcomes",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.stores",
+            "shard_count": 8
+          }
+        ]
+      },
+      "after_state": {
+        "nodes": [
+          {
+            "host": "worker-1",
+            "active": true,
+            "nodeid": 2,
+            "groupid": 1,
+            "should_have_shards": true
+          },
+          {
+            "host": "worker-2",
+            "active": true,
+            "nodeid": 3,
+            "groupid": 2,
+            "should_have_shards": true
+          }
+        ],
+        "placements": [
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "pilot.persistence_probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "pilot.probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.customers",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.order_items",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-1",
+            "table": "shop.order_statuses",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.orders",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-1",
+            "table": "shop.product_categories",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.products",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.request_outcomes",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.stores",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "pilot.persistence_probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "pilot.probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.customers",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.order_items",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-2",
+            "table": "shop.order_statuses",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.orders",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-2",
+            "table": "shop.product_categories",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.products",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.request_outcomes",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.stores",
+            "shard_count": 8
+          }
+        ]
+      }
+    },
+    {
+      "id": "21f4b0e8-6c48-455c-8716-b88b01af66b9",
+      "idempotency_key": "93c5a1bf-dc0d-4457-b5bd-24e55f5cd82f",
+      "action": "add",
+      "node": "worker-3",
+      "status": "succeeded",
+      "stage": "finished",
+      "job_id": null,
+      "error": null,
+      "created_at": "2026-10-23T11:51:31.696148+00:00",
+      "updated_at": "2026-10-23T11:51:47.397513+00:00",
+      "events": [
+        {
+          "time": "2026-10-23T11:51:35.221666+00:00",
+          "message": "Начальное размещение сохранено; порядок действий проверен."
+        },
+        {
+          "time": "2026-10-23T11:51:47.397513+00:00",
+          "message": "Операция завершена; итоговое размещение сохранено."
+        }
+      ],
+      "before_state": {
+        "nodes": [
+          {
+            "host": "worker-1",
+            "active": true,
+            "nodeid": 2,
+            "groupid": 1,
+            "should_have_shards": true
+          },
+          {
+            "host": "worker-2",
+            "active": true,
+            "nodeid": 3,
+            "groupid": 2,
+            "should_have_shards": true
+          }
+        ],
+        "placements": [
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "pilot.persistence_probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "pilot.probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.customers",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.order_items",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-1",
+            "table": "shop.order_statuses",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.orders",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-1",
+            "table": "shop.product_categories",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.products",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.request_outcomes",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.stores",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "pilot.persistence_probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "pilot.probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.customers",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.order_items",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-2",
+            "table": "shop.order_statuses",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.orders",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-2",
+            "table": "shop.product_categories",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.products",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.request_outcomes",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.stores",
+            "shard_count": 8
+          }
+        ]
+      },
+      "after_state": {
+        "nodes": [
+          {
+            "host": "worker-1",
+            "active": true,
+            "nodeid": 2,
+            "groupid": 1,
+            "should_have_shards": true
+          },
+          {
+            "host": "worker-2",
+            "active": true,
+            "nodeid": 3,
+            "groupid": 2,
+            "should_have_shards": true
+          },
+          {
+            "host": "worker-3",
+            "active": true,
+            "nodeid": 4,
+            "groupid": 3,
+            "should_have_shards": true
+          }
+        ],
+        "placements": [
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "pilot.persistence_probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "pilot.probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.customers",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.order_items",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-1",
+            "table": "shop.order_statuses",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.orders",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-1",
+            "table": "shop.product_categories",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.products",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.request_outcomes",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-1",
+            "table": "shop.stores",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "pilot.persistence_probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "pilot.probe",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.customers",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.order_items",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-2",
+            "table": "shop.order_statuses",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.orders",
+            "shard_count": 8
+          },
+          {
+            "kind": "reference",
+            "node": "worker-2",
+            "table": "shop.product_categories",
+            "shard_count": 1
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.products",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.request_outcomes",
+            "shard_count": 8
+          },
+          {
+            "kind": "distributed",
+            "node": "worker-2",
+            "table": "shop.stores",
+            "shard_count": 8
+          }
+        ]
+      }
+    }
+  ],
+  "orders": [
+    {
+      "store_id": 1,
+      "order_id": "c9a83c3d-2a62-4ac2-a88e-430a27dbfe5a",
+      "customer_id": 1,
+      "customer_name": "Покупатель 01 · магазин 01",
+      "status": "new",
+      "created_at": "2026-10-23T11:51:10.190072+00:00",
+      "items": [
+        {
+          "line_no": 1,
+          "product_id": 1,
+          "title": "Essence Mascara Lash Princess",
+          "quantity": 1,
+          "unit_price": "9.99",
+          "line_total": "9.99"
+        }
+      ],
+      "total": "9.99"
+    }
+  ],
+  "probes": [],
+  "transient_reads": [
+    {
+      "path": "/api/stores/6/products?limit=1",
+      "status": 503,
+      "at": "2026-10-23T11:52:08.287360+00:00"
+    }
+  ],
+  "success": false,
+  "error_type": "RuntimeError",
+  "error": "POST /api/stores/4/requests: HTTP 503 {\"error\":{\"code\":\"database_unavailable\",\"message\":\"Эта операция с данными временно недоступна. Другие магазины могут работать.\"}}",
+  "finished_at": "2026-10-23T11:52:16.161541+00:00"
+}

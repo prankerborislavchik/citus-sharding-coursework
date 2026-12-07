@@ -1,0 +1,40 @@
+name: coursework-observation-integrated
+services:
+  history:
+    image: postgres:17-bookworm@sha256:639ab7ceb90e13123085b741fb31ef493fba25463002f6da665352e7b534b652
+    cpus: 0.5
+    mem_limit: 384m
+    environment:
+      POSTGRES_DB: observations
+      POSTGRES_USER: observer
+      POSTGRES_PASSWORD: ${OBS_DB_PASSWORD:?Run setup first}
+    ports: ["127.0.0.1:61433:5432"]
+    volumes: [history-data:/var/lib/postgresql/data]
+    healthcheck:
+      test: [CMD-SHELL, "pg_isready -U observer -d observations"]
+      interval: 3s
+      timeout: 3s
+      retries: 30
+  grafana:
+    image: grafana/grafana:13.2.4@sha256:dbbc38ea21103cefb50396340cd88afec779c7e070b0a7bf5a75b4ce46651d3f
+    cpus: 1.0
+    mem_limit: 768m
+    ports: ["127.0.0.1:3008:3000"]
+    environment:
+      GF_DATABASE_WAL: "true"
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_ADMIN_PASSWORD:?Run setup first}
+      GF_AUTH_ANONYMOUS_ENABLED: "true"
+      GF_AUTH_ANONYMOUS_ORG_ROLE: Viewer
+      GF_USERS_ALLOW_SIGN_UP: "false"
+      GF_ANALYTICS_REPORTING_ENABLED: "false"
+      GF_ANALYTICS_CHECK_FOR_UPDATES: "false"
+      OBS_GRAFANA_PASSWORD: ${OBS_GRAFANA_PASSWORD:?Run setup first}
+    volumes:
+      - grafana-data:/var/lib/grafana
+      - ./grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./grafana/dashboards:/var/lib/grafana/dashboards:ro
+volumes:
+  history-data:
+    name: coursework-observation-integrated-history-data
+  grafana-data:
+    name: coursework-observation-integrated-grafana-data

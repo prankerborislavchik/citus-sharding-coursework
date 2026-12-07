@@ -1,0 +1,1327 @@
+{
+  "dashboard": {
+    "annotations": {
+      "list": [
+        {
+          "datasource": {
+            "type": "grafana-postgresql-datasource",
+            "uid": "observation-postgres"
+          },
+          "enable": true,
+          "hide": false,
+          "iconColor": "rgba(255, 183, 77, 1)",
+          "name": "События стенда",
+          "target": {
+            "datasource": {
+              "type": "grafana-postgresql-datasource",
+              "uid": "observation-postgres"
+            },
+            "editorMode": "code",
+            "format": "table",
+            "rawQuery": true,
+            "rawSql": "SELECT occurred_at AS time, concat_ws(' | ',source,event_type,message,'action=' || (metadata->>'action'),'target=' || coalesce(metadata->>'target',metadata->>'worker'),'status=' || (metadata->>'status'),'operation=' || operation_id) AS text, source || ',' || event_type AS tags FROM observation.events WHERE $__timeFilter(occurred_at) ORDER BY occurred_at",
+            "refId": "Anno"
+          }
+        }
+      ]
+    },
+    "description": "Независимая история операций магазина и состояния узлов. Пропуски не подменяются нулями.",
+    "editable": false,
+    "graphTooltip": 1,
+    "id": 1408723102662656,
+    "links": [
+      {
+        "targetBlank": true,
+        "title": "Интервалы и экспорт",
+        "type": "link",
+        "url": "http://127.0.0.1:8018"
+      },
+      {
+        "targetBlank": true,
+        "title": "Магазин",
+        "type": "link",
+        "url": "http://127.0.0.1:8080"
+      }
+    ],
+    "panels": [
+      {
+        "description": "",
+        "gridPos": {
+          "h": 4,
+          "w": 24,
+          "x": 0,
+          "y": 0
+        },
+        "id": 1,
+        "options": {
+          "content": "**Наблюдение идёт постоянно.** Действия с узлами и магазином выполняются вручную. [Сохранить интересный интервал или добавить отметку](http://127.0.0.1:8018).\n\nДве части: операции покупателей и состояние стенда. **Пробел — нет измерения, 0 — измеренный результат.** Неуспешная проба не устанавливает причину сбоя. При сне Mac / остановке наблюдателя графики остаются с разрывом. Все ряды группируются по 5 секунд; время — часовой пояс браузера.",
+          "mode": "markdown"
+        },
+        "title": "Как читать панель",
+        "type": "text"
+      },
+      {
+        "collapsed": false,
+        "description": "",
+        "gridPos": {
+          "h": 1,
+          "w": 24,
+          "x": 0,
+          "y": 4
+        },
+        "id": 2,
+        "panels": [],
+        "title": "Доступность и свежесть наблюдений",
+        "type": "row"
+      },
+      {
+        "datasource": {
+          "type": "grafana-postgresql-datasource",
+          "uid": "observation-postgres"
+        },
+        "description": "sql_up: реальный SELECT на каждом узле. http_up: HTTP-проверка магазина. collector_up: успешный цикл наблюдателя. 1 — проба прошла; 0 — выполнена, но не прошла; отсутствие — нет результата.",
+        "fieldConfig": {
+          "defaults": {
+            "color": {
+              "mode": "palette-classic"
+            },
+            "custom": {
+              "axisLabel": "",
+              "axisPlacement": "auto",
+              "drawStyle": "line",
+              "fillOpacity": 6,
+              "hideFrom": {
+                "legend": false,
+                "tooltip": false,
+                "viz": false
+              },
+              "insertNulls": 15000,
+              "lineInterpolation": "linear",
+              "lineWidth": 2,
+              "pointSize": 4,
+              "scaleDistribution": {
+                "type": "linear"
+              },
+              "showPoints": "auto",
+              "spanNulls": false
+            },
+            "max": 1,
+            "min": 0,
+            "noValue": "Нет данных",
+            "unit": "short"
+          },
+          "overrides": []
+        },
+        "gridPos": {
+          "h": 8,
+          "w": 16,
+          "x": 0,
+          "y": 5
+        },
+        "id": 3,
+        "interval": "5s",
+        "options": {
+          "legend": {
+            "calcs": [],
+            "displayMode": "list",
+            "placement": "bottom",
+            "showLegend": true
+          },
+          "tooltip": {
+            "mode": "multi",
+            "sort": "desc"
+          }
+        },
+        "targets": [
+          {
+            "datasource": {
+              "type": "grafana-postgresql-datasource",
+              "uid": "observation-postgres"
+            },
+            "editorMode": "code",
+            "format": "time_series",
+            "rawQuery": true,
+            "rawSql": "SELECT $__timeGroupAlias(observed_at,'5s',NULL), min(value) AS value, target || ' · ' || metric AS metric\nFROM observation.samples\nWHERE $__timeFilter(observed_at) AND metric IN ('sql_up','http_up','collector_up','source_up')\nGROUP BY 1, target, metric ORDER BY 1 ASC, metric",
+            "refId": "A"
+          }
+        ],
+        "title": "Результат независимых проб · 1 / 0",
+        "type": "timeseries"
+      },
+      {
+        "datasource": {
+          "type": "grafana-postgresql-datasource",
+          "uid": "observation-postgres"
+        },
+        "description": "Показывает свежесть истории сейчас, независимо от выбранного интервала. После 30 секунд — устаревшие данные. Пустая история — нет данных.",
+        "fieldConfig": {
+          "defaults": {
+            "color": {
+              "mode": "thresholds"
+            },
+            "decimals": 0,
+            "noValue": "Нет данных",
+            "thresholds": {
+              "mode": "absolute",
+              "steps": [
+                {
+                  "color": "green",
+                  "value": null
+                },
+                {
+                  "color": "orange",
+                  "value": 30
+                },
+                {
+                  "color": "red",
+                  "value": 60
+                }
+              ]
+            },
+            "unit": "s"
+          },
+          "overrides": []
+        },
+        "gridPos": {
+          "h": 4,
+          "w": 8,
+          "x": 16,
+          "y": 5
+        },
+        "id": 4,
+        "options": {
+          "colorMode": "value",
+          "graphMode": "none",
+          "justifyMode": "auto",
+          "reduceOptions": {
+            "calcs": [
+              "lastNotNull"
+            ],
+            "fields": "",
+            "values": false
+          },
+          "textMode": "auto"
+        },
+        "targets": [
+          {
+            "datasource": {
+              "type": "grafana-postgresql-datasource",
+              "uid": "observation-postgres"
+            },
+            "editorMode": "code",
+            "format": "table",
+            "rawQuery": true,
+            "rawSql": "SELECT extract(epoch FROM (now() - max(observed_at)))::double precision AS \"Возраст\" FROM observation.samples WHERE metric='collector_up'",
+            "refId": "A"
+          }
+        ],
+        "title": "Возраст последнего цикла · сейчас",
+        "type": "stat"
+      },
+      {
+        "description": "",
+        "gridPos": {
+          "h": 4,
+          "w": 8,
+          "x": 16,
+          "y": 9
+        },
+        "id": 5,
+        "options": {
+          "content": "Grafana читает отдельную БД наблюдений. Недоступность приложения или координатора не удаляет историю.\n\nСтатус **сейчас** расположен выше; графики и таблицы ниже относятся к выбранному интервалу.",
+          "mode": "markdown"
+        },
+        "title": "Независимая история",
+        "type": "text"
+      },
+      {
+        "collapsed": false,
+        "description": "",
+        "gridPos": {
+          "h": 1,
+          "w": 24,
+          "x": 0,
+          "y": 13
+        },
+        "id": 6,
+        "panels": [],
+        "title": "Покупатель · запросы магазина",
+        "type": "row"
+      },
+      {
+        "datasource": {
+          "type": "grafana-postgresql-datasource",
+          "uid": "observation-postgres"
+        },
+        "description": "Число зарегистрированных HTTP-запросов покупателей, включая прерванные ответы, в 5-секундном окне / 5. Независимые пробы исключены. Группировка по маршруту и исходу. Отсутствующие окна не заменены нулём.",
+        "fieldConfig": {
+          "defaults": {
+            "color": {
+              "mode": "palette-classic"
+            },
+            "custom": {
+              "axisLabel": "",
+              "axisPlacement": "auto",
+              "drawStyle": "line",
+              "fillOpacity": 6,
+              "hideFrom": {
+                "legend": false,
+                "tooltip": false,
+                "viz": false
+              },
+              "insertNulls": 15000,
+              "lineInterpolation": "linear",
+              "lineWidth": 2,
+              "pointSize": 4,
+              "scaleDistribution": {
+                "type": "linear"
+              },
+              "showPoints": "auto",
+              "spanNulls": false
+            },
+            "noValue": "Нет данных",
+            "unit": "reqps"
+          },
+          "overrides": []
+        },
+        "gridPos": {
+          "h": 8,
+          "w": 12,
+          "x": 0,
+          "y": 14
+        },
+        "id": 7,
+        "interval": "5s",
+        "options": {
+          "legend": {
+            "calcs": [],
+            "displayMode": "list",
+            "placement": "bottom",
+            "showLegend": true
+          },
+          "tooltip": {
+            "mode": "multi",
+            "sort": "desc"
+          }
+        },
+        "targets": [
+          {
+            "datasource": {
+              "type": "grafana-postgresql-datasource",
+              "uid": "observation-postgres"
+            },
+            "editorMode": "code",
+            "format": "time_series",
+            "rawQuery": true,
+            "rawSql": "SELECT $__timeGroupAlias(started_at,'5s',NULL), count(*)::double precision / 5 AS value, route || ' · ' || outcome AS metric\nFROM observation.requests\nWHERE $__timeFilter(started_at) AND kind='request'\nGROUP BY 1, route, outcome ORDER BY 1 ASC, metric",
+            "refId": "A"
+          }
+        ],
+        "title": "Интенсивность · запросов/с",
+        "type": "timeseries"
+      },
+      {
+        "datasource": {
+          "type": "grafana-postgresql-datasource",
+          "uid": "observation-postgres"
+        },
+        "description": "От получения HTTP-запроса приложением до подготовки ответа; включает код приложения, соединение и SQL. Это не чистое время SQL и не время ожидания будущей заявки в очереди. Перцентили рассчитываются в 5-секундном окне, объём выборки ниже. Успешные запросы, пользовательские ошибки и технические сбои считаются отдельно.",
+        "fieldConfig": {
+          "defaults": {
+            "color": {
+              "mode": "palette-classic"
+            },
+            "custom": {
+              "axisLabel": "",
+              "axisPlacement": "auto",
+              "drawStyle": "line",
+              "fillOpacity": 6,
+              "hideFrom": {
+                "legend": false,
+                "tooltip": false,
+                "viz": false
+              },
+              "insertNulls": 15000,
+              "lineInterpolation": "linear",
+              "lineWidth": 2,
+              "pointSize": 4,
+              "scaleDistribution": {
+                "type": "linear"
+              },
+              "showPoints": "auto",
+              "spanNulls": false
+            },
+            "noValue": "Нет данных",
+            "unit": "ms"
+          },
+          "overrides": []
+        },
+        "gridPos": {
+          "h": 8,
+          "w": 12,
+          "x": 12,
+          "y": 14
+        },
+        "id": 8,
+        "interval": "5s",
+        "options": {
+          "legend": {
+            "calcs": [],
+            "displayMode": "list",
+            "placement": "bottom",
+            "showLegend": true
+          },
+          "tooltip": {
+            "mode": "multi",
+            "sort": "desc"
+          }
+        },
+        "targets": [
+          {
+            "datasource": {
+              "type": "grafana-postgresql-datasource",
+              "uid": "observation-postgres"
+            },
+            "editorMode": "code",
+            "format": "time_series",
+            "rawQuery": true,
+            "rawSql": "SELECT $__timeGroupAlias(started_at,'5s',NULL), percentile_cont(0.5) WITHIN GROUP (ORDER BY duration_ms) AS value, route || ' · ' || outcome || ' · p50' AS metric\nFROM observation.requests\nWHERE $__timeFilter(started_at) AND kind='request'\nGROUP BY 1, route, outcome ORDER BY 1 ASC, metric",
+            "refId": "A"
+          },
+          {
+            "datasource": {
+              "type": "grafana-postgresql-datasource",
+              "uid": "observation-postgres"
+            },
+            "editorMode": "code",
+            "format": "time_series",
+            "rawQuery": true,
+            "rawSql": "SELECT $__timeGroupAlias(started_at,'5s',NULL), percentile_cont(0.95) WITHIN GROUP (ORDER BY duration_ms) AS value, route || ' · ' || outcome || ' · p95' AS metric\nFROM observation.requests\nWHERE $__timeFilter(started_at) AND kind='request'\nGROUP BY 1, route, outcome ORDER BY 1 ASC, metric",
+            "refId": "B"
+          }
+        ],
+        "title": "Задержка HTTP · p50 и p95",
+        "type": "timeseries"
+      },
+      {
+        "datasource": {
+          "type": "grafana-postgresql-datasource",
+          "uid": "observation-postgres"
+        },
+        "description": "Успех, пользовательская ошибка и технический сбой разделены outcome. Число наблюдений нужно для интерпретации p50/p95: один запрос даёт одинаковые перцентили.",
+        "fieldConfig": {
+          "defaults": {
+            "custom": {
+              "align": "auto",
+              "cellOptions": {
+                "type": "auto"
+              },
+              "inspect": false
+            },
+            "noValue": "Нет данных"
+          },
+          "overrides": []
+        },
+        "gridPos": {
+          "h": 7,
+          "w": 16,
+          "x": 0,
+          "y": 22
+        },
+        "id": 9,
+        "options": {
+          "cellHeight": "sm",
+          "footer": {
+            "show": false
+          },
+          "showHeader": true
+        },
+        "targets": [
+          {
+            "datasource": {
+              "type": "grafana-postgresql-datasource",
+              "uid": "observation-postgres"
+            },
+            "editorMode": "code",
+            "format": "table",
+            "rawQuery": true,
+            "rawSql": "SELECT route AS \"Маршрут\", outcome AS \"Исход\", count(*) AS \"Запросов\", round(avg(duration_ms)::numeric,2) AS \"Среднее, мс\", round((percentile_cont(0.5) WITHIN GROUP (ORDER BY duration_ms))::numeric,2) AS \"p50, мс\", round((percentile_cont(0.95) WITHIN GROUP (ORDER BY duration_ms))::numeric,2) AS \"p95, мс\"\nFROM observation.requests WHERE $__timeFilter(started_at) AND kind='request' GROUP BY route, outcome ORDER BY route, outcome",
+            "refId": "A"
+          }
+        ],
+        "title": "Исходы и размер выборки за интервал",
+        "type": "table"
+      },
+      {
+        "description": "",
+        "gridPos": {
+          "h": 7,
+          "w": 8,
+          "x": 16,
+          "y": 22
+        },
+        "id": 10,
+        "options": {
+          "content": "**HTTP 202 — только приём заявки.** Окончательный успех — подтверждённая квитанция `completed` с ID заказа. Ни 202, ни `reconciling` не считаются созданным заказом.\n\nДлина очереди — периодический SQL-снимок. Пустая очередь = 0; недоступная очередь = пробел. Время результата включает повторы и сверку; это не время COMMIT.",
+          "mode": "markdown"
+        },
+        "title": "Приём заявки, очередь и окончательный результат",
+        "type": "text"
+      },
+      {
+        "collapsed": false,
+        "gridPos": {
+          "h": 1,
+          "w": 24,
+          "x": 0,
+          "y": 29
+        },
+        "id": 21,
+        "panels": [],
+        "title": "Устойчивая очередь · приём и подтверждённые исходы",
+        "type": "row"
+      },
+      {
+        "datasource": {
+          "type": "grafana-postgresql-datasource",
+          "uid": "observation-postgres"
+        },
+        "description": "Число принятых заявок без установленного конечного результата. Источник — локальная очередь координатора; отсутствие пробы означает NULL, не ноль.",
+        "fieldConfig": {
+          "defaults": {
+            "color": {
+              "mode": "palette-classic"
+            },
+            "custom": {
+              "axisLabel": "",
+              "axisPlacement": "auto",
+              "drawStyle": "line",
+              "fillOpacity": 6,
+              "hideFrom": {
+                "legend": false,
+                "tooltip": false,
+                "viz": false
+              },
+              "insertNulls": 15000,
+              "lineInterpolation": "linear",
+              "lineWidth": 2,
+              "pointSize": 4,
+              "scaleDistribution": {
+                "type": "linear"
+              },
+              "showPoints": "auto",
+              "spanNulls": false
+            },
+            "noValue": "Нет данных",
+            "unit": "short"
+          },
+          "overrides": []
+        },
+        "gridPos": {
+          "h": 8,
+          "w": 12,
+          "x": 0,
+          "y": 30
+        },
+        "id": 22,
+        "interval": "5s",
+        "options": {
+          "legend": {
+            "calcs": [],
+            "displayMode": "list",
+            "placement": "bottom",
+            "showLegend": true
+          },
+          "tooltip": {
+            "mode": "multi",
+            "sort": "desc"
+          }
+        },
+        "targets": [
+          {
+            "datasource": {
+              "type": "grafana-postgresql-datasource",
+              "uid": "observation-postgres"
+            },
+            "editorMode": "code",
+            "format": "time_series",
+            "rawQuery": true,
+            "rawSql": "SELECT $__timeGroupAlias(observed_at,'5s',NULL), max(value) AS value, metric FROM observation.samples WHERE $__timeFilter(observed_at) AND target='queue' AND metric='pending' GROUP BY 1,metric ORDER BY 1",
+            "refId": "A"
+          }
+        ],
+        "title": "Незавершённые заявки · снимки координатора",
+        "type": "timeseries"
+      },
+      {
+        "datasource": {
+          "type": "grafana-postgresql-datasource",
+          "uid": "observation-postgres"
+        },
+        "description": "Возраст самой старой заявки без конечного результата, в секундах. Измеряется относительно accepted_at; при недоступном источнике значение неизвестно.",
+        "fieldConfig": {
+          "defaults": {
+            "color": {
+              "mode": "palette-classic"
+            },
+            "custom": {
+              "axisLabel": "",
+              "axisPlacement": "auto",
+              "drawStyle": "line",
+              "fillOpacity": 6,
+              "hideFrom": {
+                "legend": false,
+                "tooltip": false,
+                "viz": false
+              },
+              "insertNulls": 15000,
+              "lineInterpolation": "linear",
+              "lineWidth": 2,
+              "pointSize": 4,
+              "scaleDistribution": {
+                "type": "linear"
+              },
+              "showPoints": "auto",
+              "spanNulls": false
+            },
+            "noValue": "Нет данных",
+            "unit": "s"
+          },
+          "overrides": []
+        },
+        "gridPos": {
+          "h": 8,
+          "w": 12,
+          "x": 12,
+          "y": 30
+        },
+        "id": 23,
+        "interval": "5s",
+        "options": {
+          "legend": {
+            "calcs": [],
+            "displayMode": "list",
+            "placement": "bottom",
+            "showLegend": true
+          },
+          "tooltip": {
+            "mode": "multi",
+            "sort": "desc"
+          }
+        },
+        "targets": [
+          {
+            "datasource": {
+              "type": "grafana-postgresql-datasource",
+              "uid": "observation-postgres"
+            },
+            "editorMode": "code",
+            "format": "time_series",
+            "rawQuery": true,
+            "rawSql": "SELECT $__timeGroupAlias(observed_at,'5s',NULL), max(value) AS value, metric FROM observation.samples WHERE $__timeFilter(observed_at) AND target='queue' AND metric='oldest_pending_seconds' GROUP BY 1,metric ORDER BY 1",
+            "refId": "A"
+          }
+        ],
+        "title": "Возраст старейшей заявки · снимки",
+        "type": "timeseries"
+      },
+      {
+        "datasource": {
+          "type": "grafana-postgresql-datasource",
+          "uid": "observation-postgres"
+        },
+        "description": "Число приёмов и подтверждённых конечных результатов за 5-секундное окно / 5. resolved_at — подтверждение проекции результата после COMMIT, не точная метка COMMIT; пустые окна не заменены нулём.",
+        "fieldConfig": {
+          "defaults": {
+            "color": {
+              "mode": "palette-classic"
+            },
+            "custom": {
+              "axisLabel": "",
+              "axisPlacement": "auto",
+              "drawStyle": "line",
+              "fillOpacity": 6,
+              "hideFrom": {
+                "legend": false,
+                "tooltip": false,
+                "viz": false
+              },
+              "insertNulls": 15000,
+              "lineInterpolation": "linear",
+              "lineWidth": 2,
+              "pointSize": 4,
+              "scaleDistribution": {
+                "type": "linear"
+              },
+              "showPoints": "auto",
+              "spanNulls": false
+            },
+            "noValue": "Нет данных",
+            "unit": "short"
+          },
+          "overrides": []
+        },
+        "gridPos": {
+          "h": 8,
+          "w": 24,
+          "x": 0,
+          "y": 38
+        },
+        "id": 24,
+        "interval": "5s",
+        "options": {
+          "legend": {
+            "calcs": [],
+            "displayMode": "list",
+            "placement": "bottom",
+            "showLegend": true
+          },
+          "tooltip": {
+            "mode": "multi",
+            "sort": "desc"
+          }
+        },
+        "targets": [
+          {
+            "datasource": {
+              "type": "grafana-postgresql-datasource",
+              "uid": "observation-postgres"
+            },
+            "editorMode": "code",
+            "format": "time_series",
+            "rawQuery": true,
+            "rawSql": "SELECT $__timeGroupAlias(accepted_at,'5s',NULL), count(*)::double precision/5 AS value, 'принято' AS metric FROM observation.queue_requests WHERE $__timeFilter(accepted_at) GROUP BY 1 UNION ALL SELECT $__timeGroupAlias(resolved_at,'5s',NULL),count(*)::double precision/5 AS value,status AS metric FROM observation.queue_requests WHERE $__timeFilter(resolved_at) AND status IN ('completed','cancelled','expired','rejected') GROUP BY 1,status ORDER BY 1,metric",
+            "refId": "A"
+          }
+        ],
+        "title": "Приём и окончательные исходы · заявок/с",
+        "type": "timeseries"
+      },
+      {
+        "datasource": {
+          "type": "grafana-postgresql-datasource",
+          "uid": "observation-postgres"
+        },
+        "description": "Время от accepted_at до первой попытки и до подтверждения конечного результата resolved_at. Перцентили разделены по конечному исходу; старые записи без меток не дают полной задержки. decided_at записана внутри транзакции до COMMIT.",
+        "fieldConfig": {
+          "defaults": {
+            "custom": {
+              "align": "auto",
+              "cellOptions": {
+                "type": "auto"
+              },
+              "inspect": false
+            },
+            "noValue": "Нет данных",
+            "unit": "short"
+          },
+          "overrides": []
+        },
+        "gridPos": {
+          "h": 8,
+          "w": 24,
+          "x": 0,
+          "y": 46
+        },
+        "id": 25,
+        "options": {
+          "cellHeight": "sm",
+          "footer": {
+            "show": false
+          },
+          "showHeader": true
+        },
+        "targets": [
+          {
+            "datasource": {
+              "type": "grafana-postgresql-datasource",
+              "uid": "observation-postgres"
+            },
+            "editorMode": "code",
+            "format": "table",
+            "rawQuery": true,
+            "rawSql": "SELECT status AS \"Исход\", count(*) AS \"Результатов\",\nround((percentile_cont(.5) WITHIN GROUP (ORDER BY extract(epoch FROM (resolved_at-accepted_at))*1000))::numeric,2) AS \"Приём → результат p50, мс\",\nround((percentile_cont(.95) WITHIN GROUP (ORDER BY extract(epoch FROM (resolved_at-accepted_at))*1000))::numeric,2) AS \"Приём → результат p95, мс\",\nround((percentile_cont(.95) WITHIN GROUP (ORDER BY extract(epoch FROM (first_attempt_at-accepted_at))*1000))::numeric,2) AS \"Приём → первая попытка p95, мс\",\nround((percentile_cont(.95) WITHIN GROUP (ORDER BY extract(epoch FROM (resolved_at-first_attempt_at))*1000))::numeric,2) AS \"Первая попытка → результат p95, мс\",\ncount(first_attempt_at) AS \"С меткой попытки\"\nFROM observation.queue_requests WHERE $__timeFilter(resolved_at) GROUP BY status ORDER BY status",
+            "refId": "A"
+          }
+        ],
+        "title": "Подтверждённые результаты за интервал · фактические метки",
+        "type": "table"
+      },
+      {
+        "datasource": {
+          "type": "grafana-postgresql-datasource",
+          "uid": "observation-postgres"
+        },
+        "description": "HTTP 503 не устанавливает первопричину. Для причин сверяйте код ошибки, реальные пробы и журнал. Полные исходные записи доступны в экспорте интервала.",
+        "fieldConfig": {
+          "defaults": {
+            "custom": {
+              "align": "auto",
+              "cellOptions": {
+                "type": "auto"
+              },
+              "inspect": false
+            },
+            "noValue": "Нет данных"
+          },
+          "overrides": []
+        },
+        "gridPos": {
+          "h": 8,
+          "w": 24,
+          "x": 0,
+          "y": 54
+        },
+        "id": 11,
+        "options": {
+          "cellHeight": "sm",
+          "footer": {
+            "show": false
+          },
+          "showHeader": true
+        },
+        "targets": [
+          {
+            "datasource": {
+              "type": "grafana-postgresql-datasource",
+              "uid": "observation-postgres"
+            },
+            "editorMode": "code",
+            "format": "table",
+            "rawQuery": true,
+            "rawSql": "SELECT started_at AS \"Время\", method AS \"Метод\", route AS \"Маршрут\", store_id AS \"Магазин\", status AS \"HTTP\", outcome AS \"Исход\", error_code AS \"Код ошибки\", round(duration_ms::numeric,2) AS \"Длительность, мс\", run_id AS \"Метка нагрузки\", observation_id AS \"ID наблюдения\"\nFROM observation.requests WHERE $__timeFilter(started_at) AND kind='request' ORDER BY started_at DESC LIMIT 200",
+            "refId": "A"
+          }
+        ],
+        "title": "Последние запросы покупателей · до 200 строк",
+        "type": "table"
+      },
+      {
+        "collapsed": false,
+        "description": "",
+        "gridPos": {
+          "h": 1,
+          "w": 24,
+          "x": 0,
+          "y": 62
+        },
+        "id": 12,
+        "panels": [],
+        "title": "Узлы · ресурсы и размещение данных",
+        "type": "row"
+      },
+      {
+        "datasource": {
+          "type": "grafana-postgresql-datasource",
+          "uid": "observation-postgres"
+        },
+        "description": "Docker stats CPU %. 100% соответствует одному полностью занятому CPU; это доля CPU контейнера, не всего Mac. Нет пробы Docker — нет значения.",
+        "fieldConfig": {
+          "defaults": {
+            "color": {
+              "mode": "palette-classic"
+            },
+            "custom": {
+              "axisLabel": "",
+              "axisPlacement": "auto",
+              "drawStyle": "line",
+              "fillOpacity": 6,
+              "hideFrom": {
+                "legend": false,
+                "tooltip": false,
+                "viz": false
+              },
+              "insertNulls": 15000,
+              "lineInterpolation": "linear",
+              "lineWidth": 2,
+              "pointSize": 4,
+              "scaleDistribution": {
+                "type": "linear"
+              },
+              "showPoints": "auto",
+              "spanNulls": false
+            },
+            "min": 0,
+            "noValue": "Нет данных",
+            "unit": "percent"
+          },
+          "overrides": []
+        },
+        "gridPos": {
+          "h": 8,
+          "w": 12,
+          "x": 0,
+          "y": 63
+        },
+        "id": 13,
+        "interval": "5s",
+        "options": {
+          "legend": {
+            "calcs": [],
+            "displayMode": "list",
+            "placement": "bottom",
+            "showLegend": true
+          },
+          "tooltip": {
+            "mode": "multi",
+            "sort": "desc"
+          }
+        },
+        "targets": [
+          {
+            "datasource": {
+              "type": "grafana-postgresql-datasource",
+              "uid": "observation-postgres"
+            },
+            "editorMode": "code",
+            "format": "time_series",
+            "rawQuery": true,
+            "rawSql": "SELECT $__timeGroupAlias(observed_at,'5s',NULL), avg(value) AS value, target AS metric\nFROM observation.samples\nWHERE $__timeFilter(observed_at) AND metric = 'cpu_percent'\nGROUP BY 1, target ORDER BY 1 ASC, target",
+            "refId": "A"
+          }
+        ],
+        "title": "CPU контейнеров",
+        "type": "timeseries"
+      },
+      {
+        "datasource": {
+          "type": "grafana-postgresql-datasource",
+          "uid": "observation-postgres"
+        },
+        "description": "Docker stats: приблизительный объём используемой памяти с исключённым файловым кэшем по правилам Docker CLI; исходная точность ограничена выводом Docker.",
+        "fieldConfig": {
+          "defaults": {
+            "color": {
+              "mode": "palette-classic"
+            },
+            "custom": {
+              "axisLabel": "",
+              "axisPlacement": "auto",
+              "drawStyle": "line",
+              "fillOpacity": 6,
+              "hideFrom": {
+                "legend": false,
+                "tooltip": false,
+                "viz": false
+              },
+              "insertNulls": 15000,
+              "lineInterpolation": "linear",
+              "lineWidth": 2,
+              "pointSize": 4,
+              "scaleDistribution": {
+                "type": "linear"
+              },
+              "showPoints": "auto",
+              "spanNulls": false
+            },
+            "min": 0,
+            "noValue": "Нет данных",
+            "unit": "bytes"
+          },
+          "overrides": []
+        },
+        "gridPos": {
+          "h": 8,
+          "w": 12,
+          "x": 12,
+          "y": 63
+        },
+        "id": 14,
+        "interval": "5s",
+        "options": {
+          "legend": {
+            "calcs": [],
+            "displayMode": "list",
+            "placement": "bottom",
+            "showLegend": true
+          },
+          "tooltip": {
+            "mode": "multi",
+            "sort": "desc"
+          }
+        },
+        "targets": [
+          {
+            "datasource": {
+              "type": "grafana-postgresql-datasource",
+              "uid": "observation-postgres"
+            },
+            "editorMode": "code",
+            "format": "time_series",
+            "rawQuery": true,
+            "rawSql": "SELECT $__timeGroupAlias(observed_at,'5s',NULL), avg(value) AS value, target AS metric\nFROM observation.samples\nWHERE $__timeFilter(observed_at) AND metric = 'memory_bytes'\nGROUP BY 1, target ORDER BY 1 ASC, target",
+            "refId": "A"
+          }
+        ],
+        "title": "Память контейнеров",
+        "type": "timeseries"
+      },
+      {
+        "datasource": {
+          "type": "grafana-postgresql-datasource",
+          "uid": "observation-postgres"
+        },
+        "description": "Число размещений шардов distributed-таблиц всех несистемных схем по узлам. Это размещения, не размер данных и не число уникальных шардов всего кластера. Недоступен координатор — NULL, не 0.",
+        "fieldConfig": {
+          "defaults": {
+            "color": {
+              "mode": "palette-classic"
+            },
+            "custom": {
+              "axisLabel": "",
+              "axisPlacement": "auto",
+              "drawStyle": "line",
+              "fillOpacity": 6,
+              "hideFrom": {
+                "legend": false,
+                "tooltip": false,
+                "viz": false
+              },
+              "insertNulls": 15000,
+              "lineInterpolation": "linear",
+              "lineWidth": 2,
+              "pointSize": 4,
+              "scaleDistribution": {
+                "type": "linear"
+              },
+              "showPoints": "auto",
+              "spanNulls": false
+            },
+            "decimals": 0,
+            "min": 0,
+            "noValue": "Нет данных",
+            "unit": "short"
+          },
+          "overrides": []
+        },
+        "gridPos": {
+          "h": 8,
+          "w": 12,
+          "x": 0,
+          "y": 71
+        },
+        "id": 15,
+        "interval": "5s",
+        "options": {
+          "legend": {
+            "calcs": [],
+            "displayMode": "list",
+            "placement": "bottom",
+            "showLegend": true
+          },
+          "tooltip": {
+            "mode": "multi",
+            "sort": "desc"
+          }
+        },
+        "targets": [
+          {
+            "datasource": {
+              "type": "grafana-postgresql-datasource",
+              "uid": "observation-postgres"
+            },
+            "editorMode": "code",
+            "format": "time_series",
+            "rawQuery": true,
+            "rawSql": "SELECT $__timeGroupAlias(observed_at,'5s',NULL), avg(value) AS value, target AS metric\nFROM observation.samples\nWHERE $__timeFilter(observed_at) AND metric = 'distributed_placements'\nGROUP BY 1, target ORDER BY 1 ASC, target",
+            "refId": "A"
+          }
+        ],
+        "title": "Размещения distributed-таблиц",
+        "type": "timeseries"
+      },
+      {
+        "datasource": {
+          "type": "grafana-postgresql-datasource",
+          "uid": "observation-postgres"
+        },
+        "description": "Reference-размещения всех несистемных схем считаются отдельно от distributed-шардов. Число копий не доказывает готовность узла к SQL.",
+        "fieldConfig": {
+          "defaults": {
+            "color": {
+              "mode": "palette-classic"
+            },
+            "custom": {
+              "axisLabel": "",
+              "axisPlacement": "auto",
+              "drawStyle": "line",
+              "fillOpacity": 6,
+              "hideFrom": {
+                "legend": false,
+                "tooltip": false,
+                "viz": false
+              },
+              "insertNulls": 15000,
+              "lineInterpolation": "linear",
+              "lineWidth": 2,
+              "pointSize": 4,
+              "scaleDistribution": {
+                "type": "linear"
+              },
+              "showPoints": "auto",
+              "spanNulls": false
+            },
+            "decimals": 0,
+            "min": 0,
+            "noValue": "Нет данных",
+            "unit": "short"
+          },
+          "overrides": []
+        },
+        "gridPos": {
+          "h": 8,
+          "w": 12,
+          "x": 12,
+          "y": 71
+        },
+        "id": 16,
+        "interval": "5s",
+        "options": {
+          "legend": {
+            "calcs": [],
+            "displayMode": "list",
+            "placement": "bottom",
+            "showLegend": true
+          },
+          "tooltip": {
+            "mode": "multi",
+            "sort": "desc"
+          }
+        },
+        "targets": [
+          {
+            "datasource": {
+              "type": "grafana-postgresql-datasource",
+              "uid": "observation-postgres"
+            },
+            "editorMode": "code",
+            "format": "time_series",
+            "rawQuery": true,
+            "rawSql": "SELECT $__timeGroupAlias(observed_at,'5s',NULL), avg(value) AS value, target AS metric\nFROM observation.samples\nWHERE $__timeFilter(observed_at) AND metric = 'reference_placements'\nGROUP BY 1, target ORDER BY 1 ASC, target",
+            "refId": "A"
+          }
+        ],
+        "title": "Копии reference-таблиц",
+        "type": "timeseries"
+      },
+      {
+        "datasource": {
+          "type": "grafana-postgresql-datasource",
+          "uid": "observation-postgres"
+        },
+        "description": "Измерено внутри приложения от входа ASGI до окончания или прерывания ответа /api/health. Сетевой путь не входит. При остановленном web здесь нет записей; результат независимой пробы смотрите на графике доступности.",
+        "fieldConfig": {
+          "defaults": {
+            "color": {
+              "mode": "palette-classic"
+            },
+            "custom": {
+              "axisLabel": "",
+              "axisPlacement": "auto",
+              "drawStyle": "line",
+              "fillOpacity": 6,
+              "hideFrom": {
+                "legend": false,
+                "tooltip": false,
+                "viz": false
+              },
+              "insertNulls": 15000,
+              "lineInterpolation": "linear",
+              "lineWidth": 2,
+              "pointSize": 4,
+              "scaleDistribution": {
+                "type": "linear"
+              },
+              "showPoints": "auto",
+              "spanNulls": false
+            },
+            "noValue": "Нет данных",
+            "unit": "ms"
+          },
+          "overrides": []
+        },
+        "gridPos": {
+          "h": 8,
+          "w": 12,
+          "x": 0,
+          "y": 79
+        },
+        "id": 17,
+        "interval": "5s",
+        "options": {
+          "legend": {
+            "calcs": [],
+            "displayMode": "list",
+            "placement": "bottom",
+            "showLegend": true
+          },
+          "tooltip": {
+            "mode": "multi",
+            "sort": "desc"
+          }
+        },
+        "targets": [
+          {
+            "datasource": {
+              "type": "grafana-postgresql-datasource",
+              "uid": "observation-postgres"
+            },
+            "editorMode": "code",
+            "format": "time_series",
+            "rawQuery": true,
+            "rawSql": "SELECT $__timeGroupAlias(started_at,'5s',NULL), avg(duration_ms) AS value, outcome AS metric\nFROM observation.requests WHERE $__timeFilter(started_at) AND kind='probe'\nGROUP BY 1, outcome ORDER BY 1 ASC, metric",
+            "refId": "A"
+          }
+        ],
+        "title": "Задержка обработки /api/health",
+        "type": "timeseries"
+      },
+      {
+        "datasource": {
+          "type": "grafana-postgresql-datasource",
+          "uid": "observation-postgres"
+        },
+        "description": "Это последние фактические измерения в выбранном интервале. Старое значение не означает, что оно актуально сейчас; проверяйте время строки.",
+        "fieldConfig": {
+          "defaults": {
+            "custom": {
+              "align": "auto",
+              "cellOptions": {
+                "type": "auto"
+              },
+              "inspect": false
+            },
+            "noValue": "Нет данных"
+          },
+          "overrides": []
+        },
+        "gridPos": {
+          "h": 8,
+          "w": 12,
+          "x": 12,
+          "y": 79
+        },
+        "id": 18,
+        "options": {
+          "cellHeight": "sm",
+          "footer": {
+            "show": false
+          },
+          "showHeader": true
+        },
+        "targets": [
+          {
+            "datasource": {
+              "type": "grafana-postgresql-datasource",
+              "uid": "observation-postgres"
+            },
+            "editorMode": "code",
+            "format": "table",
+            "rawQuery": true,
+            "rawSql": "SELECT DISTINCT ON (target, metric) target AS \"Цель\", metric AS \"Показатель\", observed_at AS \"Время\", value AS \"Значение\", unit AS \"Единица\", status AS \"Статус\"\nFROM observation.samples WHERE $__timeFilter(observed_at) ORDER BY target, metric, observed_at DESC",
+            "refId": "A"
+          }
+        ],
+        "title": "Последняя проба в выбранном интервале",
+        "type": "table"
+      },
+      {
+        "collapsed": false,
+        "description": "",
+        "gridPos": {
+          "h": 1,
+          "w": 24,
+          "x": 0,
+          "y": 87
+        },
+        "id": 19,
+        "panels": [],
+        "title": "События · только зарегистрированные действия",
+        "type": "row"
+      },
+      {
+        "datasource": {
+          "type": "grafana-postgresql-datasource",
+          "uid": "observation-postgres"
+        },
+        "description": "Те же события нанесены на графики. Ручная отметка остаётся утверждением пользователя; автоматическое событие опирается на реальную запись. Сама временная близость не доказывает причинность.",
+        "fieldConfig": {
+          "defaults": {
+            "custom": {
+              "align": "auto",
+              "cellOptions": {
+                "type": "auto"
+              },
+              "inspect": false
+            },
+            "noValue": "Нет данных"
+          },
+          "overrides": []
+        },
+        "gridPos": {
+          "h": 8,
+          "w": 24,
+          "x": 0,
+          "y": 88
+        },
+        "id": 20,
+        "options": {
+          "cellHeight": "sm",
+          "footer": {
+            "show": false
+          },
+          "showHeader": true
+        },
+        "targets": [
+          {
+            "datasource": {
+              "type": "grafana-postgresql-datasource",
+              "uid": "observation-postgres"
+            },
+            "editorMode": "code",
+            "format": "table",
+            "rawQuery": true,
+            "rawSql": "SELECT occurred_at AS \"Время\", source AS \"Источник\", event_type AS \"Тип\", message AS \"Событие\", metadata->>'action' AS \"Действие\", coalesce(metadata->>'target',metadata->>'worker') AS \"Узел\", metadata->>'status' AS \"Статус\", operation_id AS \"ID операции\", event_id AS \"ID события\"\nFROM observation.events WHERE $__timeFilter(occurred_at) ORDER BY occurred_at DESC LIMIT 300",
+            "refId": "A"
+          }
+        ],
+        "title": "Журнал событий · до 300 строк",
+        "type": "table"
+      }
+    ],
+    "refresh": "30s",
+    "schemaVersion": 39,
+    "tags": [
+      "coursework",
+      "citus",
+      "observation"
+    ],
+    "templating": {
+      "list": []
+    },
+    "time": {
+      "from": "now-15m",
+      "to": "now"
+    },
+    "timepicker": {
+      "refresh_intervals": [
+        "5s",
+        "10s",
+        "30s",
+        "1m"
+      ],
+      "time_options": [
+        "5m",
+        "15m",
+        "1h",
+        "6h",
+        "24h"
+      ]
+    },
+    "timezone": "browser",
+    "title": "Citus · история наблюдений",
+    "uid": "citus-observation",
+    "version": 2
+  },
+  "status": 200
+}

@@ -1,0 +1,48 @@
+name: coursework-citus-benchmark
+x-node: &node
+  image: citusdata/citus:alpine@sha256:410947f51244ba74cb936c32653d3f6d94ac8c7dd0992a96de99c7298cf7d908
+  platform: linux/arm64
+  cpus: 1.0
+  mem_limit: 512m
+  shm_size: 128m
+  environment:
+    POSTGRES_DB: citus_benchmark
+    POSTGRES_USER: postgres
+    POSTGRES_PASSWORD: ${BENCH_PASSWORD:?Run bench.py up first}
+    PGPASSWORD: ${BENCH_PASSWORD:?Run bench.py up first}
+    POSTGRES_HOST_AUTH_METHOD: scram-sha-256
+    POSTGRES_INITDB_ARGS: --auth-host=scram-sha-256
+    TZ: UTC
+  command: [postgres, -c, shared_preload_libraries=citus, -c, shared_buffers=64MB, -c, max_connections=100, -c, work_mem=4MB, -c, max_wal_size=256MB, -c, citus.node_conninfo=sslmode=disable]
+  healthcheck:
+    test: [CMD-SHELL, 'pg_isready -h 127.0.0.1 -U postgres -d citus_benchmark']
+    interval: 2s
+    timeout: 5s
+    retries: 40
+  networks: [benchmark]
+services:
+  bench-coordinator:
+    <<: *node
+    ports: ['127.0.0.1:57432:5432']
+    volumes: [bench-coordinator-data:/var/lib/postgresql, './empty-init:/docker-entrypoint-initdb.d:ro']
+  bench-worker-1:
+    <<: *node
+    volumes: [bench-worker-1-data:/var/lib/postgresql, './empty-init:/docker-entrypoint-initdb.d:ro']
+  bench-worker-2:
+    <<: *node
+    volumes: [bench-worker-2-data:/var/lib/postgresql, './empty-init:/docker-entrypoint-initdb.d:ro']
+  bench-postgres:
+    <<: *node
+    cpus: 3.0
+    mem_limit: 1536m
+    shm_size: 384m
+    command: [postgres, -c, 'shared_preload_libraries=', -c, shared_buffers=192MB, -c, max_connections=100, -c, work_mem=4MB, -c, max_wal_size=768MB]
+    ports: ['127.0.0.1:57433:5432']
+    volumes: [bench-postgres-data:/var/lib/postgresql, './empty-init:/docker-entrypoint-initdb.d:ro']
+networks:
+  benchmark: {}
+volumes:
+  bench-coordinator-data: {}
+  bench-worker-1-data: {}
+  bench-worker-2-data: {}
+  bench-postgres-data: {}

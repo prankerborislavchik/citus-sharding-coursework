@@ -1,0 +1,9 @@
+PASS functional stage completed
+PASS isolated coordinator
+Traceback (most recent call last):
+  File "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-shop/audit_integrated.py", line 52, in <module>
+    outcomes={str(r['request_id']):r for r in c.execute('SELECT * FROM shop.request_outcomes').fetchall()}
+                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-shop/.venv/lib/python3.12/site-packages/psycopg/connection.py", line 304, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.QueryCanceled: canceling statement due to statement timeout

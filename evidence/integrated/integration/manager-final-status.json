@@ -1,0 +1,294 @@
+{
+  "earlier_health_probe": {
+    "status": 503,
+    "recorded_in": "observer state/shop.log after manager handoff; initial read command raised before recording full sample"
+  },
+  "final_checks": [
+    {
+      "url": "http://127.0.0.1:8080/api/health",
+      "at": "2026-10-23T12:27:03.041674+00:00",
+      "status": 200,
+      "body": {
+        "status": "ok",
+        "scope": "coordinator"
+      }
+    },
+    {
+      "url": "http://127.0.0.1:8080/api/stores/1/orders/e50356ef-e16e-46d7-87da-a92e44ca9815",
+      "at": "2026-10-23T12:27:03.216273+00:00",
+      "status": 200,
+      "body": {
+        "store_id": 1,
+        "order_id": "e50356ef-e16e-46d7-87da-a92e44ca9815",
+        "customer_id": 1,
+        "customer_name": "Покупатель 01 · магазин 01",
+        "status": "new",
+        "created_at": "2026-10-23T12:16:15.084831+00:00",
+        "items": [
+          {
+            "line_no": 1,
+            "product_id": 1,
+            "title": "Essence Mascara Lash Princess",
+            "quantity": 1,
+            "unit_price": "9.99",
+            "line_total": "9.99"
+          }
+        ],
+        "total": "9.99"
+      }
+    },
+    {
+      "url": "http://127.0.0.1:8018/api/status",
+      "at": "2026-10-23T12:27:03.319819+00:00",
+      "status": 200,
+      "body": {
+        "last_observed_at": "2026-10-23T12:26:59.342517+00:00",
+        "counts": {
+          "requests": 1307,
+          "samples": 7953,
+          "events": 270,
+          "queue_requests": 23
+        },
+        "latest": [
+          {
+            "target": "coordinator",
+            "metric": "cpu_percent",
+            "value": 13.63,
+            "unit": "percent",
+            "status": "ok",
+            "observed_at": "2026-10-23T12:26:59.299448+00:00"
+          },
+          {
+            "target": "coordinator",
+            "metric": "distributed_placements",
+            "value": 0.0,
+            "unit": "placements",
+            "status": "ok",
+            "observed_at": "2026-10-23T12:26:59.299517+00:00"
+          },
+          {
+            "target": "coordinator",
+            "metric": "memory_bytes",
+            "value": 50509906.0,
+            "unit": "bytes",
+            "status": "ok",
+            "observed_at": "2026-10-23T12:26:59.299469+00:00"
+          },
+          {
+            "target": "coordinator",
+            "metric": "reference_placements",
+            "value": 2.0,
+            "unit": "placements",
+            "status": "ok",
+            "observed_at": "2026-10-23T12:26:59.299523+00:00"
+          },
+          {
+            "target": "coordinator",
+            "metric": "sql_up",
+            "value": 1.0,
+            "unit": "bool",
+            "status": "ok",
+            "observed_at": "2026-10-23T12:26:55.800784+00:00"
+          },
+          {
+            "target": "node-control",
+            "metric": "source_up",
+            "value": 1.0,
+            "unit": "bool",
+            "status": "ok",
+            "observed_at": "2026-10-23T12:26:56.357781+00:00"
+          },
+          {
+            "target": "observer",
+            "metric": "collector_up",
+            "value": 1.0,
+            "unit": "bool",
+            "status": "ok",
+            "observed_at": "2026-10-23T12:26:59.342517+00:00"
+          },
+          {
+            "target": "observer",
+            "metric": "ingest_pending_bytes",
+            "value": 0.0,
+            "unit": "bytes",
+            "status": "ok",
+            "observed_at": "2026-10-23T12:26:59.342514+00:00"
+          },
+          {
+            "target": "observer",
+            "metric": "ingest_up",
+            "value": 1.0,
+            "unit": "bool",
+            "status": "ok",
+            "observed_at": "2026-10-23T12:26:59.342498+00:00"
+          },
+          {
+            "target": "queue",
+            "metric": "oldest_pending_seconds",
+            "value": null,
+            "unit": "seconds",
+            "status": "unknown",
+            "observed_at": "2026-10-23T12:26:56.357828+00:00"
+          },
+          {
+            "target": "queue",
+            "metric": "pending",
+            "value": 0.0,
+            "unit": "requests",
+            "status": "ok",
+            "observed_at": "2026-10-23T12:26:56.357824+00:00"
+          },
+          {
+            "target": "queue",
+            "metric": "source_up",
+            "value": 1.0,
+            "unit": "bool",
+            "status": "ok",
+            "observed_at": "2026-10-23T12:26:56.357763+00:00"
+          },
+          {
+            "target": "shop",
+            "metric": "http_up",
+            "value": 1.0,
+            "unit": "bool",
+            "status": "ok",
+            "observed_at": "2026-10-23T12:26:55.755018+00:00"
+          },
+          {
+            "target": "worker-1",
+            "metric": "cpu_percent",
+            "value": null,
+            "unit": "percent",
+            "status": "unknown",
+            "observed_at": "2026-10-23T12:26:59.299528+00:00"
+          },
+          {
+            "target": "worker-1",
+            "metric": "distributed_placements",
+            "value": null,
+            "unit": "placements",
+            "status": "unknown",
+            "observed_at": "2026-10-23T12:26:59.299536+00:00"
+          },
+          {
+            "target": "worker-1",
+            "metric": "memory_bytes",
+            "value": null,
+            "unit": "bytes",
+            "status": "unknown",
+            "observed_at": "2026-10-23T12:26:59.299530+00:00"
+          },
+          {
+            "target": "worker-1",
+            "metric": "reference_placements",
+            "value": null,
+            "unit": "placements",
+            "status": "unknown",
+            "observed_at": "2026-10-23T12:26:59.299538+00:00"
+          },
+          {
+            "target": "worker-1",
+            "metric": "sql_up",
+            "value": 0.0,
+            "unit": "bool",
+            "status": "failed",
+            "observed_at": "2026-10-23T12:26:56.569334+00:00"
+          },
+          {
+            "target": "worker-2",
+            "metric": "cpu_percent",
+            "value": 0.44,
+            "unit": "percent",
+            "status": "ok",
+            "observed_at": "2026-10-23T12:26:59.299564+00:00"
+          },
+          {
+            "target": "worker-2",
+            "metric": "distributed_placements",
+            "value": 64.0,
+            "unit": "placements",
+            "status": "ok",
+            "observed_at": "2026-10-23T12:26:59.299572+00:00"
+          },
+          {
+            "target": "worker-2",
+            "metric": "memory_bytes",
+            "value": 47720694.0,
+            "unit": "bytes",
+            "status": "ok",
+            "observed_at": "2026-10-23T12:26:59.299567+00:00"
+          },
+          {
+            "target": "worker-2",
+            "metric": "reference_placements",
+            "value": 2.0,
+            "unit": "placements",
+            "status": "ok",
+            "observed_at": "2026-10-23T12:26:59.299576+00:00"
+          },
+          {
+            "target": "worker-2",
+            "metric": "sql_up",
+            "value": 1.0,
+            "unit": "bool",
+            "status": "ok",
+            "observed_at": "2026-10-23T12:26:56.825467+00:00"
+          },
+          {
+            "target": "worker-3",
+            "metric": "cpu_percent",
+            "value": 0.26,
+            "unit": "percent",
+            "status": "ok",
+            "observed_at": "2026-10-23T12:26:59.299614+00:00"
+          },
+          {
+            "target": "worker-3",
+            "metric": "distributed_placements",
+            "value": 64.0,
+            "unit": "placements",
+            "status": "ok",
+            "observed_at": "2026-10-23T12:26:59.299625+00:00"
+          },
+          {
+            "target": "worker-3",
+            "metric": "memory_bytes",
+            "value": 56455332.0,
+            "unit": "bytes",
+            "status": "ok",
+            "observed_at": "2026-10-23T12:26:59.299618+00:00"
+          },
+          {
+            "target": "worker-3",
+            "metric": "reference_placements",
+            "value": 2.0,
+            "unit": "placements",
+            "status": "ok",
+            "observed_at": "2026-10-23T12:26:59.299653+00:00"
+          },
+          {
+            "target": "worker-3",
+            "metric": "sql_up",
+            "value": 1.0,
+            "unit": "bool",
+            "status": "ok",
+            "observed_at": "2026-10-23T12:26:57.027471+00:00"
+          }
+        ],
+        "queue_available": true,
+        "grafana_url": "http://127.0.0.1:3008",
+        "shop_url": "http://127.0.0.1:8080"
+      }
+    },
+    {
+      "url": "http://127.0.0.1:3008/api/health",
+      "at": "2026-10-23T12:27:03.409605+00:00",
+      "status": 200,
+      "body": {
+        "database": "ok",
+        "version": "13.2.4",
+        "commit": "0e79aef9d91abf3bdadae9af15763029072fb45b"
+      }
+    }
+  ]
+}

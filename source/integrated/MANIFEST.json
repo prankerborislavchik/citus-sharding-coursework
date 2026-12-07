@@ -1,0 +1,365 @@
+{
+  "source_commit": "0315636b2abed5bfaace3ae7fe07825924e0c663",
+  "files": {
+    "citus-integrated/.gitignore": {
+      "sha256": "e87408174f9fa92327f537a73598bee451b71fe5f3b949a1bdba8a6a55710e9c",
+      "bytes": 28
+    },
+    "citus-integrated/README.md": {
+      "sha256": "ae0ebef43106e9317d7166698c0f4993af17c1d7d88b6969bd5420fa93b48b87",
+      "bytes": 7967
+    },
+    "citus-integrated/VERIFICATION.md": {
+      "sha256": "29b6f1acda4748a502b4466fbb86778f7a90cd3d4b25f3d410921648ae1d9753",
+      "bytes": 10888
+    },
+    "citus-integrated/compose.yaml": {
+      "sha256": "4e4da113fd35cc0778ae6ec1ea8c5545170f17d27d556f0941412c8d72ea89de",
+      "bytes": 1962
+    },
+    "citus-integrated/lab.py": {
+      "sha256": "c2d93aab874341764540281af24b5e6af1643eb433611367d017d9ee23dafd6c",
+      "bytes": 7551
+    },
+    "citus-observability/.gitignore": {
+      "sha256": "66e50b54c9c881a00a1eb5c58afcd7b358aa313ca48e64b2bd3fa973246aa3fa",
+      "bytes": 64
+    },
+    "citus-observability/README.md": {
+      "sha256": "5ca3d5394b54ce13728b51add220e69ac9091a21a00e03b1c6ae6ea7aa3abbbf",
+      "bytes": 12007
+    },
+    "citus-observability/VERIFICATION.md": {
+      "sha256": "64ae777d358ba292dc2a821e7aa262d238dd1ddcac7dc6d0566b5ded6f7b0f27",
+      "bytes": 8417
+    },
+    "citus-observability/compose.yaml": {
+      "sha256": "56fdf8641ddec9fbd686cb538ec428183403a5eeccb416a106f9622118bfdf92",
+      "bytes": 1482
+    },
+    "citus-observability/grafana/dashboards/citus-observation.json": {
+      "sha256": "e48ec83d722b14de61c0f3188215ba8dfa32fa117c5688dace89a6ca9f5a34ae",
+      "bytes": 44887
+    },
+    "citus-observability/grafana/provisioning/dashboards/observation.yaml": {
+      "sha256": "35b87cb7a87611dd3d1e74c93fa57ef75e71cc7e262e159b4d392dc30dc5cfe4",
+      "bytes": 250
+    },
+    "citus-observability/grafana/provisioning/datasources/observation.yaml": {
+      "sha256": "3513f0f3b4f171be38a86a33aeaaa8da1e23ea8618b48a6685e7299f8ad5555c",
+      "bytes": 500
+    },
+    "citus-observability/manage.py": {
+      "sha256": "419659c60c1fe89d9360183726fec806cdfec004d36eb908bbd54d4b656e73ad",
+      "bytes": 17227
+    },
+    "citus-observability/metric-definitions.md": {
+      "sha256": "a33524aca90f9c95b42e6e5f1ff05764984b6e4015e12eafcfda313ea843d7c6",
+      "bytes": 16315
+    },
+    "citus-observability/mypy.ini": {
+      "sha256": "98319391602bc9bffd72639a6224578464115d4e1f7559dbb8619fdea31ffd93",
+      "bytes": 82
+    },
+    "citus-observability/observer/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "citus-observability/observer/api.py": {
+      "sha256": "4bf005f6a7c909a9c66eff4c8c181ce034709f40b3c24cb783cd9c9da3c3da3c",
+      "bytes": 4189
+    },
+    "citus-observability/observer/collector.py": {
+      "sha256": "8a177d6755c40a1520de97f4f95c19b2ef6464971aafa5e80fc58ba5cdd27fc4",
+      "bytes": 15001
+    },
+    "citus-observability/observer/config.py": {
+      "sha256": "aa805c846bfc538f1b379c96373d06ccf273cc7252cb056fdb2ca3eede49d667",
+      "bytes": 1862
+    },
+    "citus-observability/observer/domain.py": {
+      "sha256": "5b2e2243f43932124ddcea09c031daabe3b7462306baf933d12c85e745a1f10f",
+      "bytes": 4524
+    },
+    "citus-observability/observer/ingest.py": {
+      "sha256": "b68a69050b7a215567207d5202a7d42f703d8607217a16dfa6a1569c174bbb70",
+      "bytes": 6627
+    },
+    "citus-observability/observer/schema.sql": {
+      "sha256": "60bcb989584537de1e8ac0329c3dbe09b882f31d7910bd0013fa7eaaa64d162f",
+      "bytes": 2380
+    },
+    "citus-observability/observer/store.py": {
+      "sha256": "6b827ba2c177a9f53dfe8f56e945aa21e76c726d24e18964eea1b0f7997349b7",
+      "bytes": 7836
+    },
+    "citus-observability/requirements-dev.txt": {
+      "sha256": "af9d27928527943ce76fd90fc17728150d4d209acf1d7275c6c29798601d9d27",
+      "bytes": 32
+    },
+    "citus-observability/requirements.txt": {
+      "sha256": "904b2153f333c1d278844a5bf425b71a81e652348b56441c514b77906f5f8bce",
+      "bytes": 34
+    },
+    "citus-observability/static/app.js": {
+      "sha256": "9bc34422d0a11c9e9fc01a3cd1b5a84b83ac417f92a161e01db436f4920e6cc1",
+      "bytes": 9977
+    },
+    "citus-observability/static/index.html": {
+      "sha256": "3596d41c0b2bb76de4991537b557519d800fc0abd9d41e29f3aa1854e9973701",
+      "bytes": 5862
+    },
+    "citus-observability/static/styles.css": {
+      "sha256": "73d900fb9de092cd2e7d868b8c437f3256456c49ba39b8d62019b9e54d88f90e",
+      "bytes": 4278
+    },
+    "citus-observability/tests/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "citus-observability/tests/test_api.py": {
+      "sha256": "e8d02c16e82b7562c003794c0879c2e6fefabb78f7f48c3797421c86b5d541e5",
+      "bytes": 7483
+    },
+    "citus-observability/tests/test_collector.py": {
+      "sha256": "1f2ec9473eeea59b2786af1823a7a77b2c64f0940ceda69eb4b30703197c523a",
+      "bytes": 6391
+    },
+    "citus-observability/tests/test_domain.py": {
+      "sha256": "3304e9a38e89988be7cc4f02ecffede5d6030a73ff9b3d56224eb34559150b67",
+      "bytes": 7286
+    },
+    "citus-observability/tests/test_ingest_isolation.py": {
+      "sha256": "7f532d58599c66f3ea58a33593562c7eaa344af314723570d6378e53aadaf185",
+      "bytes": 4979
+    },
+    "citus-observability/tests/test_manager.py": {
+      "sha256": "4ea02737572c77cd384c0e26f69fd08937c2feddc7e1367a711fb8e42ecc1ed5",
+      "bytes": 857
+    },
+    "citus-observability/workload.py": {
+      "sha256": "740d32e443c885634e6cfd9db6c53977ec172e1b765e591ea4a4232bb10ac460",
+      "bytes": 2909
+    },
+    "citus-shop/.gitignore": {
+      "sha256": "37226e7eb106ba91ab367094225bbd5def9d63c6481e64ca741c4cc1d905f8e6",
+      "bytes": 54
+    },
+    "citus-shop/FAILURE.md": {
+      "sha256": "47f5a8e830bf8be64a60da40455be08c81aebd1f096a02debe45c9e561fa5e12",
+      "bytes": 12090
+    },
+    "citus-shop/README.md": {
+      "sha256": "9ab8d21eaaec47c88bf7afbf65bfd72d54020cc12c4f7686172d5b3e1e81e71d",
+      "bytes": 2394
+    },
+    "citus-shop/UI-CHECKS.md": {
+      "sha256": "f056e7177af04f29f3e99839f567ad664ffa7460d5e488d0731c7f269b42b875",
+      "bytes": 2504
+    },
+    "citus-shop/audit_integrated.py": {
+      "sha256": "d871828ff4b1fc7a05531e4ac33bdec3ce3fb233c55aaec295c79c91d51b8b19",
+      "bytes": 11869
+    },
+    "citus-shop/continue_integrated.py": {
+      "sha256": "2926d2bdb2af73ae75f54b61cbedde079eedc52037e35893046331304b9ff5c9",
+      "bytes": 8193
+    },
+    "citus-shop/data/LICENSE-DummyJSON.txt": {
+      "sha256": "a154b5c7abadcb881866862014e8e4f27996640bdb32a9c0c37e3eec5d1ada6b",
+      "bytes": 1080
+    },
+    "citus-shop/data/README.md": {
+      "sha256": "d10e704bec7fec7d05b19068dd811a82ca832cc4e075d00df421348cca6b5599",
+      "bytes": 2404
+    },
+    "citus-shop/data/catalog.json": {
+      "sha256": "69d81887975f88e0c9d11598f358a1cccc805ac63450283a94ad201fdac16b1c",
+      "bytes": 56373
+    },
+    "citus-shop/data/provenance.json": {
+      "sha256": "8e40d0ac5f2b7df68ab17a097c287592d48199099151a309d4eef57b4b84757c",
+      "bytes": 946
+    },
+    "citus-shop/docs/order-queue.md": {
+      "sha256": "8840ed28002f38c110c6e3491973978a4b9e82502d8587ef410cc4760fcd10c8",
+      "bytes": 7585
+    },
+    "citus-shop/docs/ui-checks.md": {
+      "sha256": "ba2efcaa220c8521e355fbf0d56cedaae8d8b71b430e893e0d594ca242ca68a2",
+      "bytes": 2319
+    },
+    "citus-shop/final_integrated_ledger.py": {
+      "sha256": "ad1ca8a7be6d5f4352c42cd9f8ccac19264da6922b603c30aef8d300b69bc72a",
+      "bytes": 6260
+    },
+    "citus-shop/manage.py": {
+      "sha256": "7ef44606cda2825e2050965bebff04784a453e1b6a7f4de5eb5c69b87a1c938e",
+      "bytes": 2630
+    },
+    "citus-shop/requirements-dev.txt": {
+      "sha256": "af9d27928527943ce76fd90fc17728150d4d209acf1d7275c6c29798601d9d27",
+      "bytes": 32
+    },
+    "citus-shop/requirements.txt": {
+      "sha256": "8faf776d7194c13132a2967ac3d83542191ae766c4a35cae13aa9c19d11dd175",
+      "bytes": 347
+    },
+    "citus-shop/shop/OBSERVATION.md": {
+      "sha256": "adb90b89648e2d848002f7beecc0fba0920bb34152610027bba14574baaf45ca",
+      "bytes": 5610
+    },
+    "citus-shop/shop/__init__.py": {
+      "sha256": "d88c29208b6023c6495f84f245b74d7782d4c72847c25aa3db309cd3327578ba",
+      "bytes": 62
+    },
+    "citus-shop/shop/api.py": {
+      "sha256": "80c13b2dd203928d272f25b639e7ccfb4900cfbd8c0d6c74dad16443d510667a",
+      "bytes": 8447
+    },
+    "citus-shop/shop/cluster.py": {
+      "sha256": "6bf40551ee216e64efd2fc4de9f4c6b9bfeb92d9efb4d679cdced965790043f2",
+      "bytes": 14140
+    },
+    "citus-shop/shop/cluster_api.py": {
+      "sha256": "640fdedfacdbe99cb0ca22e922f936d2e7e2da0f0a39b1d90b1caa85010a4a78",
+      "bytes": 742
+    },
+    "citus-shop/shop/control_guard.py": {
+      "sha256": "e3d828c4a3bfc36dc2942be4dff462f83ca9c8110d2f2119c5702e72d76b7ab1",
+      "bytes": 798
+    },
+    "citus-shop/shop/db.py": {
+      "sha256": "e7a0ada47d7aacb7b78a67786ef70648583b51dce7f7dfde5d0ddb637ddf4d01",
+      "bytes": 1626
+    },
+    "citus-shop/shop/failure_verification.py": {
+      "sha256": "b1417d7f37218479126f0d19d7f11ff76afe74773b9881e595d4a741edabcfc8",
+      "bytes": 28149
+    },
+    "citus-shop/shop/migration.py": {
+      "sha256": "144cd3005ee2e8a4417fa2672958a326964f6c675ac157d7ee7f7f7457c428b5",
+      "bytes": 15932
+    },
+    "citus-shop/shop/observation.py": {
+      "sha256": "2c08b4cc1592d82737fc21d69147d7ff87e2688c69558bc245cbc79c767e97cd",
+      "bytes": 8833
+    },
+    "citus-shop/shop/order_queue.py": {
+      "sha256": "ff5acf009892569caaf0db41909528a5a097b5bcc91e202bfc17e5dc1a2710a1",
+      "bytes": 17570
+    },
+    "citus-shop/shop/queue_api.py": {
+      "sha256": "7a6e4865c06f03badf7e159cf2e2a38c1baa8c5e88141e466757e6942aae2473",
+      "bytes": 2181
+    },
+    "citus-shop/shop/runtime.py": {
+      "sha256": "558fbb89334f96ff8c0384a1bd76524e033b6c02625cf85dde0b4a5c943dc1b1",
+      "bytes": 1434
+    },
+    "citus-shop/shop/service.py": {
+      "sha256": "4fbc4d925334ea8cd164f300449b3147dc33e9ebc3363848c06981bbb8af9225",
+      "bytes": 8989
+    },
+    "citus-shop/shop/verification.py": {
+      "sha256": "f5ceb81516056a2ffdc64964063117194e44dbd28e477ed00bfc23aeffc7f5eb",
+      "bytes": 2047
+    },
+    "citus-shop/shop/worker_control.py": {
+      "sha256": "48f3386e6fc4a1b55837e7ea06dbb6777fb0abeb4d783608eb5028af89743a98",
+      "bytes": 9311
+    },
+    "citus-shop/sql/foreign_keys.sql": {
+      "sha256": "43eb30e82e3cc60c5d9dd13c665ab5803477416296464d14cab24fb2e0244f16",
+      "bytes": 1108
+    },
+    "citus-shop/sql/schema.sql": {
+      "sha256": "851f0f4bec7a8e870ba1b4fcef8eec342221d944def1ff62ca1ffcbc2743c60f",
+      "bytes": 1946
+    },
+    "citus-shop/sql/showcase.sql": {
+      "sha256": "4312816523ecc96cae7f5d50161d02daed906917bbbfde69bcc4681bd6ab7ca6",
+      "bytes": 2948
+    },
+    "citus-shop/static/app.js": {
+      "sha256": "9898bb5a3db3be73259b518312b641e327cc4ad74b318eb11cbb790359d58987",
+      "bytes": 34034
+    },
+    "citus-shop/static/cluster.js": {
+      "sha256": "41b8c03627b8c891defec75f31d4789e3185a822d31429939213ced217fd975a",
+      "bytes": 13964
+    },
+    "citus-shop/static/index.html": {
+      "sha256": "d8e92265c3c0cb4a80e41ea6c462be54600b53abd7a55ff1f23c56e6a606e649",
+      "bytes": 10635
+    },
+    "citus-shop/static/queue.js": {
+      "sha256": "f109b002c0eb1326f79e54e612af6e253f6f50b8614f06747dcaccd2f065dd59",
+      "bytes": 17244
+    },
+    "citus-shop/static/style.css": {
+      "sha256": "a71f4ac7f097b4287a1d768359416f679b76bf8a8a9a5b29c327f84c837f4f23",
+      "bytes": 25631
+    },
+    "citus-shop/tests/__init__.py": {
+      "sha256": "fe1f7d4473d67a621e5c3fdd22ea4aedf39b30d32a2ce9c3e2cc9a7da4fa27bd",
+      "bytes": 63
+    },
+    "citus-shop/tests/receipt-state.test.cjs": {
+      "sha256": "b148f6e7e7697244c33d9f0e2f50520926a5860f75216f33d49864f3aab0b7b6",
+      "bytes": 4906
+    },
+    "citus-shop/tests/run_order_queue_checks.py": {
+      "sha256": "aec0c0bd26022e011885b2909aec95e9f2ff84c2fdea3b86d600922d43bf70bd",
+      "bytes": 3191
+    },
+    "citus-shop/tests/test_browser_ui.cjs": {
+      "sha256": "9cb41ac98fc066b438d0a466bbaecaf7af614c55435d1927deed93c6ee7afc54",
+      "bytes": 12740
+    },
+    "citus-shop/tests/test_failure_api.py": {
+      "sha256": "5256cf6584f00cec9da289e69d7c12f97441b261592a0613e3a26f321ae9f7ff",
+      "bytes": 1052
+    },
+    "citus-shop/tests/test_failure_verification.py": {
+      "sha256": "1b393ec66210c09fc414985c3c8744220e2b53d449204a502d54889d35032880",
+      "bytes": 5073
+    },
+    "citus-shop/tests/test_integration.py": {
+      "sha256": "c8fbe62aca96eaaf237fc7b1098cb22069869bca72f72fca765a429cae3a2da0",
+      "bytes": 16263
+    },
+    "citus-shop/tests/test_observation.py": {
+      "sha256": "c702035e72b230f24c2b6720ce6b656cc0d60e4e5afcb09ed8df84bb0f2a6eae",
+      "bytes": 10225
+    },
+    "citus-shop/tests/test_order_queue.py": {
+      "sha256": "3080f70e100369b087b53526ac4353db201a644ed06b02ab54d2afa81ca027bb",
+      "bytes": 18264
+    },
+    "citus-shop/tests/test_worker_control.py": {
+      "sha256": "c8c8affcad63f2e0f37eb7f1d7012f4e91ee3858deed72488558b3267fae4c4a",
+      "bytes": 7507
+    },
+    "citus-shop/tests/ui-harness.cjs": {
+      "sha256": "cf4a7b6cceb10c8514d9fb509e65eac74dd695908400bda994ce7679f129793d",
+      "bytes": 2711
+    },
+    "citus-shop/tests/ui-state.test.cjs": {
+      "sha256": "02b5c74dd5027b252cebe0f670c792847277c75b5b820314b5c6dd13edc24ecc",
+      "bytes": 5676
+    },
+    "citus-shop/verify_integrated.py": {
+      "sha256": "c5792ff1f84f520855c6c7168a076478c3770596eece4add4e90bad372a811fe",
+      "bytes": 14543
+    },
+    "citus-shop/verify_operations.py": {
+      "sha256": "29b0bc7dacb8ee9a36f3a591dae30cecfbe8ce0c3214be3de1ceca51cb7cc75b",
+      "bytes": 13714
+    },
+    "citus-shop/verify_original_data.py": {
+      "sha256": "25713bf64d6df47edc3e31c4c1db66242607944504a1c9506e9b7ad15ca1e34f",
+      "bytes": 5998
+    }
+  }
+}

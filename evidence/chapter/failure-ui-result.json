@@ -1,0 +1,586 @@
+{
+  "started_at": "2026-10-22T20:38:44.218Z",
+  "base": "http://127.0.0.1:8007",
+  "success": true,
+  "observations": [
+    {
+      "label": "known_store_placement",
+      "observed_at": "2026-10-22T20:38:44.483Z",
+      "value": {
+        "affected_store": 1,
+        "affected_worker": "worker-1",
+        "affected_shard": 102371,
+        "unaffected_store": 3,
+        "unaffected_worker": "worker-2",
+        "unaffected_shard": 102378,
+        "snapshot_observed_at": "2026-10-22T20:31:46.644292+00:00"
+      }
+    },
+    {
+      "label": "worker_1_is_stopped_before_new_tabs",
+      "observed_at": "2026-10-22T20:38:53.707Z",
+      "value": {
+        "workers": [
+          {
+            "service": "worker-1",
+            "state": "exited",
+            "sql_ready": false,
+            "observed_at": "2026-10-22T20:38:52.944188+00:00",
+            "message": "Контейнер остановлен; постоянный диск сохранён.",
+            "container_id": "e5375d3bfbac5056010dbd1c7573dcf69a906a1f74b56c53a742c73b7c437ee4",
+            "finished_at": "2026-10-22T20:38:53.496691+00:00",
+            "duration_ms": 552.6
+          },
+          {
+            "service": "worker-2",
+            "state": "running",
+            "sql_ready": true,
+            "observed_at": "2026-10-22T20:38:52.955782+00:00",
+            "message": "SQL отвечает.",
+            "container_id": "35f0ea9387049848f3fda9aa9831879f0c29113d264c82663b9e94cf43ad2775",
+            "finished_at": "2026-10-22T20:38:53.702038+00:00",
+            "duration_ms": 746.5
+          },
+          {
+            "service": "worker-3",
+            "state": "missing",
+            "sql_ready": false,
+            "observed_at": "2026-10-22T20:38:52.963848+00:00",
+            "message": "Контейнер отсутствует; запуск не создаёт новый узел.",
+            "finished_at": "2026-10-22T20:38:53.290223+00:00",
+            "duration_ms": 326.4
+          }
+        ],
+        "observed_at": "2026-10-22T20:38:53.702718+00:00"
+      }
+    },
+    {
+      "label": "worker_1_is_stopped_before_checkout",
+      "observed_at": "2026-10-22T20:38:55.572Z",
+      "value": {
+        "workers": [
+          {
+            "service": "worker-1",
+            "state": "exited",
+            "sql_ready": false,
+            "observed_at": "2026-10-22T20:38:55.359426+00:00",
+            "message": "Контейнер остановлен; постоянный диск сохранён.",
+            "container_id": "e5375d3bfbac5056010dbd1c7573dcf69a906a1f74b56c53a742c73b7c437ee4",
+            "finished_at": "2026-10-22T20:38:55.474908+00:00",
+            "duration_ms": 115.5
+          },
+          {
+            "service": "worker-2",
+            "state": "running",
+            "sql_ready": true,
+            "observed_at": "2026-10-22T20:38:55.361618+00:00",
+            "message": "SQL отвечает.",
+            "container_id": "35f0ea9387049848f3fda9aa9831879f0c29113d264c82663b9e94cf43ad2775",
+            "finished_at": "2026-10-22T20:38:55.569884+00:00",
+            "duration_ms": 208.3
+          },
+          {
+            "service": "worker-3",
+            "state": "missing",
+            "sql_ready": false,
+            "observed_at": "2026-10-22T20:38:55.365433+00:00",
+            "message": "Контейнер отсутствует; запуск не создаёт новый узел.",
+            "finished_at": "2026-10-22T20:38:55.422898+00:00",
+            "duration_ms": 57.9
+          }
+        ],
+        "observed_at": "2026-10-22T20:38:55.570150+00:00"
+      }
+    },
+    {
+      "label": "checkout_response",
+      "observed_at": "2026-10-22T20:38:55.675Z",
+      "value": {
+        "status": 201,
+        "order": {
+          "store_id": 3,
+          "order_id": "cfbdcabc-c79f-4cb1-bebd-660b5ee635b2",
+          "customer_id": 1,
+          "customer_name": "Покупатель 01 · магазин 03",
+          "status": "new",
+          "created_at": "2026-10-22T20:38:55.650901+00:00",
+          "items": [
+            {
+              "line_no": 1,
+              "product_id": 1,
+              "title": "Essence Mascara Lash Princess",
+              "quantity": 1,
+              "unit_price": "9.99",
+              "line_total": "9.99"
+            }
+          ],
+          "total": "9.99"
+        }
+      }
+    },
+    {
+      "label": "order_read_after_reload",
+      "observed_at": "2026-10-22T20:38:56.093Z",
+      "value": {
+        "order_id": "cfbdcabc-c79f-4cb1-bebd-660b5ee635b2",
+        "store_id": 3,
+        "order_text": "СОХРАНЁННЫЙ ЗАКАЗ\n\nСостав заказа\n\nПокупатель 01 · магазин 03\n22 окт., 23:38 · Новый\nID cfbdcabc-c79f-4cb1-bebd-660b5ee635b2\n\nПозиции сохранённого заказа\nТовар и количество\tСумма\nEssence Mascara Lash Princess\n1 × 9,99 $\n\t9,99 $\nИтог из базы данных\n9,99 $\n\nЦена каждой позиции сохранена на момент оформления."
+      }
+    },
+    {
+      "label": "affected_store_failed",
+      "observed_at": "2026-10-22T20:38:56.348Z",
+      "value": {
+        "catalog": "Эта операция с данными временно недоступна. Другие магазины могут работать. Повторить",
+        "customers": "Эта операция с данными временно недоступна. Другие магазины могут работать. Повторить"
+      }
+    },
+    {
+      "label": "global_analytics_failed",
+      "observed_at": "2026-10-22T20:38:56.769Z",
+      "value": {
+        "text": "Полная аналитика недоступна. Эта операция с данными временно недоступна. Другие магазины могут работать. Повторить"
+      }
+    },
+    {
+      "label": "worker_1_returned_by_root_cli",
+      "observed_at": "2026-10-22T20:40:55.649Z",
+      "value": {
+        "workers": [
+          {
+            "service": "worker-1",
+            "state": "running",
+            "sql_ready": true,
+            "observed_at": "2026-10-22T20:40:54.578201+00:00",
+            "message": "SQL отвечает.",
+            "container_id": "e5375d3bfbac5056010dbd1c7573dcf69a906a1f74b56c53a742c73b7c437ee4",
+            "finished_at": "2026-10-22T20:40:55.641655+00:00",
+            "duration_ms": 1063.5
+          },
+          {
+            "service": "worker-2",
+            "state": "running",
+            "sql_ready": true,
+            "observed_at": "2026-10-22T20:40:54.595632+00:00",
+            "message": "SQL отвечает.",
+            "container_id": "35f0ea9387049848f3fda9aa9831879f0c29113d264c82663b9e94cf43ad2775",
+            "finished_at": "2026-10-22T20:40:55.547468+00:00",
+            "duration_ms": 952
+          },
+          {
+            "service": "worker-3",
+            "state": "missing",
+            "sql_ready": false,
+            "observed_at": "2026-10-22T20:40:54.598759+00:00",
+            "message": "Контейнер отсутствует; запуск не создаёт новый узел.",
+            "finished_at": "2026-10-22T20:40:54.869332+00:00",
+            "duration_ms": 270.6
+          }
+        ],
+        "observed_at": "2026-10-22T20:40:55.642810+00:00"
+      }
+    },
+    {
+      "label": "affected_store_recovered_without_reload",
+      "observed_at": "2026-10-22T20:40:56.374Z",
+      "value": {
+        "url": "http://127.0.0.1:8007/?store=1",
+        "product_count": "194"
+      }
+    },
+    {
+      "label": "live_ui_proof_passed",
+      "observed_at": "2026-10-22T20:40:56.380Z",
+      "value": {
+        "extra_orders_file": "<TMP>/a7-ui-orders.json"
+      }
+    }
+  ],
+  "pages": {
+    "overview": {
+      "url": "http://127.0.0.1:8007/",
+      "requests": [
+        {
+          "method": "GET",
+          "url": "http://127.0.0.1:8007/api/health",
+          "at": "2026-10-22T20:38:54.366Z"
+        },
+        {
+          "method": "GET",
+          "url": "http://127.0.0.1:8007/api/stores",
+          "at": "2026-10-22T20:38:54.387Z"
+        },
+        {
+          "method": "GET",
+          "url": "http://127.0.0.1:8007/api/workers",
+          "at": "2026-10-22T20:38:54.387Z"
+        },
+        {
+          "method": "GET",
+          "url": "http://127.0.0.1:8007/api/analytics",
+          "at": "2026-10-22T20:38:56.612Z"
+        },
+        {
+          "method": "GET",
+          "url": "http://127.0.0.1:8007/api/health",
+          "at": "2026-10-22T20:39:24.370Z"
+        },
+        {
+          "method": "GET",
+          "url": "http://127.0.0.1:8007/api/health",
+          "at": "2026-10-22T20:39:54.375Z"
+        },
+        {
+          "method": "GET",
+          "url": "http://127.0.0.1:8007/api/health",
+          "at": "2026-10-22T20:40:24.383Z"
+        },
+        {
+          "method": "GET",
+          "url": "http://127.0.0.1:8007/api/health",
+          "at": "2026-10-22T20:40:54.385Z"
+        }
+      ],
+      "responses": [
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:8007/api/health",
+          "at": "2026-10-22T20:38:54.577Z"
+        },
+        {
+          "status": 503,
+          "url": "http://127.0.0.1:8007/api/stores",
+          "at": "2026-10-22T20:38:54.739Z"
+        },
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:8007/api/workers",
+          "at": "2026-10-22T20:38:54.930Z"
+        },
+        {
+          "status": 503,
+          "url": "http://127.0.0.1:8007/api/analytics",
+          "at": "2026-10-22T20:38:56.697Z"
+        },
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:8007/api/health",
+          "at": "2026-10-22T20:39:24.393Z"
+        },
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:8007/api/health",
+          "at": "2026-10-22T20:39:54.415Z"
+        },
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:8007/api/health",
+          "at": "2026-10-22T20:40:24.434Z"
+        },
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:8007/api/health",
+          "at": "2026-10-22T20:40:54.477Z"
+        }
+      ],
+      "page_errors": []
+    },
+    "affected": {
+      "url": "http://127.0.0.1:8007/?store=1",
+      "requests": [
+        {
+          "method": "GET",
+          "url": "http://127.0.0.1:8007/api/stores/1/customers",
+          "at": "2026-10-22T20:38:54.388Z"
+        },
+        {
+          "method": "GET",
+          "url": "http://127.0.0.1:8007/api/stores/1/products?q=&category=&limit=24&offset=0",
+          "at": "2026-10-22T20:38:54.388Z"
+        },
+        {
+          "method": "GET",
+          "url": "http://127.0.0.1:8007/api/stores/1/orders?limit=10",
+          "at": "2026-10-22T20:38:54.388Z"
+        },
+        {
+          "method": "GET",
+          "url": "http://127.0.0.1:8007/api/stores/1",
+          "at": "2026-10-22T20:38:54.388Z"
+        },
+        {
+          "method": "GET",
+          "url": "http://127.0.0.1:8007/api/stores/1",
+          "at": "2026-10-22T20:39:24.371Z"
+        },
+        {
+          "method": "GET",
+          "url": "http://127.0.0.1:8007/api/stores/1",
+          "at": "2026-10-22T20:39:54.378Z"
+        },
+        {
+          "method": "GET",
+          "url": "http://127.0.0.1:8007/api/stores/1",
+          "at": "2026-10-22T20:40:24.383Z"
+        },
+        {
+          "method": "GET",
+          "url": "http://127.0.0.1:8007/api/stores/1",
+          "at": "2026-10-22T20:40:54.386Z"
+        },
+        {
+          "method": "GET",
+          "url": "http://127.0.0.1:8007/api/stores/1",
+          "at": "2026-10-22T20:40:55.731Z"
+        },
+        {
+          "method": "GET",
+          "url": "http://127.0.0.1:8007/api/stores/1/customers",
+          "at": "2026-10-22T20:40:55.732Z"
+        },
+        {
+          "method": "GET",
+          "url": "http://127.0.0.1:8007/api/stores/1/products?q=&category=&limit=24&offset=0",
+          "at": "2026-10-22T20:40:55.732Z"
+        },
+        {
+          "method": "GET",
+          "url": "http://127.0.0.1:8007/api/stores/1/orders?limit=10",
+          "at": "2026-10-22T20:40:55.732Z"
+        }
+      ],
+      "responses": [
+        {
+          "status": 503,
+          "url": "http://127.0.0.1:8007/api/stores/1",
+          "at": "2026-10-22T20:38:54.576Z"
+        },
+        {
+          "status": 503,
+          "url": "http://127.0.0.1:8007/api/stores/1/products?q=&category=&limit=24&offset=0",
+          "at": "2026-10-22T20:38:54.659Z"
+        },
+        {
+          "status": 503,
+          "url": "http://127.0.0.1:8007/api/stores/1/customers",
+          "at": "2026-10-22T20:38:54.674Z"
+        },
+        {
+          "status": 503,
+          "url": "http://127.0.0.1:8007/api/stores/1/orders?limit=10",
+          "at": "2026-10-22T20:38:54.708Z"
+        },
+        {
+          "status": 503,
+          "url": "http://127.0.0.1:8007/api/stores/1",
+          "at": "2026-10-22T20:39:24.404Z"
+        },
+        {
+          "status": 503,
+          "url": "http://127.0.0.1:8007/api/stores/1",
+          "at": "2026-10-22T20:39:54.430Z"
+        },
+        {
+          "status": 503,
+          "url": "http://127.0.0.1:8007/api/stores/1",
+          "at": "2026-10-22T20:40:24.451Z"
+        },
+        {
+          "status": 503,
+          "url": "http://127.0.0.1:8007/api/stores/1",
+          "at": "2026-10-22T20:40:54.575Z"
+        },
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:8007/api/stores/1/customers",
+          "at": "2026-10-22T20:40:55.973Z"
+        },
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:8007/api/stores/1",
+          "at": "2026-10-22T20:40:56.014Z"
+        },
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:8007/api/stores/1/products?q=&category=&limit=24&offset=0",
+          "at": "2026-10-22T20:40:56.022Z"
+        },
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:8007/api/stores/1/orders?limit=10",
+          "at": "2026-10-22T20:40:56.156Z"
+        }
+      ],
+      "page_errors": []
+    },
+    "unaffected": {
+      "url": "http://127.0.0.1:8007/?store=3",
+      "requests": [
+        {
+          "method": "GET",
+          "url": "http://127.0.0.1:8007/api/stores/3/customers",
+          "at": "2026-10-22T20:38:54.388Z"
+        },
+        {
+          "method": "GET",
+          "url": "http://127.0.0.1:8007/api/stores/3/products?q=&category=&limit=24&offset=0",
+          "at": "2026-10-22T20:38:54.388Z"
+        },
+        {
+          "method": "GET",
+          "url": "http://127.0.0.1:8007/api/stores/3/orders?limit=10",
+          "at": "2026-10-22T20:38:54.388Z"
+        },
+        {
+          "method": "GET",
+          "url": "http://127.0.0.1:8007/api/stores/3",
+          "at": "2026-10-22T20:38:54.388Z"
+        },
+        {
+          "method": "POST",
+          "url": "http://127.0.0.1:8007/api/stores/3/orders",
+          "at": "2026-10-22T20:38:55.616Z"
+        },
+        {
+          "method": "GET",
+          "url": "http://127.0.0.1:8007/api/stores/3/orders?limit=10",
+          "at": "2026-10-22T20:38:55.666Z"
+        },
+        {
+          "method": "GET",
+          "url": "http://127.0.0.1:8007/api/stores/3",
+          "at": "2026-10-22T20:38:55.723Z"
+        },
+        {
+          "method": "GET",
+          "url": "http://127.0.0.1:8007/api/stores/3/customers",
+          "at": "2026-10-22T20:38:55.899Z"
+        },
+        {
+          "method": "GET",
+          "url": "http://127.0.0.1:8007/api/stores/3/products?q=&category=&limit=24&offset=0",
+          "at": "2026-10-22T20:38:55.899Z"
+        },
+        {
+          "method": "GET",
+          "url": "http://127.0.0.1:8007/api/stores/3/orders?limit=10",
+          "at": "2026-10-22T20:38:55.899Z"
+        },
+        {
+          "method": "GET",
+          "url": "http://127.0.0.1:8007/api/stores/3",
+          "at": "2026-10-22T20:38:55.899Z"
+        },
+        {
+          "method": "GET",
+          "url": "http://127.0.0.1:8007/api/stores/3/orders/cfbdcabc-c79f-4cb1-bebd-660b5ee635b2",
+          "at": "2026-10-22T20:38:56.005Z"
+        },
+        {
+          "method": "GET",
+          "url": "http://127.0.0.1:8007/api/stores/3",
+          "at": "2026-10-22T20:39:25.904Z"
+        },
+        {
+          "method": "GET",
+          "url": "http://127.0.0.1:8007/api/stores/3",
+          "at": "2026-10-22T20:39:55.909Z"
+        },
+        {
+          "method": "GET",
+          "url": "http://127.0.0.1:8007/api/stores/3",
+          "at": "2026-10-22T20:40:25.903Z"
+        },
+        {
+          "method": "GET",
+          "url": "http://127.0.0.1:8007/api/stores/3",
+          "at": "2026-10-22T20:40:55.907Z"
+        }
+      ],
+      "responses": [
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:8007/api/stores/3/customers",
+          "at": "2026-10-22T20:38:54.739Z"
+        },
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:8007/api/stores/3",
+          "at": "2026-10-22T20:38:54.747Z"
+        },
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:8007/api/stores/3/products?q=&category=&limit=24&offset=0",
+          "at": "2026-10-22T20:38:54.822Z"
+        },
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:8007/api/stores/3/orders?limit=10",
+          "at": "2026-10-22T20:38:54.846Z"
+        },
+        {
+          "status": 201,
+          "url": "http://127.0.0.1:8007/api/stores/3/orders",
+          "at": "2026-10-22T20:38:55.664Z"
+        },
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:8007/api/stores/3/orders?limit=10",
+          "at": "2026-10-22T20:38:55.720Z"
+        },
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:8007/api/stores/3",
+          "at": "2026-10-22T20:38:55.754Z"
+        },
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:8007/api/stores/3",
+          "at": "2026-10-22T20:38:55.939Z"
+        },
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:8007/api/stores/3/customers",
+          "at": "2026-10-22T20:38:55.943Z"
+        },
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:8007/api/stores/3/products?q=&category=&limit=24&offset=0",
+          "at": "2026-10-22T20:38:55.948Z"
+        },
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:8007/api/stores/3/orders?limit=10",
+          "at": "2026-10-22T20:38:55.956Z"
+        },
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:8007/api/stores/3/orders/cfbdcabc-c79f-4cb1-bebd-660b5ee635b2",
+          "at": "2026-10-22T20:38:56.044Z"
+        },
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:8007/api/stores/3",
+          "at": "2026-10-22T20:39:26.019Z"
+        },
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:8007/api/stores/3",
+          "at": "2026-10-22T20:39:55.993Z"
+        },
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:8007/api/stores/3",
+          "at": "2026-10-22T20:40:25.939Z"
+        },
+        {
+          "status": 200,
+          "url": "http://127.0.0.1:8007/api/stores/3",
+          "at": "2026-10-22T20:40:56.030Z"
+        }
+      ],
+      "page_errors": []
+    }
+  },
+  "finished_at": "2026-10-22T20:40:56.384Z"
+}

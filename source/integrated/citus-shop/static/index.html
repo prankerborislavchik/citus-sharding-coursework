@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f5f0">
+  <title>Витрина — магазины и заказы</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/queue.js" defer></script>
+  <script src="/static/cluster.js" defer></script>
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержимому</a>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="Витрина, главная"><span class="brand-mark" aria-hidden="true">в.</span><span>витрина<span class="brand-caption">МАГАЗИНЫ НА CITUS</span></span></a>
+    <nav class="navigation" aria-label="Разделы панели">
+      <a id="back-overview" class="back-overview" href="/" hidden>← Обзор стенда</a>
+      <button type="button" class="nav-button active" data-view="overview" aria-current="page">Обзор</button>
+      <button type="button" class="nav-button" data-view="analytics">Аналитика</button>
+      <button type="button" class="nav-button" data-view="cluster">Кластер</button>
+    </nav>
+    <div class="topbar-context">
+      <span id="health" class="health pending" role="status"><span class="status-dot" aria-hidden="true"></span><span>Проверяем БД</span></span>
+      <label class="store-label" for="store-select"><span class="sr-only">Открыть магазин</span><select id="store-select" disabled><option>Загрузка магазинов…</option></select></label>
+    </div>
+  </header>
+  <main id="main" class="shell">
+    <div id="global-error" class="notice error" role="alert" hidden></div>
+    <section id="view-overview" class="view" aria-labelledby="overview-heading" hidden>
+      <div class="page-heading"><div><p class="eyebrow">ЛОКАЛЬНАЯ ДЕМОНСТРАЦИЯ CITUS</p><h1 id="overview-heading">Обзор стенда</h1><p class="subtitle">Каждый магазин открывается отдельно. Ошибка общей аналитики не означает, что все магазины недоступны.</p></div></div>
+      <section class="surface"><div class="section-title"><h2>Магазины</h2><button type="button" id="refresh-stores" class="button secondary small">Обновить список магазинов</button></div><div id="stores-status" class="panel-status" role="status"></div><div id="store-links" class="store-links"></div><form id="open-store" class="open-store"><label for="store-number">Открыть магазин по номеру</label><input id="store-number" type="number" min="1" max="2147483647" step="1" required placeholder="7"><button class="button secondary small" type="submit">Открыть магазин</button></form><p class="quiet">Прямая ссылка работает независимо от загрузки общего списка.</p></section>
+      <section class="surface"><div class="section-title"><h2>Рабочие узлы</h2><button type="button" id="refresh-workers" class="button secondary small">Обновить состояние worker</button></div><p class="surface-description">Внезапная остановка сохраняет диск. Команда возврата запускает контейнер; доступность SQL проверяется отдельно.</p><div id="workers-status" class="panel-status" role="status"></div><div id="worker-actions-status" class="notice" role="status" hidden></div><div id="worker-list" class="node-grid"></div></section>
+    </section>
+    <section id="view-shop" class="view" aria-labelledby="shop-heading">
+      <div class="page-heading"><div><p class="eyebrow">РАБОЧЕЕ ПРОСТРАНСТВО МАГАЗИНА</p><h1 id="shop-heading">Соберите новый заказ<span class="heading-dot">.</span></h1><p class="subtitle">Выберите товары и покупателя. Подтвердите заявку и дождитесь результата оформления.</p></div><div class="shop-context"><span class="outline-tag" id="store-tag">Локальная демонстрация</span><button type="button" id="refresh-store" class="button secondary small">Обновить магазин</button></div></div>
+      <div class="shop-layout">
+        <section class="catalog" aria-labelledby="catalog-heading">
+          <div class="section-title"><h2 id="catalog-heading">Каталог <span id="product-count" class="count">—</span></h2><span class="quiet">Цены в USD</span></div>
+          <div class="catalog-toolbar">
+            <label class="search-field" for="product-search"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10.7" cy="10.7" r="6.7"/><path d="m16 16 4.4 4.4"/></svg><input type="search" id="product-search" placeholder="Найти товар" autocomplete="off" aria-label="Поиск товара"></label>
+            <label for="category-select" class="sr-only">Категория товаров</label><select id="category-select"><option value="">Все категории</option></select>
+          </div>
+          <div id="catalog-status" class="panel-status" role="status">Загружаем каталог…</div>
+          <div id="products" class="product-grid" aria-live="polite" aria-busy="true"></div>
+          <div class="pagination" id="pagination" hidden><button type="button" id="previous-page" class="button secondary small">← Назад</button><span id="page-label" class="quiet"></span><button type="button" id="next-page" class="button secondary small">Далее →</button></div>
+          <p class="source-note">Каталог <a href="https://github.com/Ovi/DummyJSON" target="_blank" rel="noreferrer">DummyJSON</a> · учебные цены в USD · MIT. Данные хранятся локально.</p>
+        </section>
+        <aside class="order-column" aria-label="Оформление и просмотр заказов">
+          <section class="cart-panel" aria-labelledby="cart-heading">
+            <div class="section-title"><h2 id="cart-heading">Ваш заказ <span id="cart-count" class="count">0</span></h2><button type="button" class="text-button" id="clear-cart" hidden>Очистить</button></div>
+            <div id="cart-items"></div>
+            <div class="checkout-fields"><label for="customer-select">Покупатель</label><select id="customer-select" disabled><option value="">Выберите покупателя</option></select><p id="customer-error" class="field-error" role="status" hidden></p></div>
+            <div class="cart-total"><span>Предварительный итог</span><strong id="cart-total">0,00 $</strong></div>
+            <p class="checkout-note">При принятии сервер проверит и зафиксирует подтверждённую сумму. Затем заказ оформится из очереди.</p>
+            <div id="checkout-error" class="notice error compact" role="alert" hidden></div>
+            <button type="button" id="submit-order" class="button primary full" disabled>Подтвердить заявку <span aria-hidden="true">↗</span></button>
+          </section>
+          <section id="order-intent" class="intent-panel" aria-live="polite" hidden></section>
+          <section class="request-panel" aria-labelledby="requests-heading"><div class="section-title"><h2 id="requests-heading">Заявки на заказы</h2><button class="icon-button" id="refresh-requests" type="button" title="Обновить заявки" aria-label="Обновить заявки">↻</button></div><p class="quiet">Принятая заявка ещё не означает оформленный заказ. Результаты сохраняются после закрытия вкладки.</p><div id="request-status" role="status"></div><div id="order-requests" aria-live="polite"></div></section>
+          <section id="order-detail" class="order-result" aria-labelledby="order-detail-heading" hidden></section>
+          <section class="recent-panel" aria-labelledby="recent-heading"><div class="section-title"><h2 id="recent-heading">Последние заказы</h2><button class="icon-button" id="refresh-orders" type="button" title="Обновить заказы" aria-label="Обновить заказы">↻</button></div><div id="recent-orders" aria-live="polite"></div></section>
+        </aside>
+      </div>
+    </section>
+    <section id="view-analytics" class="view" aria-labelledby="analytics-heading" hidden>
+      <div class="page-heading"><div><p class="eyebrow">ОТ ЗАКАЗА К ОБЩЕЙ КАРТИНЕ</p><h1 id="analytics-heading">Аналитика продаж<span class="heading-dot">.</span></h1><p class="subtitle">Суммы рассчитываются по сохранённым позициям заказов.</p></div><div class="segmented" role="group" aria-label="Область аналитики"><button type="button" id="scope-current" class="selected" aria-pressed="true">Этот магазин</button><button type="button" id="scope-all" aria-pressed="false">Все магазины</button></div></div>
+      <div id="analytics-status" class="panel-status" role="status"></div><div id="analytics-content" hidden></div>
+    </section>
+    <section id="view-cluster" class="view" aria-labelledby="cluster-heading" hidden>
+      <div class="page-heading"><div><p class="eyebrow">РАСПРЕДЕЛЁННАЯ БАЗА ДАННЫХ</p><h1 id="cluster-heading">За интерфейсом — Citus<span class="heading-dot">.</span></h1><p class="subtitle">Координатор принимает запросы, рабочие узлы хранят шарды.</p></div><button id="refresh-topology" class="button secondary" type="button">Обновить состояние ↻</button></div>
+      <div id="cluster-status" class="panel-status" role="status"></div><div id="cluster-content" hidden></div>
+    </section>
+  </main>
+  <footer class="site-footer"><span>Витрина <span aria-hidden="true">/</span> Курсовая по технологиям БД</span><span>PostgreSQL + Citus · локальная демонстрация</span></footer>
+  <div id="live-message" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>

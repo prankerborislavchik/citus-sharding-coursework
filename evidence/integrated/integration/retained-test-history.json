@@ -1,0 +1,89 @@
+{
+  "at": "2026-10-23T12:17:51.549952+00:00",
+  "source_ids": [
+    "0c1790dc-555b-4818-b3e4-4d0690d7e240",
+    "29ce9853-e37d-4b84-ab61-3acb2ee28e43",
+    "48f09b1c-b5ed-478a-8506-5a5eb6935884",
+    "71b8738b-bc4e-4358-a969-28b4d8232e53",
+    "736fae90-e99e-46db-97f7-3a5a50c1c947",
+    "999821cc-ea01-4dbe-a36e-0a2efd2d898a",
+    "9a19b05f-bee7-43c5-829d-127386426ec9",
+    "9d047273-afbc-473b-a519-b901841abd02",
+    "a83125f6-a594-40fd-9e32-b9f48f4692ef",
+    "af899f29-8ce7-4fed-80bf-d284e05e4b73",
+    "bc260c32-15ca-4d3c-afd9-b765a4206c25",
+    "c9a83c3d-2a62-4ac2-a88e-430a27dbfe5a",
+    "d9f163de-d155-4e3e-ad28-fdbff26c72a5",
+    "dcb12094-4296-40ac-b808-955999e73a74",
+    "e50356ef-e16e-46d7-87da-a92e44ca9815"
+  ],
+  "extras": [
+    {
+      "request_id": "fb2d3564-488e-47f5-9bb0-bedbf4666b60",
+      "store_id": 1,
+      "status": "expired",
+      "accepted_at": "2026-10-23 11:43:10.828453+00:00",
+      "resolved_at": "2026-10-23 11:45:12.005107+00:00",
+      "updated_at": "2026-10-23 11:45:12.245679+00:00"
+    },
+    {
+      "request_id": "2520d9a3-f492-41a1-bf6a-08910759805f",
+      "store_id": 1,
+      "status": "completed",
+      "accepted_at": "2026-10-23 11:44:32.017961+00:00",
+      "resolved_at": "2026-10-23 11:44:35.582437+00:00",
+      "updated_at": "2026-10-23 11:44:35.582436+00:00"
+    },
+    {
+      "request_id": "3b5b5f4e-eff3-4457-94bf-33c9498e6a76",
+      "store_id": 1,
+      "status": "reconciling",
+      "accepted_at": "2026-10-23 11:44:37.319700+00:00",
+      "resolved_at": null,
+      "updated_at": "2026-10-23 11:44:47.063668+00:00"
+    },
+    {
+      "request_id": "88ad669d-8647-4d3d-b149-38b9a7703b24",
+      "store_id": 1,
+      "status": "reconciling",
+      "accepted_at": "2026-10-23 11:44:37.929050+00:00",
+      "resolved_at": null,
+      "updated_at": "2026-10-23 11:44:54.476958+00:00"
+    },
+    {
+      "request_id": "28e86f2c-334c-4719-a4b9-37180f6771ed",
+      "store_id": 1,
+      "status": "queued",
+      "accepted_at": "2026-10-23 11:44:38.632799+00:00",
+      "resolved_at": null,
+      "updated_at": "2026-10-23 11:44:58.151227+00:00"
+    },
+    {
+      "request_id": "1a579194-b071-487f-b27f-2136a22494a2",
+      "store_id": 1,
+      "status": "cancelled",
+      "accepted_at": "2026-10-23 11:45:12.370507+00:00",
+      "resolved_at": "2026-10-23 11:45:12.559180+00:00",
+      "updated_at": "2026-10-23 11:45:12.997392+00:00"
+    },
+    {
+      "request_id": "310e0f51-d76a-40ce-838c-d6c7a3dd8375",
+      "store_id": 1,
+      "status": "queued",
+      "accepted_at": "2026-10-23 11:45:21.541193+00:00",
+      "resolved_at": null,
+      "updated_at": "2026-10-23 11:45:21.541196+00:00"
+    },
+    {
+      "request_id": "dcf21704-59a0-4c45-8654-8bfaf3efa6c2",
+      "store_id": 1,
+      "status": "reconciling",
+      "accepted_at": "2026-10-23 11:45:23.943959+00:00",
+      "resolved_at": null,
+      "updated_at": "2026-10-23 11:45:24.636657+00:00"
+    }
+  ],
+  "origin": "Live coordinator queue integration tests before acceptance; test tearDown deletes its own source UUIDs; observer intentionally retains last observed projection.",
+  "test_source": "citus-shop/tests/test_order_queue.py QueueIntegrationTests.tearDown",
+  "interval_exclusion": true
+}

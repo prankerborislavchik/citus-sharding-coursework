@@ -1,0 +1,83 @@
+INFO:     Started server process [52837]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8080 (Press CTRL+C to quit)
+INFO:     127.0.0.1:58219 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58219 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58219 - "GET /api/stores/1/customers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58219 - "GET /api/stores/1/products?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58237 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58219 - "POST /api/stores/1/requests HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:58219 - "GET /api/stores/1/requests/bc260c32-15ca-4d3c-afd9-b765a4206c25 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58219 - "GET /api/stores/1/requests/bc260c32-15ca-4d3c-afd9-b765a4206c25 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58219 - "GET /api/stores/1/orders/bc260c32-15ca-4d3c-afd9-b765a4206c25 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58219 - "POST /api/stores/1/requests HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:58219 - "POST /api/stores/1/requests HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58219 - "POST /api/cluster/operations HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:58219 - "POST /api/cluster/operations HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:58219 - "GET /api/cluster/operations/46eed97d-82d2-4d5c-a3ce-67ae788d44a2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58219 - "GET /api/cluster/operations/46eed97d-82d2-4d5c-a3ce-67ae788d44a2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58219 - "GET /api/cluster/operations/46eed97d-82d2-4d5c-a3ce-67ae788d44a2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58219 - "GET /api/cluster/operations/46eed97d-82d2-4d5c-a3ce-67ae788d44a2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58322 - "GET /api/stores/1/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58219 - "GET /api/cluster/operations/46eed97d-82d2-4d5c-a3ce-67ae788d44a2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58219 - "GET /api/cluster/operations/46eed97d-82d2-4d5c-a3ce-67ae788d44a2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58348 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58219 - "GET /api/cluster/operations/46eed97d-82d2-4d5c-a3ce-67ae788d44a2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58219 - "GET /api/cluster/operations/46eed97d-82d2-4d5c-a3ce-67ae788d44a2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58219 - "GET /api/cluster/operations/46eed97d-82d2-4d5c-a3ce-67ae788d44a2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58219 - "GET /api/cluster/operations/46eed97d-82d2-4d5c-a3ce-67ae788d44a2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58219 - "GET /api/cluster/operations/46eed97d-82d2-4d5c-a3ce-67ae788d44a2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58219 - "GET /api/cluster/operations/46eed97d-82d2-4d5c-a3ce-67ae788d44a2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58219 - "GET /api/cluster/operations/46eed97d-82d2-4d5c-a3ce-67ae788d44a2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58219 - "GET /api/cluster/operations/46eed97d-82d2-4d5c-a3ce-67ae788d44a2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58219 - "GET /api/cluster/operations/46eed97d-82d2-4d5c-a3ce-67ae788d44a2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58219 - "GET /api/cluster/operations/46eed97d-82d2-4d5c-a3ce-67ae788d44a2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58219 - "GET /api/cluster/operations/46eed97d-82d2-4d5c-a3ce-67ae788d44a2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58442 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58219 - "GET /api/cluster/operations/46eed97d-82d2-4d5c-a3ce-67ae788d44a2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58219 - "GET /api/cluster/operations/46eed97d-82d2-4d5c-a3ce-67ae788d44a2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58219 - "GET /api/cluster/operations/46eed97d-82d2-4d5c-a3ce-67ae788d44a2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58219 - "GET /api/cluster/operations/46eed97d-82d2-4d5c-a3ce-67ae788d44a2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58219 - "GET /api/cluster/operations/46eed97d-82d2-4d5c-a3ce-67ae788d44a2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58219 - "GET /api/cluster/operations/46eed97d-82d2-4d5c-a3ce-67ae788d44a2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58219 - "GET /api/cluster/operations/46eed97d-82d2-4d5c-a3ce-67ae788d44a2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58219 - "GET /api/cluster/operations/46eed97d-82d2-4d5c-a3ce-67ae788d44a2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58219 - "GET /api/cluster/operations/46eed97d-82d2-4d5c-a3ce-67ae788d44a2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58219 - "GET /api/cluster/operations/46eed97d-82d2-4d5c-a3ce-67ae788d44a2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58219 - "GET /api/cluster/operations/46eed97d-82d2-4d5c-a3ce-67ae788d44a2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58526 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58219 - "GET /api/cluster/operations/46eed97d-82d2-4d5c-a3ce-67ae788d44a2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58219 - "GET /api/cluster/operations/46eed97d-82d2-4d5c-a3ce-67ae788d44a2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58219 - "GET /api/cluster/operations/46eed97d-82d2-4d5c-a3ce-67ae788d44a2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58219 - "GET /api/cluster/operations/46eed97d-82d2-4d5c-a3ce-67ae788d44a2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58219 - "GET /api/cluster/operations/46eed97d-82d2-4d5c-a3ce-67ae788d44a2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58219 - "GET /api/cluster/operations/46eed97d-82d2-4d5c-a3ce-67ae788d44a2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58219 - "GET /api/cluster/operations/46eed97d-82d2-4d5c-a3ce-67ae788d44a2 HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:58609 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58675 - "GET /api/health HTTP/1.1" 200 OK
+queue worker will retry after ConnectionTimeout
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:58750 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58820 - "GET /api/cluster/operations/46eed97d-82d2-4d5c-a3ce-67ae788d44a2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58845 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58911 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58974 - "GET /api/health HTTP/1.1" 200 OK
+queue worker will retry after ConnectionTimeout
+INFO:     127.0.0.1:59050 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59105 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59342 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59342 - "GET /static/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59344 - "GET /static/queue.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59342 - "GET /static/app.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59344 - "GET /static/cluster.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59388 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59342 - "GET /api/health HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:59344 - "GET /api/stores HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:59363 - "GET /api/workers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59468 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59541 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [52837]

@@ -1,0 +1,160 @@
+INFO:     Started server process [51866]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8018 (Press CTRL+C to quit)
+INFO:     127.0.0.1:56027 - "GET /api/status HTTP/1.1" 200 OK
+Queue source unavailable; no queue values are invented
+Control operation source unavailable; previous history retained
+Queue source unavailable; no queue values are invented
+Control operation source unavailable; previous history retained
+Queue source unavailable; no queue values are invented
+Control operation source unavailable; previous history retained
+Queue source unavailable; no queue values are invented
+Control operation source unavailable; previous history retained
+Queue source unavailable; no queue values are invented
+Control operation source unavailable; previous history retained
+Queue source unavailable; no queue values are invented
+Control operation source unavailable; previous history retained
+Queue source unavailable; no queue values are invented
+Control operation source unavailable; previous history retained
+Queue source unavailable; no queue values are invented
+Control operation source unavailable; previous history retained
+Queue source unavailable; no queue values are invented
+Control operation source unavailable; previous history retained
+Queue source unavailable; no queue values are invented
+Control operation source unavailable; previous history retained
+Queue source unavailable; no queue values are invented
+Control operation source unavailable; previous history retained
+Queue source unavailable; no queue values are invented
+Control operation source unavailable; previous history retained
+Queue source unavailable; no queue values are invented
+Control operation source unavailable; previous history retained
+Queue source unavailable; no queue values are invented
+Control operation source unavailable; previous history retained
+Queue source unavailable; no queue values are invented
+Control operation source unavailable; previous history retained
+Queue source unavailable; no queue values are invented
+Control operation source unavailable; previous history retained
+Queue source unavailable; no queue values are invented
+Control operation source unavailable; previous history retained
+Queue source unavailable; no queue values are invented
+Control operation source unavailable; previous history retained
+Queue source unavailable; no queue values are invented
+Control operation source unavailable; previous history retained
+Queue source unavailable; no queue values are invented
+Control operation source unavailable; previous history retained
+Queue source unavailable; no queue values are invented
+Control operation source unavailable; previous history retained
+Control operation source unavailable; previous history retained
+Control operation source unavailable; previous history retained
+Control operation source unavailable; previous history retained
+Control operation source unavailable; previous history retained
+Control operation source unavailable; previous history retained
+Control operation source unavailable; previous history retained
+Control operation source unavailable; previous history retained
+Control operation source unavailable; previous history retained
+Control operation source unavailable; previous history retained
+Control operation source unavailable; previous history retained
+Control operation source unavailable; previous history retained
+Control operation source unavailable; previous history retained
+Container resource readings unavailable; values remain unknown
+Observation journal import failed; collection continues
+INFO:     127.0.0.1:58725 - "GET /api/status HTTP/1.1" 200 OK
+Container resource readings unavailable; values remain unknown
+Container inventory unavailable; node resource values remain unknown
+Observation history write failed; next cycle will retry
+Observation history read failed; independent probes continue
+Container inventory unavailable; node resource values remain unknown
+Coordinator topology unavailable; placement values remain unknown
+Observation journal import failed; collection continues
+Container inventory unavailable; node resource values remain unknown
+Observation journal import failed; collection continues
+Observation history write failed; next cycle will retry
+INFO:     127.0.0.1:60381 - "GET /api/health HTTP/1.1" 404 Not Found
+Coordinator topology unavailable; placement values remain unknown
+Container resource readings unavailable; values remain unknown
+Container resource readings unavailable; values remain unknown
+Container inventory unavailable; node resource values remain unknown
+Coordinator topology unavailable; placement values remain unknown
+Container resource readings unavailable; values remain unknown
+INFO:     127.0.0.1:64485 - "GET /api/status HTTP/1.1" 200 OK
+Container inventory unavailable; node resource values remain unknown
+INFO:     127.0.0.1:50900 - "GET /api/status HTTP/1.1" 200 OK
+Coordinator topology unavailable; placement values remain unknown
+Container inventory unavailable; node resource values remain unknown
+Observation journal import failed; collection continues
+Observation history write failed; next cycle will retry
+Observation history read failed; independent probes continue
+Container inventory unavailable; node resource values remain unknown
+Observation journal import failed; collection continues
+Observation history write failed; next cycle will retry
+Container inventory unavailable; node resource values remain unknown
+Observation journal import failed; collection continues
+Observation history write failed; next cycle will retry
+Observation history read failed; independent probes continue
+Container resource readings unavailable; values remain unknown
+Observation journal import failed; collection continues
+Observation history write failed; next cycle will retry
+Observation history read failed; independent probes continue
+Container inventory unavailable; node resource values remain unknown
+Observation journal import failed; collection continues
+Observation history write failed; next cycle will retry
+Observation history read failed; independent probes continue
+Container inventory unavailable; node resource values remain unknown
+Observation journal import failed; collection continues
+Observation history write failed; next cycle will retry
+Observation history read failed; independent probes continue
+Container inventory unavailable; node resource values remain unknown
+Container resource readings unavailable; values remain unknown
+Container inventory unavailable; node resource values remain unknown
+Observation journal import failed; collection continues
+Observation history write failed; next cycle will retry
+Observation history read failed; independent probes continue
+Container inventory unavailable; node resource values remain unknown
+Observation history write failed; next cycle will retry
+Observation history read failed; independent probes continue
+Container inventory unavailable; node resource values remain unknown
+Observation journal import failed; collection continues
+Observation history write failed; next cycle will retry
+Observation history read failed; independent probes continue
+Container inventory unavailable; node resource values remain unknown
+Observation journal import failed; collection continues
+Observation history write failed; next cycle will retry
+Coordinator topology unavailable; placement values remain unknown
+Container resource readings unavailable; values remain unknown
+Observation journal import failed; collection continues
+Observation history write failed; next cycle will retry
+Observation history read failed; independent probes continue
+Container inventory unavailable; node resource values remain unknown
+Observation journal import failed; collection continues
+Observation history write failed; next cycle will retry
+Observation history read failed; independent probes continue
+Container inventory unavailable; node resource values remain unknown
+Observation journal import failed; collection continues
+Observation history write failed; next cycle will retry
+Observation history read failed; independent probes continue
+Container inventory unavailable; node resource values remain unknown
+Observation journal import failed; collection continues
+Observation history write failed; next cycle will retry
+Observation history read failed; independent probes continue
+Container inventory unavailable; node resource values remain unknown
+Observation journal import failed; collection continues
+Observation history write failed; next cycle will retry
+Observation history read failed; independent probes continue
+Container inventory unavailable; node resource values remain unknown
+Container inventory unavailable; node resource values remain unknown
+Observation journal import failed; collection continues
+Container inventory unavailable; node resource values remain unknown
+Coordinator topology unavailable; placement values remain unknown
+Observation history write failed; next cycle will retry
+Observation journal import failed; collection continues
+Container inventory unavailable; node resource values remain unknown
+Observation history write failed; next cycle will retry
+Container inventory unavailable; node resource values remain unknown
+INFO:     127.0.0.1:55958 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61515 - "POST /api/intervals HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61524 - "GET /api/intervals/c310318b-6d93-4427-908a-8b7daf370878/export HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61532 - "GET /api/intervals/c310318b-6d93-4427-908a-8b7daf370878/export HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51369 - "GET /api/status HTTP/1.1" 200 OK
+Container inventory unavailable; node resource values remain unknown
+Container inventory unavailable; node resource values remain unknown

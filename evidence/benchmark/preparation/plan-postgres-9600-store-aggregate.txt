@@ -1,0 +1,37 @@
+GroupAggregate (actual time=0.233..0.233 rows=1.00 loops=1)
+  Output: o.store_id, count(DISTINCT o.order_id), COALESCE(sum((i.unit_price * (i.quantity)::numeric)), '0'::numeric)
+  Buffers: shared hit=18
+  ->  Sort (actual time=0.169..0.180 rows=600.00 loops=1)
+        Output: o.store_id, o.order_id, i.unit_price, i.quantity
+        Sort Key: o.order_id
+        Sort Method: quicksort  Memory: 53kB
+        Buffers: shared hit=18
+        ->  Hash Join (actual time=0.050..0.111 rows=600.00 loops=1)
+              Output: o.store_id, o.order_id, i.unit_price, i.quantity
+              Inner Unique: true
+              Hash Cond: (i.order_id = o.order_id)
+              Buffers: shared hit=18
+              ->  Bitmap Heap Scan on shop.order_items i (actual time=0.019..0.037 rows=600.00 loops=1)
+                    Output: i.store_id, i.order_id, i.line_no, i.product_id, i.title, i.quantity, i.unit_price
+                    Recheck Cond: (i.store_id = '1'::smallint)
+                    Heap Blocks: exact=7
+                    Buffers: shared hit=13
+                    ->  Bitmap Index Scan on order_items_pkey (actual time=0.015..0.015 rows=600.00 loops=1)
+                          Index Cond: (i.store_id = '1'::smallint)
+                          Index Searches: 1
+                          Buffers: shared hit=6
+              ->  Hash (actual time=0.030..0.031 rows=300.00 loops=1)
+                    Output: o.store_id, o.order_id
+                    Buckets: 1024  Batches: 1  Memory Usage: 24kB
+                    Buffers: shared hit=5
+                    ->  Bitmap Heap Scan on shop.orders o (actual time=0.009..0.019 rows=300.00 loops=1)
+                          Output: o.store_id, o.order_id
+                          Recheck Cond: (o.store_id = '1'::smallint)
+                          Heap Blocks: exact=3
+                          Buffers: shared hit=5
+                          ->  Bitmap Index Scan on orders_store_id_customer_id_idx (actual time=0.005..0.005 rows=300.00 loops=1)
+                                Index Cond: (o.store_id = '1'::smallint)
+                                Index Searches: 1
+                                Buffers: shared hit=2
+Planning Time: 0.046 ms
+Execution Time: 0.274 ms

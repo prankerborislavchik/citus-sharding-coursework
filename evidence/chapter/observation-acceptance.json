@@ -1,0 +1,85 @@
+{
+  "started_at": "2026-10-22T20:55:57.024724+00:00",
+  "cluster": "coursework-observation-check",
+  "coordinator_port": 60432,
+  "checks": {
+    "web_down": {
+      "value": 0.0,
+      "status": "failed",
+      "observed_at": "2026-10-22 20:56:00.499357+00:00",
+      "details": {
+        "reason": "request_failed",
+        "source": "http-health"
+      }
+    },
+    "history_during_web_down": {
+      "dashboard": 200,
+      "history_query": 200,
+      "history_requests": 172
+    },
+    "coordinator_down": {
+      "value": 0.0,
+      "status": "failed",
+      "observed_at": "2026-10-22 20:56:10.534567+00:00",
+      "details": {
+        "reason": "connection_or_query_failed",
+        "source": "tcp-select-1"
+      }
+    },
+    "worker_during_coordinator_down": {
+      "value": 1.0,
+      "status": "ok",
+      "observed_at": "2026-10-22 20:56:10.947638+00:00",
+      "details": {
+        "source": "container-local-select-1"
+      }
+    },
+    "coordinator_cpu_down": {
+      "value": null,
+      "status": "unknown",
+      "observed_at": "2026-10-22 20:56:17.938106+00:00",
+      "details": {
+        "source": "docker-stats",
+        "container_state": "exited"
+      }
+    },
+    "history_during_coordinator_down": {
+      "dashboard": 200,
+      "history_query": 200,
+      "history_requests": 176
+    },
+    "failed_shop_request": {
+      "status": 503,
+      "observation_id": "c8898703-f637-4151-a650-dc47a94af100"
+    },
+    "grafana_during_collector_gap": {
+      "dashboard": 200,
+      "history_query": 200,
+      "history_requests": 178
+    },
+    "collector_gap_seconds": "22.382093",
+    "control_correlation": {
+      "run_id": "check-51a1ade05fd240c5bef66299c8a00e97",
+      "sent": 43,
+      "recorded": 43,
+      "matching_statuses": true,
+      "codes": {
+        "200": 27,
+        "201": 8,
+        "422": 8
+      }
+    },
+    "restart_archive_identical": true,
+    "grafana_reader_cannot_write": true
+  },
+  "interval": {
+    "id": "b9c8fae0-33e4-4b8a-8f1b-398f36e9bf1d",
+    "name": "A5 · нагрузка, независимость, разрыв",
+    "start_at": "2026-10-22T20:55:44.235789+00:00",
+    "end_at": "2026-10-22T20:56:50.503170+00:00",
+    "created_at": "2026-10-22T20:56:50.510938+00:00",
+    "grafana_url": "http://127.0.0.1:3005/d/citus-observation?from=1792702544235&to=1792702610503"
+  },
+  "archive_sha256": "a909ee64d91b436ffee59e065e7f2127e67fb289b92bc73cb33edcb1acf4db92",
+  "finished_at": "2026-10-22T20:57:14.987500+00:00"
+}

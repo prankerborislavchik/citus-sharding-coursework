@@ -1,0 +1,108 @@
+{
+  "run": "integrated-20261023T114557Z",
+  "started_at": "2026-10-23T11:45:57.348644+00:00",
+  "checks": [
+    {
+      "name": "isolated port",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "coordinator health contract",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "queue completes normal order",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "receipt replay preserves one order",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "different intent cannot reuse key",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "operation idempotency start",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "receipts": [
+    {
+      "store_id": 1,
+      "id": "bc260c32-15ca-4d3c-afd9-b765a4206c25",
+      "body": {
+        "idempotency_key": "bc260c32-15ca-4d3c-afd9-b765a4206c25",
+        "customer_id": 1,
+        "items": [
+          {
+            "product_id": 1,
+            "quantity": 1
+          }
+        ],
+        "expected_total": "9.99"
+      },
+      "accepted": {
+        "request_id": "bc260c32-15ca-4d3c-afd9-b765a4206c25",
+        "store_id": 1,
+        "customer_id": 1,
+        "status": "queued",
+        "accepted_at": "2026-10-23T11:46:34.402025+00:00",
+        "expires_at": "2026-10-23T11:48:34.402025+00:00",
+        "updated_at": "2026-10-23T11:46:34.402037+00:00",
+        "items": [
+          {
+            "title": "Essence Mascara Lash Princess",
+            "quantity": 1,
+            "line_total": "9.99",
+            "product_id": 1,
+            "unit_price": "9.99"
+          }
+        ],
+        "first_attempt_at": null,
+        "decided_at": null,
+        "resolved_at": null,
+        "total": "9.99",
+        "order_id": null,
+        "attempts": 0,
+        "cancel_requested": false,
+        "terminal": false,
+        "needs_reconciliation": false,
+        "reason": null
+      }
+    }
+  ],
+  "operations": [],
+  "orders": [
+    {
+      "store_id": 1,
+      "order_id": "bc260c32-15ca-4d3c-afd9-b765a4206c25",
+      "customer_id": 1,
+      "customer_name": "Покупатель 01 · магазин 01",
+      "status": "new",
+      "created_at": "2026-10-23T11:46:36.309862+00:00",
+      "items": [
+        {
+          "line_no": 1,
+          "product_id": 1,
+          "title": "Essence Mascara Lash Princess",
+          "quantity": 1,
+          "unit_price": "9.99",
+          "line_total": "9.99"
+        }
+      ],
+      "total": "9.99"
+    }
+  ],
+  "probes": [],
+  "success": false,
+  "error_type": "RuntimeError",
+  "error": "GET /api/cluster/operations/46eed97d-82d2-4d5c-a3ce-67ae788d44a2: HTTP 503 {\"error\":{\"code\":\"database_unavailable\",\"message\":\"Эта операция с данными временно недоступна. Другие магазины могут работать.\"}}",
+  "finished_at": "2026-10-23T11:47:24.115108+00:00"
+}

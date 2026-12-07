@@ -1,0 +1,35 @@
+PASS preserved intake c9a83c3d-2a62-4ac2-a88e-430a27dbfe5a
+PASS preserved intake 71b8738b-bc4e-4358-a969-28b4d8232e53
+PASS preserved intake 736fae90-e99e-46db-97f7-3a5a50c1c947
+PASS preserved intake 9a19b05f-bee7-43c5-829d-127386426ec9
+PASS preserved intake a83125f6-a594-40fd-9e32-b9f48f4692ef
+PASS preserved intake dcb12094-4296-40ac-b808-955999e73a74
+PASS prior real rebalance completed
+PASS operation idempotency drain
+PASS real drain running before API restart
+PASS fault refused while drain runs
+PASS history survives shop process loss
+PASS Grafana survives shop process loss
+PASS operation drain worker-1
+PASS operation idempotency remove
+PASS operation remove worker-1
+PASS operation idempotency stop
+PASS operation stop worker-1
+PASS two surviving workers after original node removal
+PASS accepted receipt remains unresolved during real worker fault
+PASS partial outage boundaries
+PASS new topology job refused during worker fault
+PASS unavailable outcome never claims cancellation
+PASS healthy queue completes while other worker is stopped
+PASS independent history available throughout worker outage
+PASS same worker container restored SQL
+PASS requested cancellation is terminal and creates no order
+PASS at least one deadline expires without late order
+PASS recovery cycle 1
+PASS recovery cycle 2
+PASS recovery cycle 3
+PASS all original rows and exact new orders preserved
+PASS outage preserves topology and exact rows
+PASS local receipts agree with colocated final fences
+PASS original A3 source unchanged
+RESULT <HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-integrated/evidence/integrated-20261023T115636Z

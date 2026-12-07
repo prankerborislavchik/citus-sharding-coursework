@@ -1,0 +1,18 @@
+{
+  "date": "2026-10-23",
+  "environment": "http://127.0.0.1:8080/?store=1",
+  "method": "Actual UI actions via cua_repl, no mocked API",
+  "receipt_id": "e50356ef-e16e-46d7-87da-a92e44ca9815",
+  "order_id": "e50356ef-e16e-46d7-87da-a92e44ca9815",
+  "store_id": 1,
+  "customer_id": 1,
+  "items": [{"product_id": 1, "name": "Essence Mascara Lash Princess", "quantity": 1, "unit_price": "9.99"}],
+  "total": "9.99",
+  "currency": "USD",
+  "checks": ["Empty cart -> add one item -> select customer -> click confirm once", "Receipt displayed completed and saved order", "Fresh page reload retained same receipt/order ID in recent orders", "Opened saved order after reload: same customer, item, quantity and DB total"],
+  "ui_accepted_time": "2026-10-23 15:16 Europe/Moscow (minute precision)",
+  "http_202_body_captured_by_browser": false,
+  "additional_sql_verification": "Integration agent records final ledger independently",
+  "screenshots": ["screenshots/05-ui-order-completed.png", "screenshots/06-ui-order-after-reload.png"],
+  "scope": "One additional order, excluded from the main scenario's 13 receipts/8 orders. No second submission after reload."
+}

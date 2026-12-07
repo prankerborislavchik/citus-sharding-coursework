@@ -1,0 +1,306 @@
+Sort (actual time=7.868..7.870 rows=32.00 loops=1)
+  Output: remote_scan.store_id, remote_scan.orders, remote_scan.revenue
+  Sort Key: remote_scan.store_id
+  Sort Method: quicksort  Memory: 26kB
+  Buffers: shared hit=3
+  ->  Custom Scan (Citus Adaptive) (actual time=7.832..7.835 rows=32.00 loops=1)
+        Output: remote_scan.store_id, remote_scan.orders, remote_scan.revenue
+        Task Count: 16
+        Tuple data received from nodes: 826 bytes
+        Tasks Shown: All
+        ->  Task
+              Query: SELECT store_id, count(DISTINCT order_id) AS orders, sum(((quantity)::numeric OPERATOR(pg_catalog.*) unit_price)) AS revenue FROM shop.order_items_102435 order_items WHERE true GROUP BY store_id
+              Tuple data received from node: 130 bytes
+              Node: host=worker-1 port=5432 dbname=citus_pilot
+              ->  GroupAggregate (actual time=0.343..1.435 rows=5.00 loops=1)
+                    Output: store_id, count(DISTINCT order_id), sum(((quantity)::numeric * unit_price))
+                    Group Key: order_items.store_id
+                    Buffers: shared hit=1341
+                    ->  Index Scan using order_items_pkey_102435 on shop.order_items_102435 order_items (actual time=0.013..0.765 rows=3000.00 loops=1)
+                          Output: store_id, order_id, line_no, product_id, title, quantity, unit_price
+                          Index Searches: 1
+                          Buffers: shared hit=1341
+                  Planning:
+                    Buffers: shared hit=3
+                  Planning Time: 0.089 ms
+                  Execution Time: 1.461 ms
+        ->  Task
+              Query: SELECT store_id, count(DISTINCT order_id) AS orders, sum(((quantity)::numeric OPERATOR(pg_catalog.*) unit_price)) AS revenue FROM shop.order_items_102449 order_items WHERE true GROUP BY store_id
+              Tuple data received from node: 104 bytes
+              Node: host=worker-1 port=5432 dbname=citus_pilot
+              ->  GroupAggregate (actual time=0.243..1.084 rows=4.00 loops=1)
+                    Output: store_id, count(DISTINCT order_id), sum(((quantity)::numeric * unit_price))
+                    Group Key: order_items.store_id
+                    Buffers: shared hit=1059
+                    ->  Index Scan using order_items_pkey_102449 on shop.order_items_102449 order_items (actual time=0.025..0.584 rows=2400.00 loops=1)
+                          Output: store_id, order_id, line_no, product_id, title, quantity, unit_price
+                          Index Searches: 1
+                          Buffers: shared hit=1059
+                  Planning:
+                    Buffers: shared hit=6
+                  Planning Time: 0.067 ms
+                  Execution Time: 1.099 ms
+        ->  Task
+              Query: SELECT store_id, count(DISTINCT order_id) AS orders, sum(((quantity)::numeric OPERATOR(pg_catalog.*) unit_price)) AS revenue FROM shop.order_items_102439 order_items WHERE true GROUP BY store_id
+              Tuple data received from node: 104 bytes
+              Node: host=worker-1 port=5432 dbname=citus_pilot
+              ->  GroupAggregate (actual time=0.321..1.040 rows=4.00 loops=1)
+                    Output: store_id, count(DISTINCT order_id), sum(((quantity)::numeric * unit_price))
+                    Group Key: order_items.store_id
+                    Buffers: shared hit=1059
+                    ->  Index Scan using order_items_pkey_102439 on shop.order_items_102439 order_items (actual time=0.030..0.561 rows=2400.00 loops=1)
+                          Output: store_id, order_id, line_no, product_id, title, quantity, unit_price
+                          Index Searches: 1
+                          Buffers: shared hit=1059
+                  Planning:
+                    Buffers: shared hit=6
+                  Planning Time: 0.110 ms
+                  Execution Time: 1.089 ms
+        ->  Task
+              Query: SELECT store_id, count(DISTINCT order_id) AS orders, sum(((quantity)::numeric OPERATOR(pg_catalog.*) unit_price)) AS revenue FROM shop.order_items_102450 order_items WHERE true GROUP BY store_id
+              Tuple data received from node: 104 bytes
+              Node: host=worker-2 port=5432 dbname=citus_pilot
+              ->  GroupAggregate (actual time=0.346..1.036 rows=4.00 loops=1)
+                    Output: store_id, count(DISTINCT order_id), sum(((quantity)::numeric * unit_price))
+                    Group Key: order_items.store_id
+                    Buffers: shared hit=1058
+                    ->  Index Scan using order_items_pkey_102450 on shop.order_items_102450 order_items (actual time=0.044..0.573 rows=2400.00 loops=1)
+                          Output: store_id, order_id, line_no, product_id, title, quantity, unit_price
+                          Index Searches: 1
+                          Buffers: shared hit=1058
+                  Planning:
+                    Buffers: shared hit=22
+                  Planning Time: 0.186 ms
+                  Execution Time: 1.065 ms
+        ->  Task
+              Query: SELECT store_id, count(DISTINCT order_id) AS orders, sum(((quantity)::numeric OPERATOR(pg_catalog.*) unit_price)) AS revenue FROM shop.order_items_102436 order_items WHERE true GROUP BY store_id
+              Tuple data received from node: 78 bytes
+              Node: host=worker-2 port=5432 dbname=citus_pilot
+              ->  GroupAggregate (actual time=0.397..0.907 rows=3.00 loops=1)
+                    Output: store_id, count(DISTINCT order_id), sum(((quantity)::numeric * unit_price))
+                    Group Key: order_items.store_id
+                    Buffers: shared hit=793
+                    ->  Index Scan using order_items_pkey_102436 on shop.order_items_102436 order_items (actual time=0.098..0.500 rows=1800.00 loops=1)
+                          Output: store_id, order_id, line_no, product_id, title, quantity, unit_price
+                          Index Searches: 1
+                          Buffers: shared hit=793
+                  Planning:
+                    Buffers: shared hit=22
+                  Planning Time: 0.162 ms
+                  Execution Time: 0.927 ms
+        ->  Task
+              Query: SELECT store_id, count(DISTINCT order_id) AS orders, sum(((quantity)::numeric OPERATOR(pg_catalog.*) unit_price)) AS revenue FROM shop.order_items_102445 order_items WHERE true GROUP BY store_id
+              Tuple data received from node: 50 bytes
+              Node: host=worker-1 port=5432 dbname=citus_pilot
+              ->  GroupAggregate (actual time=0.714..0.891 rows=2.00 loops=1)
+                    Output: store_id, count(DISTINCT order_id), sum(((quantity)::numeric * unit_price))
+                    Group Key: order_items.store_id
+                    Buffers: shared hit=30
+                    ->  Sort (actual time=0.543..0.600 rows=1200.00 loops=1)
+                          Output: store_id, order_id, quantity, unit_price
+                          Sort Key: order_items.store_id, order_items.order_id
+                          Sort Method: quicksort  Memory: 105kB
+                          Buffers: shared hit=30
+                          ->  Seq Scan on shop.order_items_102445 order_items (actual time=0.007..0.135 rows=1200.00 loops=1)
+                                Output: store_id, order_id, quantity, unit_price
+                                Buffers: shared hit=24
+                  Planning:
+                    Buffers: shared hit=22
+                  Planning Time: 0.131 ms
+                  Execution Time: 0.922 ms
+        ->  Task
+              Query: SELECT store_id, count(DISTINCT order_id) AS orders, sum(((quantity)::numeric OPERATOR(pg_catalog.*) unit_price)) AS revenue FROM shop.order_items_102447 order_items WHERE true GROUP BY store_id
+              Tuple data received from node: 76 bytes
+              Node: host=worker-1 port=5432 dbname=citus_pilot
+              ->  GroupAggregate (actual time=0.230..0.713 rows=3.00 loops=1)
+                    Output: store_id, count(DISTINCT order_id), sum(((quantity)::numeric * unit_price))
+                    Group Key: order_items.store_id
+                    Buffers: shared hit=811
+                    ->  Index Scan using order_items_pkey_102447 on shop.order_items_102447 order_items (actual time=0.018..0.362 rows=1800.00 loops=1)
+                          Output: store_id, order_id, line_no, product_id, title, quantity, unit_price
+                          Index Searches: 1
+                          Buffers: shared hit=811
+                  Planning:
+                    Buffers: shared hit=6
+                  Planning Time: 0.085 ms
+                  Execution Time: 0.729 ms
+        ->  Task
+              Query: SELECT store_id, count(DISTINCT order_id) AS orders, sum(((quantity)::numeric OPERATOR(pg_catalog.*) unit_price)) AS revenue FROM shop.order_items_102444 order_items WHERE true GROUP BY store_id
+              Tuple data received from node: 26 bytes
+              Node: host=worker-2 port=5432 dbname=citus_pilot
+              ->  GroupAggregate (actual time=0.429..0.429 rows=1.00 loops=1)
+                    Output: store_id, count(DISTINCT order_id), sum(((quantity)::numeric * unit_price))
+                    Group Key: order_items.store_id
+                    Buffers: shared hit=13
+                    ->  Sort (actual time=0.272..0.298 rows=600.00 loops=1)
+                          Output: store_id, order_id, quantity, unit_price
+                          Sort Key: order_items.store_id, order_items.order_id
+                          Sort Method: quicksort  Memory: 53kB
+                          Buffers: shared hit=13
+                          ->  Seq Scan on shop.order_items_102444 order_items (actual time=0.006..0.056 rows=600.00 loops=1)
+                                Output: store_id, order_id, quantity, unit_price
+                                Buffers: shared hit=7
+                  Planning:
+                    Buffers: shared hit=22
+                  Planning Time: 0.152 ms
+                  Execution Time: 0.454 ms
+        ->  Task
+              Query: SELECT store_id, count(DISTINCT order_id) AS orders, sum(((quantity)::numeric OPERATOR(pg_catalog.*) unit_price)) AS revenue FROM shop.order_items_102438 order_items WHERE true GROUP BY store_id
+              Tuple data received from node: 26 bytes
+              Node: host=worker-2 port=5432 dbname=citus_pilot
+              ->  GroupAggregate (actual time=0.390..0.391 rows=1.00 loops=1)
+                    Output: store_id, count(DISTINCT order_id), sum(((quantity)::numeric * unit_price))
+                    Group Key: order_items.store_id
+                    Buffers: shared hit=13
+                    ->  Sort (actual time=0.247..0.273 rows=600.00 loops=1)
+                          Output: store_id, order_id, quantity, unit_price
+                          Sort Key: order_items.store_id, order_items.order_id
+                          Sort Method: quicksort  Memory: 53kB
+                          Buffers: shared hit=13
+                          ->  Seq Scan on shop.order_items_102438 order_items (actual time=0.007..0.059 rows=600.00 loops=1)
+                                Output: store_id, order_id, quantity, unit_price
+                                Buffers: shared hit=7
+                  Planning:
+                    Buffers: shared hit=6
+                  Planning Time: 0.085 ms
+                  Execution Time: 0.419 ms
+        ->  Task
+              Query: SELECT store_id, count(DISTINCT order_id) AS orders, sum(((quantity)::numeric OPERATOR(pg_catalog.*) unit_price)) AS revenue FROM shop.order_items_102437 order_items WHERE true GROUP BY store_id
+              Tuple data received from node: 26 bytes
+              Node: host=worker-1 port=5432 dbname=citus_pilot
+              ->  GroupAggregate (actual time=0.387..0.387 rows=1.00 loops=1)
+                    Output: store_id, count(DISTINCT order_id), sum(((quantity)::numeric * unit_price))
+                    Group Key: order_items.store_id
+                    Buffers: shared hit=10
+                    ->  Sort (actual time=0.226..0.251 rows=600.00 loops=1)
+                          Output: store_id, order_id, quantity, unit_price
+                          Sort Key: order_items.store_id, order_items.order_id
+                          Sort Method: quicksort  Memory: 53kB
+                          Buffers: shared hit=10
+                          ->  Seq Scan on shop.order_items_102437 order_items (actual time=0.007..0.048 rows=600.00 loops=1)
+                                Output: store_id, order_id, quantity, unit_price
+                                Buffers: shared hit=7
+                  Planning:
+                    Buffers: shared hit=6
+                  Planning Time: 0.091 ms
+                  Execution Time: 0.404 ms
+        ->  Task
+              Query: SELECT store_id, count(DISTINCT order_id) AS orders, sum(((quantity)::numeric OPERATOR(pg_catalog.*) unit_price)) AS revenue FROM shop.order_items_102446 order_items WHERE true GROUP BY store_id
+              Tuple data received from node: 26 bytes
+              Node: host=worker-2 port=5432 dbname=citus_pilot
+              ->  GroupAggregate (actual time=0.333..0.333 rows=1.00 loops=1)
+                    Output: store_id, count(DISTINCT order_id), sum(((quantity)::numeric * unit_price))
+                    Group Key: order_items.store_id
+                    Buffers: shared hit=7
+                    ->  Sort (actual time=0.198..0.220 rows=600.00 loops=1)
+                          Output: store_id, order_id, quantity, unit_price
+                          Sort Key: order_items.store_id, order_items.order_id
+                          Sort Method: quicksort  Memory: 53kB
+                          Buffers: shared hit=7
+                          ->  Seq Scan on shop.order_items_102446 order_items (actual time=0.007..0.049 rows=600.00 loops=1)
+                                Output: store_id, order_id, quantity, unit_price
+                                Buffers: shared hit=7
+                  Planning:
+                    Buffers: shared hit=6
+                  Planning Time: 0.097 ms
+                  Execution Time: 0.374 ms
+        ->  Task
+              Query: SELECT store_id, count(DISTINCT order_id) AS orders, sum(((quantity)::numeric OPERATOR(pg_catalog.*) unit_price)) AS revenue FROM shop.order_items_102441 order_items WHERE true GROUP BY store_id
+              Tuple data received from node: 24 bytes
+              Node: host=worker-1 port=5432 dbname=citus_pilot
+              ->  GroupAggregate (actual time=0.339..0.340 rows=1.00 loops=1)
+                    Output: store_id, count(DISTINCT order_id), sum(((quantity)::numeric * unit_price))
+                    Group Key: order_items.store_id
+                    Buffers: shared hit=7
+                    ->  Sort (actual time=0.212..0.233 rows=600.00 loops=1)
+                          Output: store_id, order_id, quantity, unit_price
+                          Sort Key: order_items.store_id, order_items.order_id
+                          Sort Method: quicksort  Memory: 53kB
+                          Buffers: shared hit=7
+                          ->  Seq Scan on shop.order_items_102441 order_items (actual time=0.008..0.062 rows=600.00 loops=1)
+                                Output: store_id, order_id, quantity, unit_price
+                                Buffers: shared hit=7
+                  Planning:
+                    Buffers: shared hit=6
+                  Planning Time: 0.085 ms
+                  Execution Time: 0.356 ms
+        ->  Task
+              Query: SELECT store_id, count(DISTINCT order_id) AS orders, sum(((quantity)::numeric OPERATOR(pg_catalog.*) unit_price)) AS revenue FROM shop.order_items_102440 order_items WHERE true GROUP BY store_id
+              Tuple data received from node: 26 bytes
+              Node: host=worker-2 port=5432 dbname=citus_pilot
+              ->  GroupAggregate (actual time=0.332..0.332 rows=1.00 loops=1)
+                    Output: store_id, count(DISTINCT order_id), sum(((quantity)::numeric * unit_price))
+                    Group Key: order_items.store_id
+                    Buffers: shared hit=7
+                    ->  Sort (actual time=0.203..0.225 rows=600.00 loops=1)
+                          Output: store_id, order_id, quantity, unit_price
+                          Sort Key: order_items.store_id, order_items.order_id
+                          Sort Method: quicksort  Memory: 53kB
+                          Buffers: shared hit=7
+                          ->  Seq Scan on shop.order_items_102440 order_items (actual time=0.006..0.057 rows=600.00 loops=1)
+                                Output: store_id, order_id, quantity, unit_price
+                                Buffers: shared hit=7
+                  Planning:
+                    Buffers: shared hit=6
+                  Planning Time: 0.090 ms
+                  Execution Time: 0.347 ms
+        ->  Task
+              Query: SELECT store_id, count(DISTINCT order_id) AS orders, sum(((quantity)::numeric OPERATOR(pg_catalog.*) unit_price)) AS revenue FROM shop.order_items_102442 order_items WHERE true GROUP BY store_id
+              Tuple data received from node: 26 bytes
+              Node: host=worker-2 port=5432 dbname=citus_pilot
+              ->  GroupAggregate (actual time=0.333..0.333 rows=1.00 loops=1)
+                    Output: store_id, count(DISTINCT order_id), sum(((quantity)::numeric * unit_price))
+                    Group Key: order_items.store_id
+                    Buffers: shared hit=7
+                    ->  Sort (actual time=0.210..0.232 rows=600.00 loops=1)
+                          Output: store_id, order_id, quantity, unit_price
+                          Sort Key: order_items.store_id, order_items.order_id
+                          Sort Method: quicksort  Memory: 53kB
+                          Buffers: shared hit=7
+                          ->  Seq Scan on shop.order_items_102442 order_items (actual time=0.005..0.053 rows=600.00 loops=1)
+                                Output: store_id, order_id, quantity, unit_price
+                                Buffers: shared hit=7
+                  Planning:
+                    Buffers: shared hit=6
+                  Planning Time: 0.106 ms
+                  Execution Time: 0.346 ms
+        ->  Task
+              Query: SELECT store_id, count(DISTINCT order_id) AS orders, sum(((quantity)::numeric OPERATOR(pg_catalog.*) unit_price)) AS revenue FROM shop.order_items_102443 order_items WHERE true GROUP BY store_id
+              Tuple data received from node: 0 bytes
+              Node: host=worker-1 port=5432 dbname=citus_pilot
+              ->  GroupAggregate (actual time=0.039..0.039 rows=0.00 loops=1)
+                    Output: store_id, count(DISTINCT order_id), sum(((quantity)::numeric * unit_price))
+                    Group Key: order_items.store_id
+                    Buffers: shared hit=6
+                    ->  Sort (actual time=0.038..0.039 rows=0.00 loops=1)
+                          Output: store_id, order_id, quantity, unit_price
+                          Sort Key: order_items.store_id, order_items.order_id
+                          Sort Method: quicksort  Memory: 25kB
+                          Buffers: shared hit=6
+                          ->  Seq Scan on shop.order_items_102443 order_items (actual time=0.003..0.003 rows=0.00 loops=1)
+                                Output: store_id, order_id, quantity, unit_price
+                  Planning:
+                    Buffers: shared hit=26
+                  Planning Time: 0.151 ms
+                  Execution Time: 0.075 ms
+        ->  Task
+              Query: SELECT store_id, count(DISTINCT order_id) AS orders, sum(((quantity)::numeric OPERATOR(pg_catalog.*) unit_price)) AS revenue FROM shop.order_items_102448 order_items WHERE true GROUP BY store_id
+              Tuple data received from node: 0 bytes
+              Node: host=worker-2 port=5432 dbname=citus_pilot
+              ->  GroupAggregate (actual time=0.006..0.006 rows=0.00 loops=1)
+                    Output: store_id, count(DISTINCT order_id), sum(((quantity)::numeric * unit_price))
+                    Group Key: order_items.store_id
+                    ->  Sort (actual time=0.006..0.006 rows=0.00 loops=1)
+                          Output: store_id, order_id, quantity, unit_price
+                          Sort Key: order_items.store_id, order_items.order_id
+                          Sort Method: quicksort  Memory: 25kB
+                          ->  Seq Scan on shop.order_items_102448 order_items (actual time=0.001..0.001 rows=0.00 loops=1)
+                                Output: store_id, order_id, quantity, unit_price
+                  Planning:
+                    Buffers: shared hit=6
+                  Planning Time: 0.064 ms
+                  Execution Time: 0.025 ms
+Planning:
+  Buffers: shared hit=3
+Planning Time: 0.326 ms
+Execution Time: 7.909 ms

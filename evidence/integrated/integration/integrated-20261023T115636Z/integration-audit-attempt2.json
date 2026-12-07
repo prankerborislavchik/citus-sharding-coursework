@@ -1,0 +1,15 @@
+{
+  "started_at": "2026-10-23T12:09:10.383701+00:00",
+  "checks": [
+    {
+      "name": "functional stage completed",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "correlations": [],
+  "success": false,
+  "error_type": "ConnectionTimeout",
+  "error": "connection timeout expired",
+  "finished_at": "2026-10-23T12:09:13.523625+00:00"
+}

@@ -1,0 +1,7 @@
+PASS response IDs correlate with exact persisted HTTP records
+PASS coordinator failure target identity
+PASS independent history and Grafana remain available without Citus coordinator
+PASS source outage does not erase retained queue history
+PASS coordinator restoration preserves exact rows and placements
+PASS same coordinator container and volume restored
+PASS source projection resumes after coordinator recovery

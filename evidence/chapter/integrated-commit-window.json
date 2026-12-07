@@ -1,0 +1,67 @@
+[
+  {
+    "read_completed_at": "2026-10-23T11:52:59.803046+00:00",
+    "receipts": [
+      {
+        "request_id": "dcb12094-4296-40ac-b808-955999e73a74",
+        "store_id": 6,
+        "order_id": "dcb12094-4296-40ac-b808-955999e73a74",
+        "accepted_at": "2026-10-23 11:52:15.963742+00:00",
+        "resolved_at": "2026-10-23 11:52:25.407599+00:00"
+      },
+      {
+        "request_id": "71b8738b-bc4e-4358-a969-28b4d8232e53",
+        "store_id": 2,
+        "order_id": "71b8738b-bc4e-4358-a969-28b4d8232e53",
+        "accepted_at": "2026-10-23 11:51:59.616920+00:00",
+        "resolved_at": "2026-10-23 11:52:23.776781+00:00"
+      },
+      {
+        "request_id": "a83125f6-a594-40fd-9e32-b9f48f4692ef",
+        "store_id": 5,
+        "order_id": "a83125f6-a594-40fd-9e32-b9f48f4692ef",
+        "accepted_at": "2026-10-23 11:52:14.904555+00:00",
+        "resolved_at": "2026-10-23 11:52:21.620389+00:00"
+      },
+      {
+        "request_id": "9a19b05f-bee7-43c5-829d-127386426ec9",
+        "store_id": 3,
+        "order_id": "9a19b05f-bee7-43c5-829d-127386426ec9",
+        "accepted_at": "2026-10-23 11:51:59.993738+00:00",
+        "resolved_at": "2026-10-23 11:52:19.138267+00:00"
+      },
+      {
+        "request_id": "736fae90-e99e-46db-97f7-3a5a50c1c947",
+        "store_id": 1,
+        "order_id": "736fae90-e99e-46db-97f7-3a5a50c1c947",
+        "accepted_at": "2026-10-23 11:51:59.989774+00:00",
+        "resolved_at": "2026-10-23 11:52:17.904155+00:00"
+      },
+      {
+        "request_id": "c9a83c3d-2a62-4ac2-a88e-430a27dbfe5a",
+        "store_id": 1,
+        "order_id": "c9a83c3d-2a62-4ac2-a88e-430a27dbfe5a",
+        "accepted_at": "2026-10-23 11:50:59.875594+00:00",
+        "resolved_at": "2026-10-23 11:51:10.328165+00:00"
+      },
+      {
+        "request_id": "bc260c32-15ca-4d3c-afd9-b765a4206c25",
+        "store_id": 1,
+        "order_id": "bc260c32-15ca-4d3c-afd9-b765a4206c25",
+        "accepted_at": "2026-10-23 11:46:34.402025+00:00",
+        "resolved_at": "2026-10-23 11:46:36.415123+00:00"
+      }
+    ],
+    "read_jobs_at": "2026-10-23T11:53:00.506912+00:00",
+    "running_jobs": [
+      {
+        "job_id": 1,
+        "state": "running",
+        "job_type": "rebalance",
+        "description": "Rebalance all colocation groups",
+        "started_at": "2026-10-23 11:52:07.890872+00:00",
+        "finished_at": null
+      }
+    ]
+  }
+]

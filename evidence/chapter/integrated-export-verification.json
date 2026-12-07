@@ -1,0 +1,55 @@
+{
+  "equal_exports": true,
+  "sha256": "e4f9d38a78a10d18bc0c3a77faa154676c0707e707b1915ab2d0b1013e2b10f9",
+  "bytes": 139495,
+  "manifest": {
+    "format_version": 1,
+    "journal_import_before_snapshot": {
+      "read": 2,
+      "invalid": 0,
+      "pending_bytes": 0
+    },
+    "interval": {
+      "id": "c310318b-6d93-4427-908a-8b7daf370878",
+      "name": "Integrated A4-A5-A7 2026-10-23",
+      "start_at": "2026-10-23 11:49:21+00:00",
+      "end_at": "2026-10-23 12:14:31+00:00",
+      "created_at": "2026-10-23 12:19:40.864685+00:00"
+    },
+    "exported_at": "2026-10-23 12:19:40.994760+00:00",
+    "range": "[start_at, end_at)",
+    "request_time": "started_at",
+    "queue_time": "accepted_at OR resolved_at in interval; current source projection as last observed before export",
+    "counts": {
+      "requests": 921,
+      "samples": 3061,
+      "events": 203,
+      "queue_requests": 13
+    },
+    "snapshot": "Immutable first export of observations already ingested. Late arrivals are not added to this archive."
+  },
+  "changed_dashboard_queries": [
+    {
+      "rows": 203,
+      "columns": [
+        "time",
+        "text",
+        "tags"
+      ]
+    },
+    {
+      "rows": 203,
+      "columns": [
+        "Время",
+        "Источник",
+        "Тип",
+        "Событие",
+        "Действие",
+        "Узел",
+        "Статус",
+        "ID операции",
+        "ID события"
+      ]
+    }
+  ]
+}

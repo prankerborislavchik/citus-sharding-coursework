@@ -1,0 +1,149 @@
+{
+  "success": true,
+  "parameters": {
+    "stores": 32,
+    "customers_per_store": 50,
+    "orders_per_store": 300,
+    "catalog_products": 194,
+    "shards": 16
+  },
+  "catalog_sha256": "69d81887975f88e0c9d11598f358a1cccc805ac63450283a94ad201fdac16b1c",
+  "stages": {
+    "ordinary_copy": {
+      "baseline": {
+        "order_statuses": {
+          "rows": 3,
+          "sha256": "6693ffd943d3996f261c2230ff8ac1ed7b4a9204e80b44f17ecca7d47975ce14"
+        },
+        "product_categories": {
+          "rows": 24,
+          "sha256": "ced8ff3a4e432d1320d2003aa591964e0b23bbb1185fa4e33653ecc82c95aa20"
+        },
+        "stores": {
+          "rows": 32,
+          "sha256": "afb8fd37caf5c05cfa47606e9de3a5b4b4ed18c6ab5c733cbdae8612c4dfc50c"
+        },
+        "customers": {
+          "rows": 1600,
+          "sha256": "71ba720085a763107304557c529367cc1fa07e0920f3cd5a83ccbfe339873cf7"
+        },
+        "products": {
+          "rows": 6208,
+          "sha256": "74d5a94ace81de15fed463a1abcac79565de10f52d02b2435cb86cfd15be254d"
+        },
+        "orders": {
+          "rows": 9600,
+          "sha256": "e758cd8f58677608f3d715cbbc06b22c8dc1da48ce192219ea3c59350dccc7d2"
+        },
+        "order_items": {
+          "rows": 19200,
+          "sha256": "ce6058a0bfe1e4f211f3b2f7e4f9d04f27267c18ee4642dd5c64570ac40f0239"
+        },
+        "revenue": "75488596.40"
+      },
+      "shop": {
+        "order_statuses": {
+          "rows": 3,
+          "sha256": "6693ffd943d3996f261c2230ff8ac1ed7b4a9204e80b44f17ecca7d47975ce14"
+        },
+        "product_categories": {
+          "rows": 24,
+          "sha256": "ced8ff3a4e432d1320d2003aa591964e0b23bbb1185fa4e33653ecc82c95aa20"
+        },
+        "stores": {
+          "rows": 32,
+          "sha256": "afb8fd37caf5c05cfa47606e9de3a5b4b4ed18c6ab5c733cbdae8612c4dfc50c"
+        },
+        "customers": {
+          "rows": 1600,
+          "sha256": "71ba720085a763107304557c529367cc1fa07e0920f3cd5a83ccbfe339873cf7"
+        },
+        "products": {
+          "rows": 6208,
+          "sha256": "74d5a94ace81de15fed463a1abcac79565de10f52d02b2435cb86cfd15be254d"
+        },
+        "orders": {
+          "rows": 9600,
+          "sha256": "e758cd8f58677608f3d715cbbc06b22c8dc1da48ce192219ea3c59350dccc7d2"
+        },
+        "order_items": {
+          "rows": 19200,
+          "sha256": "ce6058a0bfe1e4f211f3b2f7e4f9d04f27267c18ee4642dd5c64570ac40f0239"
+        },
+        "revenue": "75488596.40"
+      },
+      "equal": true
+    },
+    "distributed": {
+      "shop": {
+        "order_statuses": {
+          "rows": 3,
+          "sha256": "6693ffd943d3996f261c2230ff8ac1ed7b4a9204e80b44f17ecca7d47975ce14"
+        },
+        "product_categories": {
+          "rows": 24,
+          "sha256": "ced8ff3a4e432d1320d2003aa591964e0b23bbb1185fa4e33653ecc82c95aa20"
+        },
+        "stores": {
+          "rows": 32,
+          "sha256": "afb8fd37caf5c05cfa47606e9de3a5b4b4ed18c6ab5c733cbdae8612c4dfc50c"
+        },
+        "customers": {
+          "rows": 1600,
+          "sha256": "71ba720085a763107304557c529367cc1fa07e0920f3cd5a83ccbfe339873cf7"
+        },
+        "products": {
+          "rows": 6208,
+          "sha256": "74d5a94ace81de15fed463a1abcac79565de10f52d02b2435cb86cfd15be254d"
+        },
+        "orders": {
+          "rows": 9600,
+          "sha256": "e758cd8f58677608f3d715cbbc06b22c8dc1da48ce192219ea3c59350dccc7d2"
+        },
+        "order_items": {
+          "rows": 19200,
+          "sha256": "ce6058a0bfe1e4f211f3b2f7e4f9d04f27267c18ee4642dd5c64570ac40f0239"
+        },
+        "revenue": "75488596.40"
+      },
+      "equal_to_baseline": true
+    }
+  },
+  "baseline_ordinary_before": true,
+  "ordinary_stage_committed": true,
+  "baseline_ordinary_after": true,
+  "invariants": {
+    "baseline": {
+      "orders_without_customer": 0,
+      "items_without_order": 0,
+      "items_without_product": 0,
+      "empty_orders": 0
+    },
+    "shop": {
+      "orders_without_customer": 0,
+      "items_without_order": 0,
+      "items_without_product": 0,
+      "empty_orders": 0
+    }
+  },
+  "plans": {
+    "store-orders": {
+      "query": "SELECT o.order_id,sum(i.quantity*i.unit_price) AS total FROM shop.orders o\n                           JOIN shop.order_items i USING(store_id,order_id)\n                           WHERE o.store_id=1 GROUP BY o.store_id,o.order_id ORDER BY o.order_id LIMIT 10",
+      "workers": [
+        "worker-1"
+      ]
+    },
+    "all-store-revenue": {
+      "query": "SELECT store_id,count(DISTINCT order_id) AS orders,sum(quantity*unit_price) AS revenue\n                               FROM shop.order_items GROUP BY store_id ORDER BY store_id",
+      "workers": [
+        "worker-1",
+        "worker-2"
+      ]
+    }
+  },
+  "foreign_keys": 8,
+  "versions": {
+    "postgres": "18.4",
+    "citus": "Citus 14.2.0 on aarch64-unknown-linux-gnu, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit"
+  }
+}

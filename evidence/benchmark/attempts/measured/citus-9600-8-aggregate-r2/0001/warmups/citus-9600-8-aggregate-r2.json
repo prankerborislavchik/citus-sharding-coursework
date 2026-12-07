@@ -1,0 +1,427 @@
+{
+  "client_cpu_metrics": [
+    {
+      "client_id": 0,
+      "pid": 54841,
+      "backend_pid": 224,
+      "started_perf": 219728.369220625,
+      "finished_perf": 219729.56511925,
+      "cpu_seconds": 0.001373000000000013,
+      "elapsed_seconds": 1.1958986250101589,
+      "cpu_ratio": 0.0011480906251467174
+    },
+    {
+      "client_id": 1,
+      "pid": 54842,
+      "backend_pid": 220,
+      "started_perf": 219728.369219625,
+      "finished_perf": 219729.463672291,
+      "cpu_seconds": 0.0012809999999999766,
+      "elapsed_seconds": 1.0944526660023257,
+      "cpu_ratio": 0.001170448060288479
+    },
+    {
+      "client_id": 2,
+      "pid": 54843,
+      "backend_pid": 227,
+      "started_perf": 219728.369250708,
+      "finished_perf": 219729.463892833,
+      "cpu_seconds": 0.0012439999999999951,
+      "elapsed_seconds": 1.0946421250118874,
+      "cpu_ratio": 0.0011364444795019064
+    },
+    {
+      "client_id": 3,
+      "pid": 54844,
+      "backend_pid": 225,
+      "started_perf": 219728.369244791,
+      "finished_perf": 219729.5540065,
+      "cpu_seconds": 0.0012520000000000031,
+      "elapsed_seconds": 1.184761708980659,
+      "cpu_ratio": 0.0010567525862033424
+    },
+    {
+      "client_id": 4,
+      "pid": 54845,
+      "backend_pid": 226,
+      "started_perf": 219728.369244916,
+      "finished_perf": 219729.572278041,
+      "cpu_seconds": 0.001361000000000001,
+      "elapsed_seconds": 1.2030331250280142,
+      "cpu_ratio": 0.0011313071699237778
+    },
+    {
+      "client_id": 5,
+      "pid": 54846,
+      "backend_pid": 221,
+      "started_perf": 219728.369247291,
+      "finished_perf": 219729.553482708,
+      "cpu_seconds": 0.001488000000000017,
+      "elapsed_seconds": 1.1842354169930331,
+      "cpu_ratio": 0.0012565069230730253
+    },
+    {
+      "client_id": 6,
+      "pid": 54847,
+      "backend_pid": 223,
+      "started_perf": 219728.369245833,
+      "finished_perf": 219729.552198208,
+      "cpu_seconds": 0.0013239999999999919,
+      "elapsed_seconds": 1.1829523750056978,
+      "cpu_ratio": 0.0011192335617007528
+    },
+    {
+      "client_id": 7,
+      "pid": 54848,
+      "backend_pid": 222,
+      "started_perf": 219728.369248541,
+      "finished_perf": 219729.564707708,
+      "cpu_seconds": 0.0013209999999999888,
+      "elapsed_seconds": 1.195459166978253,
+      "cpu_ratio": 0.0011050147395155819
+    }
+  ],
+  "generator_protocol": "spawn-per-client/v1",
+  "started_perf": 219728.3691655,
+  "connection_backend_pids": [
+    224,
+    220,
+    227,
+    225,
+    226,
+    221,
+    223,
+    222
+  ],
+  "elapsed_seconds": 1.2031125410285313,
+  "client_cpu_seconds": 0.010643999999999987,
+  "generator_cpu_ratio": 0.0012565069230730253,
+  "parent_cpu_seconds": 0.0037850000000005934,
+  "parent_cpu_ratio": 0.0031460066044734494,
+  "parent_cpu_ok": true,
+  "generator_cpu_ok": true,
+  "measured_started_utc": "2026-10-22T23:49:04.879590+00:00",
+  "measured_finished_utc": "2026-10-22T23:49:06.082702+00:00",
+  "samples": [
+    {
+      "run_id": "citus-9600-8-aggregate-r2",
+      "client_id": 0,
+      "sequence": 0,
+      "phase": "warmup",
+      "latency_ms": 484.8847920075059,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "citus-9600-8-aggregate-r2",
+      "client_id": 1,
+      "sequence": 1,
+      "phase": "warmup",
+      "latency_ms": 367.0408329926431,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "citus-9600-8-aggregate-r2",
+      "client_id": 2,
+      "sequence": 2,
+      "phase": "warmup",
+      "latency_ms": 496.1938330088742,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "citus-9600-8-aggregate-r2",
+      "client_id": 3,
+      "sequence": 3,
+      "phase": "warmup",
+      "latency_ms": 485.73445799411274,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "citus-9600-8-aggregate-r2",
+      "client_id": 4,
+      "sequence": 4,
+      "phase": "warmup",
+      "latency_ms": 495.79416698543355,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "citus-9600-8-aggregate-r2",
+      "client_id": 5,
+      "sequence": 5,
+      "phase": "warmup",
+      "latency_ms": 316.8529169925023,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "citus-9600-8-aggregate-r2",
+      "client_id": 6,
+      "sequence": 6,
+      "phase": "warmup",
+      "latency_ms": 399.39679100643843,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "citus-9600-8-aggregate-r2",
+      "client_id": 7,
+      "sequence": 7,
+      "phase": "warmup",
+      "latency_ms": 394.0707090077922,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "citus-9600-8-aggregate-r2",
+      "client_id": 0,
+      "sequence": 8,
+      "phase": "warmup",
+      "latency_ms": 213.14979100134224,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "citus-9600-8-aggregate-r2",
+      "client_id": 1,
+      "sequence": 9,
+      "phase": "warmup",
+      "latency_ms": 232.33599998638965,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "citus-9600-8-aggregate-r2",
+      "client_id": 2,
+      "sequence": 10,
+      "phase": "warmup",
+      "latency_ms": 204.61816701572388,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "citus-9600-8-aggregate-r2",
+      "client_id": 3,
+      "sequence": 11,
+      "phase": "warmup",
+      "latency_ms": 301.55095798545517,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "citus-9600-8-aggregate-r2",
+      "client_id": 4,
+      "sequence": 12,
+      "phase": "warmup",
+      "latency_ms": 291.4931249979418,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "citus-9600-8-aggregate-r2",
+      "client_id": 5,
+      "sequence": 13,
+      "phase": "warmup",
+      "latency_ms": 283.9421659882646,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "citus-9600-8-aggregate-r2",
+      "client_id": 6,
+      "sequence": 14,
+      "phase": "warmup",
+      "latency_ms": 198.68433300871402,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "citus-9600-8-aggregate-r2",
+      "client_id": 7,
+      "sequence": 15,
+      "phase": "warmup",
+      "latency_ms": 294.6069159952458,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "citus-9600-8-aggregate-r2",
+      "client_id": 0,
+      "sequence": 16,
+      "phase": "warmup",
+      "latency_ms": 302.2748329967726,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "citus-9600-8-aggregate-r2",
+      "client_id": 1,
+      "sequence": 17,
+      "phase": "warmup",
+      "latency_ms": 291.1671249894425,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "citus-9600-8-aggregate-r2",
+      "client_id": 2,
+      "sequence": 18,
+      "phase": "warmup",
+      "latency_ms": 288.4224579902366,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "citus-9600-8-aggregate-r2",
+      "client_id": 3,
+      "sequence": 19,
+      "phase": "warmup",
+      "latency_ms": 125.48537499969825,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "citus-9600-8-aggregate-r2",
+      "client_id": 4,
+      "sequence": 20,
+      "phase": "warmup",
+      "latency_ms": 402.58758401614614,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "citus-9600-8-aggregate-r2",
+      "client_id": 5,
+      "sequence": 21,
+      "phase": "warmup",
+      "latency_ms": 198.42820800840855,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "citus-9600-8-aggregate-r2",
+      "client_id": 6,
+      "sequence": 22,
+      "phase": "warmup",
+      "latency_ms": 293.1295419984963,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "citus-9600-8-aggregate-r2",
+      "client_id": 7,
+      "sequence": 23,
+      "phase": "warmup",
+      "latency_ms": 303.0759579851292,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "citus-9600-8-aggregate-r2",
+      "client_id": 0,
+      "sequence": 24,
+      "phase": "warmup",
+      "latency_ms": 195.5660829844419,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "citus-9600-8-aggregate-r2",
+      "client_id": 1,
+      "sequence": 25,
+      "phase": "warmup",
+      "latency_ms": 203.88524999725632,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "citus-9600-8-aggregate-r2",
+      "client_id": 2,
+      "sequence": 26,
+      "phase": "warmup",
+      "latency_ms": 105.38475000066683,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "citus-9600-8-aggregate-r2",
+      "client_id": 3,
+      "sequence": 27,
+      "phase": "warmup",
+      "latency_ms": 271.9577499956358,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "citus-9600-8-aggregate-r2",
+      "client_id": 4,
+      "sequence": 28,
+      "phase": "warmup",
+      "latency_ms": 13.122208998538554,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "citus-9600-8-aggregate-r2",
+      "client_id": 5,
+      "sequence": 29,
+      "phase": "warmup",
+      "latency_ms": 384.9761669989675,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "citus-9600-8-aggregate-r2",
+      "client_id": 6,
+      "sequence": 30,
+      "phase": "warmup",
+      "latency_ms": 291.6996249987278,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    },
+    {
+      "run_id": "citus-9600-8-aggregate-r2",
+      "client_id": 7,
+      "sequence": 31,
+      "phase": "warmup",
+      "latency_ms": 203.67075002286583,
+      "status": "ok",
+      "error": "",
+      "order_id": ""
+    }
+  ]
+}

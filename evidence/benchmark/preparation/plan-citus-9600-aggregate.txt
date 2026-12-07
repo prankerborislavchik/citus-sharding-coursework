@@ -1,0 +1,725 @@
+Sort (actual time=10.757..10.758 rows=32.00 loops=1)
+  Output: remote_scan.store_id, remote_scan.name, remote_scan.order_count, remote_scan.revenue
+  Sort Key: remote_scan.store_id
+  Sort Method: quicksort  Memory: 27kB
+  ->  Custom Scan (Citus Adaptive) (actual time=10.748..10.749 rows=32.00 loops=1)
+        Output: remote_scan.store_id, remote_scan.name, remote_scan.order_count, remote_scan.revenue
+        Task Count: 16
+        Tuple data received from nodes: 1466 bytes
+        Tasks Shown: All
+        ->  Task
+              Query: SELECT worker_column_1 AS store_id, worker_column_2 AS name, count(worker_column_3) AS order_count, COALESCE(sum(worker_column_4), (0)::numeric) AS revenue FROM (SELECT s.store_id AS worker_column_1, s.name AS worker_column_2, a.order_id AS worker_column_3, a.total AS worker_column_4 FROM (shop.stores_103076 s(store_id, name) LEFT JOIN (SELECT o.store_id, o.order_id, sum((i.unit_price OPERATOR(pg_catalog.*) (i.quantity)::numeric)) AS total FROM (shop.orders_103124 o(store_id, order_id, customer_id, status, created_at) JOIN shop.order_items_103140 i(store_id, order_id, line_no, product_id, title, quantity, unit_price) USING (store_id, order_id)) GROUP BY o.store_id, o.order_id) a USING (store_id))) worker_subquery GROUP BY worker_column_1, worker_column_2
+              Tuple data received from node: 230 bytes
+              Node: host=bench-worker-1 port=5432 dbname=citus_benchmark
+              ->  GroupAggregate (actual time=1.421..1.495 rows=5.00 loops=1)
+                    Output: s.store_id, s.name, count(o.order_id), COALESCE(sum((sum((i.unit_price * (i.quantity)::numeric)))), '0'::numeric)
+                    Group Key: s.store_id
+                    Buffers: shared hit=69
+                    ->  Sort (actual time=1.401..1.429 rows=1500.00 loops=1)
+                          Output: s.store_id, s.name, o.order_id, (sum((i.unit_price * (i.quantity)::numeric)))
+                          Sort Key: s.store_id
+                          Sort Method: quicksort  Memory: 144kB
+                          Buffers: shared hit=69
+                          ->  Hash Right Join (actual time=1.074..1.293 rows=1500.00 loops=1)
+                                Output: s.store_id, s.name, o.order_id, (sum((i.unit_price * (i.quantity)::numeric)))
+                                Inner Unique: true
+                                Hash Cond: (o.store_id = s.store_id)
+                                Buffers: shared hit=69
+                                ->  HashAggregate (actual time=1.062..1.191 rows=1500.00 loops=1)
+                                      Output: o.store_id, o.order_id, sum((i.unit_price * (i.quantity)::numeric))
+                                      Group Key: o.store_id, o.order_id
+                                      Batches: 1  Memory Usage: 689kB
+                                      Buffers: shared hit=68
+                                      ->  Hash Join (actual time=0.145..0.497 rows=3000.00 loops=1)
+                                            Output: o.store_id, o.order_id, i.unit_price, i.quantity
+                                            Inner Unique: true
+                                            Hash Cond: ((i.store_id = o.store_id) AND (i.order_id = o.order_id))
+                                            Buffers: shared hit=68
+                                            ->  Seq Scan on shop.order_items_103140 i (actual time=0.002..0.092 rows=3000.00 loops=1)
+                                                  Output: i.store_id, i.order_id, i.line_no, i.product_id, i.title, i.quantity, i.unit_price
+                                                  Buffers: shared hit=48
+                                            ->  Hash (actual time=0.139..0.139 rows=1500.00 loops=1)
+                                                  Output: o.store_id, o.order_id
+                                                  Buckets: 2048  Batches: 1  Memory Usage: 93kB
+                                                  Buffers: shared hit=20
+                                                  ->  Seq Scan on shop.orders_103124 o (actual time=0.002..0.059 rows=1500.00 loops=1)
+                                                        Output: o.store_id, o.order_id
+                                                        Buffers: shared hit=20
+                                ->  Hash (actual time=0.007..0.007 rows=5.00 loops=1)
+                                      Output: s.store_id, s.name
+                                      Buckets: 1024  Batches: 1  Memory Usage: 9kB
+                                      Buffers: shared hit=1
+                                      ->  Seq Scan on shop.stores_103076 s (actual time=0.002..0.002 rows=5.00 loops=1)
+                                            Output: s.store_id, s.name
+                                            Buffers: shared hit=1
+                  Planning Time: 0.131 ms
+                  Execution Time: 1.554 ms
+        ->  Task
+              Query: SELECT worker_column_1 AS store_id, worker_column_2 AS name, count(worker_column_3) AS order_count, COALESCE(sum(worker_column_4), (0)::numeric) AS revenue FROM (SELECT s.store_id AS worker_column_1, s.name AS worker_column_2, a.order_id AS worker_column_3, a.total AS worker_column_4 FROM (shop.stores_103080 s(store_id, name) LEFT JOIN (SELECT o.store_id, o.order_id, sum((i.unit_price OPERATOR(pg_catalog.*) (i.quantity)::numeric)) AS total FROM (shop.orders_103128 o(store_id, order_id, customer_id, status, created_at) JOIN shop.order_items_103144 i(store_id, order_id, line_no, product_id, title, quantity, unit_price) USING (store_id, order_id)) GROUP BY o.store_id, o.order_id) a USING (store_id))) worker_subquery GROUP BY worker_column_1, worker_column_2
+              Tuple data received from node: 184 bytes
+              Node: host=bench-worker-1 port=5432 dbname=citus_benchmark
+              ->  GroupAggregate (actual time=1.115..1.171 rows=4.00 loops=1)
+                    Output: s.store_id, s.name, count(o.order_id), COALESCE(sum((sum((i.unit_price * (i.quantity)::numeric)))), '0'::numeric)
+                    Group Key: s.store_id
+                    Buffers: shared hit=69
+                    ->  Sort (actual time=1.095..1.117 rows=1200.00 loops=1)
+                          Output: s.store_id, s.name, o.order_id, (sum((i.unit_price * (i.quantity)::numeric)))
+                          Sort Key: s.store_id
+                          Sort Method: quicksort  Memory: 125kB
+                          Buffers: shared hit=69
+                          ->  Hash Right Join (actual time=0.820..1.013 rows=1200.00 loops=1)
+                                Output: s.store_id, s.name, o.order_id, (sum((i.unit_price * (i.quantity)::numeric)))
+                                Inner Unique: true
+                                Hash Cond: (o.store_id = s.store_id)
+                                Buffers: shared hit=69
+                                ->  HashAggregate (actual time=0.812..0.927 rows=1200.00 loops=1)
+                                      Output: o.store_id, o.order_id, sum((i.unit_price * (i.quantity)::numeric))
+                                      Group Key: o.store_id, o.order_id
+                                      Batches: 1  Memory Usage: 689kB
+                                      Buffers: shared hit=68
+                                      ->  Hash Join (actual time=0.112..0.408 rows=2400.00 loops=1)
+                                            Output: o.store_id, o.order_id, i.unit_price, i.quantity
+                                            Inner Unique: true
+                                            Hash Cond: ((i.store_id = o.store_id) AND (i.order_id = o.order_id))
+                                            Buffers: shared hit=68
+                                            ->  Seq Scan on shop.order_items_103144 i (actual time=0.002..0.079 rows=2400.00 loops=1)
+                                                  Output: i.store_id, i.order_id, i.line_no, i.product_id, i.title, i.quantity, i.unit_price
+                                                  Buffers: shared hit=48
+                                            ->  Hash (actual time=0.107..0.108 rows=1200.00 loops=1)
+                                                  Output: o.store_id, o.order_id
+                                                  Buckets: 2048  Batches: 1  Memory Usage: 77kB
+                                                  Buffers: shared hit=20
+                                                  ->  Seq Scan on shop.orders_103128 o (actual time=0.003..0.057 rows=1200.00 loops=1)
+                                                        Output: o.store_id, o.order_id
+                                                        Buffers: shared hit=20
+                                ->  Hash (actual time=0.004..0.005 rows=4.00 loops=1)
+                                      Output: s.store_id, s.name
+                                      Buckets: 1024  Batches: 1  Memory Usage: 9kB
+                                      Buffers: shared hit=1
+                                      ->  Seq Scan on shop.stores_103080 s (actual time=0.002..0.002 rows=4.00 loops=1)
+                                            Output: s.store_id, s.name
+                                            Buffers: shared hit=1
+                  Planning Time: 0.101 ms
+                  Execution Time: 1.221 ms
+        ->  Task
+              Query: SELECT worker_column_1 AS store_id, worker_column_2 AS name, count(worker_column_3) AS order_count, COALESCE(sum(worker_column_4), (0)::numeric) AS revenue FROM (SELECT s.store_id AS worker_column_1, s.name AS worker_column_2, a.order_id AS worker_column_3, a.total AS worker_column_4 FROM (shop.stores_103091 s(store_id, name) LEFT JOIN (SELECT o.store_id, o.order_id, sum((i.unit_price OPERATOR(pg_catalog.*) (i.quantity)::numeric)) AS total FROM (shop.orders_103139 o(store_id, order_id, customer_id, status, created_at) JOIN shop.order_items_103155 i(store_id, order_id, line_no, product_id, title, quantity, unit_price) USING (store_id, order_id)) GROUP BY o.store_id, o.order_id) a USING (store_id))) worker_subquery GROUP BY worker_column_1, worker_column_2
+              Tuple data received from node: 184 bytes
+              Node: host=bench-worker-2 port=5432 dbname=citus_benchmark
+              ->  GroupAggregate (actual time=1.117..1.175 rows=4.00 loops=1)
+                    Output: s.store_id, s.name, count(o.order_id), COALESCE(sum((sum((i.unit_price * (i.quantity)::numeric)))), '0'::numeric)
+                    Group Key: s.store_id
+                    Buffers: shared hit=69
+                    ->  Sort (actual time=1.097..1.120 rows=1200.00 loops=1)
+                          Output: s.store_id, s.name, o.order_id, (sum((i.unit_price * (i.quantity)::numeric)))
+                          Sort Key: s.store_id
+                          Sort Method: quicksort  Memory: 125kB
+                          Buffers: shared hit=69
+                          ->  Hash Right Join (actual time=0.829..1.012 rows=1200.00 loops=1)
+                                Output: s.store_id, s.name, o.order_id, (sum((i.unit_price * (i.quantity)::numeric)))
+                                Inner Unique: true
+                                Hash Cond: (o.store_id = s.store_id)
+                                Buffers: shared hit=69
+                                ->  HashAggregate (actual time=0.823..0.931 rows=1200.00 loops=1)
+                                      Output: o.store_id, o.order_id, sum((i.unit_price * (i.quantity)::numeric))
+                                      Group Key: o.store_id, o.order_id
+                                      Batches: 1  Memory Usage: 689kB
+                                      Buffers: shared hit=68
+                                      ->  Hash Join (actual time=0.107..0.416 rows=2400.00 loops=1)
+                                            Output: o.store_id, o.order_id, i.unit_price, i.quantity
+                                            Inner Unique: true
+                                            Hash Cond: ((i.store_id = o.store_id) AND (i.order_id = o.order_id))
+                                            Buffers: shared hit=68
+                                            ->  Seq Scan on shop.order_items_103155 i (actual time=0.002..0.082 rows=2400.00 loops=1)
+                                                  Output: i.store_id, i.order_id, i.line_no, i.product_id, i.title, i.quantity, i.unit_price
+                                                  Buffers: shared hit=48
+                                            ->  Hash (actual time=0.104..0.104 rows=1200.00 loops=1)
+                                                  Output: o.store_id, o.order_id
+                                                  Buckets: 2048  Batches: 1  Memory Usage: 77kB
+                                                  Buffers: shared hit=20
+                                                  ->  Seq Scan on shop.orders_103139 o (actual time=0.002..0.051 rows=1200.00 loops=1)
+                                                        Output: o.store_id, o.order_id
+                                                        Buffers: shared hit=20
+                                ->  Hash (actual time=0.004..0.004 rows=4.00 loops=1)
+                                      Output: s.store_id, s.name
+                                      Buckets: 1024  Batches: 1  Memory Usage: 9kB
+                                      Buffers: shared hit=1
+                                      ->  Seq Scan on shop.stores_103091 s (actual time=0.001..0.001 rows=4.00 loops=1)
+                                            Output: s.store_id, s.name
+                                            Buffers: shared hit=1
+                  Planning Time: 0.080 ms
+                  Execution Time: 1.219 ms
+        ->  Task
+              Query: SELECT worker_column_1 AS store_id, worker_column_2 AS name, count(worker_column_3) AS order_count, COALESCE(sum(worker_column_4), (0)::numeric) AS revenue FROM (SELECT s.store_id AS worker_column_1, s.name AS worker_column_2, a.order_id AS worker_column_3, a.total AS worker_column_4 FROM (shop.stores_103090 s(store_id, name) LEFT JOIN (SELECT o.store_id, o.order_id, sum((i.unit_price OPERATOR(pg_catalog.*) (i.quantity)::numeric)) AS total FROM (shop.orders_103138 o(store_id, order_id, customer_id, status, created_at) JOIN shop.order_items_103154 i(store_id, order_id, line_no, product_id, title, quantity, unit_price) USING (store_id, order_id)) GROUP BY o.store_id, o.order_id) a USING (store_id))) worker_subquery GROUP BY worker_column_1, worker_column_2
+              Tuple data received from node: 184 bytes
+              Node: host=bench-worker-1 port=5432 dbname=citus_benchmark
+              ->  GroupAggregate (actual time=1.041..1.099 rows=4.00 loops=1)
+                    Output: s.store_id, s.name, count(o.order_id), COALESCE(sum((sum((i.unit_price * (i.quantity)::numeric)))), '0'::numeric)
+                    Group Key: s.store_id
+                    Buffers: shared hit=69
+                    ->  Sort (actual time=1.021..1.045 rows=1200.00 loops=1)
+                          Output: s.store_id, s.name, o.order_id, (sum((i.unit_price * (i.quantity)::numeric)))
+                          Sort Key: s.store_id
+                          Sort Method: quicksort  Memory: 125kB
+                          Buffers: shared hit=69
+                          ->  Hash Right Join (actual time=0.766..0.946 rows=1200.00 loops=1)
+                                Output: s.store_id, s.name, o.order_id, (sum((i.unit_price * (i.quantity)::numeric)))
+                                Inner Unique: true
+                                Hash Cond: (o.store_id = s.store_id)
+                                Buffers: shared hit=69
+                                ->  HashAggregate (actual time=0.759..0.866 rows=1200.00 loops=1)
+                                      Output: o.store_id, o.order_id, sum((i.unit_price * (i.quantity)::numeric))
+                                      Group Key: o.store_id, o.order_id
+                                      Batches: 1  Memory Usage: 689kB
+                                      Buffers: shared hit=68
+                                      ->  Hash Join (actual time=0.100..0.392 rows=2400.00 loops=1)
+                                            Output: o.store_id, o.order_id, i.unit_price, i.quantity
+                                            Inner Unique: true
+                                            Hash Cond: ((i.store_id = o.store_id) AND (i.order_id = o.order_id))
+                                            Buffers: shared hit=68
+                                            ->  Seq Scan on shop.order_items_103154 i (actual time=0.002..0.078 rows=2400.00 loops=1)
+                                                  Output: i.store_id, i.order_id, i.line_no, i.product_id, i.title, i.quantity, i.unit_price
+                                                  Buffers: shared hit=48
+                                            ->  Hash (actual time=0.097..0.097 rows=1200.00 loops=1)
+                                                  Output: o.store_id, o.order_id
+                                                  Buckets: 2048  Batches: 1  Memory Usage: 77kB
+                                                  Buffers: shared hit=20
+                                                  ->  Seq Scan on shop.orders_103138 o (actual time=0.003..0.050 rows=1200.00 loops=1)
+                                                        Output: o.store_id, o.order_id
+                                                        Buffers: shared hit=20
+                                ->  Hash (actual time=0.004..0.004 rows=4.00 loops=1)
+                                      Output: s.store_id, s.name
+                                      Buckets: 1024  Batches: 1  Memory Usage: 9kB
+                                      Buffers: shared hit=1
+                                      ->  Seq Scan on shop.stores_103090 s (actual time=0.002..0.002 rows=4.00 loops=1)
+                                            Output: s.store_id, s.name
+                                            Buffers: shared hit=1
+                  Planning Time: 0.079 ms
+                  Execution Time: 1.140 ms
+        ->  Task
+              Query: SELECT worker_column_1 AS store_id, worker_column_2 AS name, count(worker_column_3) AS order_count, COALESCE(sum(worker_column_4), (0)::numeric) AS revenue FROM (SELECT s.store_id AS worker_column_1, s.name AS worker_column_2, a.order_id AS worker_column_3, a.total AS worker_column_4 FROM (shop.stores_103077 s(store_id, name) LEFT JOIN (SELECT o.store_id, o.order_id, sum((i.unit_price OPERATOR(pg_catalog.*) (i.quantity)::numeric)) AS total FROM (shop.orders_103125 o(store_id, order_id, customer_id, status, created_at) JOIN shop.order_items_103141 i(store_id, order_id, line_no, product_id, title, quantity, unit_price) USING (store_id, order_id)) GROUP BY o.store_id, o.order_id) a USING (store_id))) worker_subquery GROUP BY worker_column_1, worker_column_2
+              Tuple data received from node: 138 bytes
+              Node: host=bench-worker-2 port=5432 dbname=citus_benchmark
+              ->  GroupAggregate (actual time=0.820..0.863 rows=3.00 loops=1)
+                    Output: s.store_id, s.name, count(o.order_id), COALESCE(sum((sum((i.unit_price * (i.quantity)::numeric)))), '0'::numeric)
+                    Group Key: s.store_id
+                    Buffers: shared hit=34
+                    ->  Sort (actual time=0.799..0.818 rows=900.00 loops=1)
+                          Output: s.store_id, s.name, o.order_id, (sum((i.unit_price * (i.quantity)::numeric)))
+                          Sort Key: s.store_id
+                          Sort Method: quicksort  Memory: 82kB
+                          Buffers: shared hit=34
+                          ->  Hash Right Join (actual time=0.598..0.748 rows=900.00 loops=1)
+                                Output: s.store_id, s.name, o.order_id, (sum((i.unit_price * (i.quantity)::numeric)))
+                                Inner Unique: true
+                                Hash Cond: (o.store_id = s.store_id)
+                                Buffers: shared hit=34
+                                ->  HashAggregate (actual time=0.592..0.677 rows=900.00 loops=1)
+                                      Output: o.store_id, o.order_id, sum((i.unit_price * (i.quantity)::numeric))
+                                      Group Key: o.store_id, o.order_id
+                                      Batches: 1  Memory Usage: 609kB
+                                      Buffers: shared hit=33
+                                      ->  Hash Join (actual time=0.083..0.300 rows=1800.00 loops=1)
+                                            Output: o.store_id, o.order_id, i.unit_price, i.quantity
+                                            Inner Unique: true
+                                            Hash Cond: ((i.store_id = o.store_id) AND (i.order_id = o.order_id))
+                                            Buffers: shared hit=33
+                                            ->  Seq Scan on shop.order_items_103141 i (actual time=0.002..0.060 rows=1800.00 loops=1)
+                                                  Output: i.store_id, i.order_id, i.line_no, i.product_id, i.title, i.quantity, i.unit_price
+                                                  Buffers: shared hit=24
+                                            ->  Hash (actual time=0.077..0.077 rows=900.00 loops=1)
+                                                  Output: o.store_id, o.order_id
+                                                  Buckets: 1024  Batches: 1  Memory Usage: 54kB
+                                                  Buffers: shared hit=9
+                                                  ->  Seq Scan on shop.orders_103125 o (actual time=0.003..0.038 rows=900.00 loops=1)
+                                                        Output: o.store_id, o.order_id
+                                                        Buffers: shared hit=9
+                                ->  Hash (actual time=0.004..0.004 rows=3.00 loops=1)
+                                      Output: s.store_id, s.name
+                                      Buckets: 1024  Batches: 1  Memory Usage: 9kB
+                                      Buffers: shared hit=1
+                                      ->  Seq Scan on shop.stores_103077 s (actual time=0.002..0.002 rows=3.00 loops=1)
+                                            Output: s.store_id, s.name
+                                            Buffers: shared hit=1
+                  Planning Time: 0.114 ms
+                  Execution Time: 0.904 ms
+        ->  Task
+              Query: SELECT worker_column_1 AS store_id, worker_column_2 AS name, count(worker_column_3) AS order_count, COALESCE(sum(worker_column_4), (0)::numeric) AS revenue FROM (SELECT s.store_id AS worker_column_1, s.name AS worker_column_2, a.order_id AS worker_column_3, a.total AS worker_column_4 FROM (shop.stores_103088 s(store_id, name) LEFT JOIN (SELECT o.store_id, o.order_id, sum((i.unit_price OPERATOR(pg_catalog.*) (i.quantity)::numeric)) AS total FROM (shop.orders_103136 o(store_id, order_id, customer_id, status, created_at) JOIN shop.order_items_103152 i(store_id, order_id, line_no, product_id, title, quantity, unit_price) USING (store_id, order_id)) GROUP BY o.store_id, o.order_id) a USING (store_id))) worker_subquery GROUP BY worker_column_1, worker_column_2
+              Tuple data received from node: 136 bytes
+              Node: host=bench-worker-1 port=5432 dbname=citus_benchmark
+              ->  GroupAggregate (actual time=0.812..0.856 rows=3.00 loops=1)
+                    Output: s.store_id, s.name, count(o.order_id), COALESCE(sum((sum((i.unit_price * (i.quantity)::numeric)))), '0'::numeric)
+                    Group Key: s.store_id
+                    Buffers: shared hit=34
+                    ->  Sort (actual time=0.788..0.808 rows=900.00 loops=1)
+                          Output: s.store_id, s.name, o.order_id, (sum((i.unit_price * (i.quantity)::numeric)))
+                          Sort Key: s.store_id
+                          Sort Method: quicksort  Memory: 82kB
+                          Buffers: shared hit=34
+                          ->  Hash Right Join (actual time=0.593..0.738 rows=900.00 loops=1)
+                                Output: s.store_id, s.name, o.order_id, (sum((i.unit_price * (i.quantity)::numeric)))
+                                Inner Unique: true
+                                Hash Cond: (o.store_id = s.store_id)
+                                Buffers: shared hit=34
+                                ->  HashAggregate (actual time=0.588..0.674 rows=900.00 loops=1)
+                                      Output: o.store_id, o.order_id, sum((i.unit_price * (i.quantity)::numeric))
+                                      Group Key: o.store_id, o.order_id
+                                      Batches: 1  Memory Usage: 609kB
+                                      Buffers: shared hit=33
+                                      ->  Hash Join (actual time=0.075..0.292 rows=1800.00 loops=1)
+                                            Output: o.store_id, o.order_id, i.unit_price, i.quantity
+                                            Inner Unique: true
+                                            Hash Cond: ((i.store_id = o.store_id) AND (i.order_id = o.order_id))
+                                            Buffers: shared hit=33
+                                            ->  Seq Scan on shop.order_items_103152 i (actual time=0.002..0.055 rows=1800.00 loops=1)
+                                                  Output: i.store_id, i.order_id, i.line_no, i.product_id, i.title, i.quantity, i.unit_price
+                                                  Buffers: shared hit=24
+                                            ->  Hash (actual time=0.072..0.072 rows=900.00 loops=1)
+                                                  Output: o.store_id, o.order_id
+                                                  Buckets: 1024  Batches: 1  Memory Usage: 54kB
+                                                  Buffers: shared hit=9
+                                                  ->  Seq Scan on shop.orders_103136 o (actual time=0.003..0.035 rows=900.00 loops=1)
+                                                        Output: o.store_id, o.order_id
+                                                        Buffers: shared hit=9
+                                ->  Hash (actual time=0.003..0.003 rows=3.00 loops=1)
+                                      Output: s.store_id, s.name
+                                      Buckets: 1024  Batches: 1  Memory Usage: 9kB
+                                      Buffers: shared hit=1
+                                      ->  Seq Scan on shop.stores_103088 s (actual time=0.001..0.001 rows=3.00 loops=1)
+                                            Output: s.store_id, s.name
+                                            Buffers: shared hit=1
+                  Planning:
+                    Buffers: shared hit=22
+                  Planning Time: 0.130 ms
+                  Execution Time: 0.891 ms
+        ->  Task
+              Query: SELECT worker_column_1 AS store_id, worker_column_2 AS name, count(worker_column_3) AS order_count, COALESCE(sum(worker_column_4), (0)::numeric) AS revenue FROM (SELECT s.store_id AS worker_column_1, s.name AS worker_column_2, a.order_id AS worker_column_3, a.total AS worker_column_4 FROM (shop.stores_103086 s(store_id, name) LEFT JOIN (SELECT o.store_id, o.order_id, sum((i.unit_price OPERATOR(pg_catalog.*) (i.quantity)::numeric)) AS total FROM (shop.orders_103134 o(store_id, order_id, customer_id, status, created_at) JOIN shop.order_items_103150 i(store_id, order_id, line_no, product_id, title, quantity, unit_price) USING (store_id, order_id)) GROUP BY o.store_id, o.order_id) a USING (store_id))) worker_subquery GROUP BY worker_column_1, worker_column_2
+              Tuple data received from node: 90 bytes
+              Node: host=bench-worker-1 port=5432 dbname=citus_benchmark
+              ->  GroupAggregate (actual time=0.599..0.620 rows=2.00 loops=1)
+                    Output: s.store_id, s.name, count(o.order_id), COALESCE(sum((sum((i.unit_price * (i.quantity)::numeric)))), '0'::numeric)
+                    Group Key: s.store_id
+                    Buffers: shared hit=31
+                    ->  Sort (actual time=0.580..0.592 rows=600.00 loops=1)
+                          Output: s.store_id, s.name, o.order_id, (sum((i.unit_price * (i.quantity)::numeric)))
+                          Sort Key: s.store_id
+                          Sort Method: quicksort  Memory: 63kB
+                          Buffers: shared hit=31
+                          ->  Hash Right Join (actual time=0.439..0.544 rows=600.00 loops=1)
+                                Output: s.store_id, s.name, o.order_id, (sum((i.unit_price * (i.quantity)::numeric)))
+                                Inner Unique: true
+                                Hash Cond: (o.store_id = s.store_id)
+                                Buffers: shared hit=31
+                                ->  HashAggregate (actual time=0.434..0.494 rows=600.00 loops=1)
+                                      Output: o.store_id, o.order_id, sum((i.unit_price * (i.quantity)::numeric))
+                                      Group Key: o.store_id, o.order_id
+                                      Batches: 1  Memory Usage: 353kB
+                                      Buffers: shared hit=30
+                                      ->  Hash Join (actual time=0.052..0.216 rows=1200.00 loops=1)
+                                            Output: o.store_id, o.order_id, i.unit_price, i.quantity
+                                            Inner Unique: true
+                                            Hash Cond: ((i.store_id = o.store_id) AND (i.order_id = o.order_id))
+                                            Buffers: shared hit=30
+                                            ->  Seq Scan on shop.order_items_103150 i (actual time=0.002..0.043 rows=1200.00 loops=1)
+                                                  Output: i.store_id, i.order_id, i.line_no, i.product_id, i.title, i.quantity, i.unit_price
+                                                  Buffers: shared hit=24
+                                            ->  Hash (actual time=0.048..0.048 rows=600.00 loops=1)
+                                                  Output: o.store_id, o.order_id
+                                                  Buckets: 1024  Batches: 1  Memory Usage: 39kB
+                                                  Buffers: shared hit=6
+                                                  ->  Seq Scan on shop.orders_103134 o (actual time=0.003..0.022 rows=600.00 loops=1)
+                                                        Output: o.store_id, o.order_id
+                                                        Buffers: shared hit=6
+                                ->  Hash (actual time=0.003..0.003 rows=2.00 loops=1)
+                                      Output: s.store_id, s.name
+                                      Buckets: 1024  Batches: 1  Memory Usage: 9kB
+                                      Buffers: shared hit=1
+                                      ->  Seq Scan on shop.stores_103086 s (actual time=0.001..0.001 rows=2.00 loops=1)
+                                            Output: s.store_id, s.name
+                                            Buffers: shared hit=1
+                  Planning Time: 0.079 ms
+                  Execution Time: 0.654 ms
+        ->  Task
+              Query: SELECT worker_column_1 AS store_id, worker_column_2 AS name, count(worker_column_3) AS order_count, COALESCE(sum(worker_column_4), (0)::numeric) AS revenue FROM (SELECT s.store_id AS worker_column_1, s.name AS worker_column_2, a.order_id AS worker_column_3, a.total AS worker_column_4 FROM (shop.stores_103078 s(store_id, name) LEFT JOIN (SELECT o.store_id, o.order_id, sum((i.unit_price OPERATOR(pg_catalog.*) (i.quantity)::numeric)) AS total FROM (shop.orders_103126 o(store_id, order_id, customer_id, status, created_at) JOIN shop.order_items_103142 i(store_id, order_id, line_no, product_id, title, quantity, unit_price) USING (store_id, order_id)) GROUP BY o.store_id, o.order_id) a USING (store_id))) worker_subquery GROUP BY worker_column_1, worker_column_2
+              Tuple data received from node: 46 bytes
+              Node: host=bench-worker-1 port=5432 dbname=citus_benchmark
+              ->  GroupAggregate (actual time=0.372..0.372 rows=1.00 loops=1)
+                    Output: s.store_id, s.name, count(o.order_id), COALESCE(sum((sum((i.unit_price * (i.quantity)::numeric)))), '0'::numeric)
+                    Group Key: s.store_id
+                    Buffers: shared hit=11
+                    ->  Sort (actual time=0.346..0.354 rows=300.00 loops=1)
+                          Output: s.store_id, s.name, o.order_id, (sum((i.unit_price * (i.quantity)::numeric)))
+                          Sort Key: s.store_id
+                          Sort Method: quicksort  Memory: 44kB
+                          Buffers: shared hit=11
+                          ->  Hash Right Join (actual time=0.264..0.320 rows=300.00 loops=1)
+                                Output: s.store_id, s.name, o.order_id, (sum((i.unit_price * (i.quantity)::numeric)))
+                                Inner Unique: true
+                                Hash Cond: (o.store_id = s.store_id)
+                                Buffers: shared hit=11
+                                ->  HashAggregate (actual time=0.249..0.282 rows=300.00 loops=1)
+                                      Output: o.store_id, o.order_id, sum((i.unit_price * (i.quantity)::numeric))
+                                      Group Key: o.store_id, o.order_id
+                                      Batches: 1  Memory Usage: 192kB
+                                      Buffers: shared hit=10
+                                      ->  Hash Join (actual time=0.049..0.122 rows=600.00 loops=1)
+                                            Output: o.store_id, o.order_id, i.unit_price, i.quantity
+                                            Inner Unique: true
+                                            Hash Cond: ((i.store_id = o.store_id) AND (i.order_id = o.order_id))
+                                            Buffers: shared hit=10
+                                            ->  Seq Scan on shop.order_items_103142 i (actual time=0.004..0.023 rows=600.00 loops=1)
+                                                  Output: i.store_id, i.order_id, i.line_no, i.product_id, i.title, i.quantity, i.unit_price
+                                                  Buffers: shared hit=7
+                                            ->  Hash (actual time=0.041..0.041 rows=300.00 loops=1)
+                                                  Output: o.store_id, o.order_id
+                                                  Buckets: 1024  Batches: 1  Memory Usage: 24kB
+                                                  Buffers: shared hit=3
+                                                  ->  Seq Scan on shop.orders_103126 o (actual time=0.004..0.017 rows=300.00 loops=1)
+                                                        Output: o.store_id, o.order_id
+                                                        Buffers: shared hit=3
+                                ->  Hash (actual time=0.012..0.012 rows=1.00 loops=1)
+                                      Output: s.store_id, s.name
+                                      Buckets: 1024  Batches: 1  Memory Usage: 9kB
+                                      Buffers: shared hit=1
+                                      ->  Seq Scan on shop.stores_103078 s (actual time=0.005..0.005 rows=1.00 loops=1)
+                                            Output: s.store_id, s.name
+                                            Buffers: shared hit=1
+                  Planning Time: 0.155 ms
+                  Execution Time: 0.418 ms
+        ->  Task
+              Query: SELECT worker_column_1 AS store_id, worker_column_2 AS name, count(worker_column_3) AS order_count, COALESCE(sum(worker_column_4), (0)::numeric) AS revenue FROM (SELECT s.store_id AS worker_column_1, s.name AS worker_column_2, a.order_id AS worker_column_3, a.total AS worker_column_4 FROM (shop.stores_103081 s(store_id, name) LEFT JOIN (SELECT o.store_id, o.order_id, sum((i.unit_price OPERATOR(pg_catalog.*) (i.quantity)::numeric)) AS total FROM (shop.orders_103129 o(store_id, order_id, customer_id, status, created_at) JOIN shop.order_items_103145 i(store_id, order_id, line_no, product_id, title, quantity, unit_price) USING (store_id, order_id)) GROUP BY o.store_id, o.order_id) a USING (store_id))) worker_subquery GROUP BY worker_column_1, worker_column_2
+              Tuple data received from node: 46 bytes
+              Node: host=bench-worker-2 port=5432 dbname=citus_benchmark
+              ->  GroupAggregate (actual time=0.328..0.328 rows=1.00 loops=1)
+                    Output: s.store_id, s.name, count(o.order_id), COALESCE(sum((sum((i.unit_price * (i.quantity)::numeric)))), '0'::numeric)
+                    Group Key: s.store_id
+                    Buffers: shared hit=11
+                    ->  Sort (actual time=0.308..0.314 rows=300.00 loops=1)
+                          Output: s.store_id, s.name, o.order_id, (sum((i.unit_price * (i.quantity)::numeric)))
+                          Sort Key: s.store_id
+                          Sort Method: quicksort  Memory: 44kB
+                          Buffers: shared hit=11
+                          ->  Hash Right Join (actual time=0.238..0.289 rows=300.00 loops=1)
+                                Output: s.store_id, s.name, o.order_id, (sum((i.unit_price * (i.quantity)::numeric)))
+                                Inner Unique: true
+                                Hash Cond: (o.store_id = s.store_id)
+                                Buffers: shared hit=11
+                                ->  HashAggregate (actual time=0.232..0.263 rows=300.00 loops=1)
+                                      Output: o.store_id, o.order_id, sum((i.unit_price * (i.quantity)::numeric))
+                                      Group Key: o.store_id, o.order_id
+                                      Batches: 1  Memory Usage: 192kB
+                                      Buffers: shared hit=10
+                                      ->  Hash Join (actual time=0.034..0.110 rows=600.00 loops=1)
+                                            Output: o.store_id, o.order_id, i.unit_price, i.quantity
+                                            Inner Unique: true
+                                            Hash Cond: ((i.store_id = o.store_id) AND (i.order_id = o.order_id))
+                                            Buffers: shared hit=10
+                                            ->  Seq Scan on shop.order_items_103145 i (actual time=0.002..0.022 rows=600.00 loops=1)
+                                                  Output: i.store_id, i.order_id, i.line_no, i.product_id, i.title, i.quantity, i.unit_price
+                                                  Buffers: shared hit=7
+                                            ->  Hash (actual time=0.030..0.030 rows=300.00 loops=1)
+                                                  Output: o.store_id, o.order_id
+                                                  Buckets: 1024  Batches: 1  Memory Usage: 24kB
+                                                  Buffers: shared hit=3
+                                                  ->  Seq Scan on shop.orders_103129 o (actual time=0.003..0.014 rows=300.00 loops=1)
+                                                        Output: o.store_id, o.order_id
+                                                        Buffers: shared hit=3
+                                ->  Hash (actual time=0.004..0.004 rows=1.00 loops=1)
+                                      Output: s.store_id, s.name
+                                      Buckets: 1024  Batches: 1  Memory Usage: 9kB
+                                      Buffers: shared hit=1
+                                      ->  Seq Scan on shop.stores_103081 s (actual time=0.002..0.002 rows=1.00 loops=1)
+                                            Output: s.store_id, s.name
+                                            Buffers: shared hit=1
+                  Planning Time: 0.103 ms
+                  Execution Time: 0.356 ms
+        ->  Task
+              Query: SELECT worker_column_1 AS store_id, worker_column_2 AS name, count(worker_column_3) AS order_count, COALESCE(sum(worker_column_4), (0)::numeric) AS revenue FROM (SELECT s.store_id AS worker_column_1, s.name AS worker_column_2, a.order_id AS worker_column_3, a.total AS worker_column_4 FROM (shop.stores_103083 s(store_id, name) LEFT JOIN (SELECT o.store_id, o.order_id, sum((i.unit_price OPERATOR(pg_catalog.*) (i.quantity)::numeric)) AS total FROM (shop.orders_103131 o(store_id, order_id, customer_id, status, created_at) JOIN shop.order_items_103147 i(store_id, order_id, line_no, product_id, title, quantity, unit_price) USING (store_id, order_id)) GROUP BY o.store_id, o.order_id) a USING (store_id))) worker_subquery GROUP BY worker_column_1, worker_column_2
+              Tuple data received from node: 46 bytes
+              Node: host=bench-worker-2 port=5432 dbname=citus_benchmark
+              ->  GroupAggregate (actual time=0.316..0.316 rows=1.00 loops=1)
+                    Output: s.store_id, s.name, count(o.order_id), COALESCE(sum((sum((i.unit_price * (i.quantity)::numeric)))), '0'::numeric)
+                    Group Key: s.store_id
+                    Buffers: shared hit=11
+                    ->  Sort (actual time=0.295..0.301 rows=300.00 loops=1)
+                          Output: s.store_id, s.name, o.order_id, (sum((i.unit_price * (i.quantity)::numeric)))
+                          Sort Key: s.store_id
+                          Sort Method: quicksort  Memory: 44kB
+                          Buffers: shared hit=11
+                          ->  Hash Right Join (actual time=0.221..0.273 rows=300.00 loops=1)
+                                Output: s.store_id, s.name, o.order_id, (sum((i.unit_price * (i.quantity)::numeric)))
+                                Inner Unique: true
+                                Hash Cond: (o.store_id = s.store_id)
+                                Buffers: shared hit=11
+                                ->  HashAggregate (actual time=0.217..0.247 rows=300.00 loops=1)
+                                      Output: o.store_id, o.order_id, sum((i.unit_price * (i.quantity)::numeric))
+                                      Group Key: o.store_id, o.order_id
+                                      Batches: 1  Memory Usage: 192kB
+                                      Buffers: shared hit=10
+                                      ->  Hash Join (actual time=0.033..0.108 rows=600.00 loops=1)
+                                            Output: o.store_id, o.order_id, i.unit_price, i.quantity
+                                            Inner Unique: true
+                                            Hash Cond: ((i.store_id = o.store_id) AND (i.order_id = o.order_id))
+                                            Buffers: shared hit=10
+                                            ->  Seq Scan on shop.order_items_103147 i (actual time=0.002..0.021 rows=600.00 loops=1)
+                                                  Output: i.store_id, i.order_id, i.line_no, i.product_id, i.title, i.quantity, i.unit_price
+                                                  Buffers: shared hit=7
+                                            ->  Hash (actual time=0.030..0.030 rows=300.00 loops=1)
+                                                  Output: o.store_id, o.order_id
+                                                  Buckets: 1024  Batches: 1  Memory Usage: 24kB
+                                                  Buffers: shared hit=3
+                                                  ->  Seq Scan on shop.orders_103131 o (actual time=0.002..0.013 rows=300.00 loops=1)
+                                                        Output: o.store_id, o.order_id
+                                                        Buffers: shared hit=3
+                                ->  Hash (actual time=0.003..0.003 rows=1.00 loops=1)
+                                      Output: s.store_id, s.name
+                                      Buckets: 1024  Batches: 1  Memory Usage: 9kB
+                                      Buffers: shared hit=1
+                                      ->  Seq Scan on shop.stores_103083 s (actual time=0.001..0.002 rows=1.00 loops=1)
+                                            Output: s.store_id, s.name
+                                            Buffers: shared hit=1
+                  Planning Time: 0.086 ms
+                  Execution Time: 0.342 ms
+        ->  Task
+              Query: SELECT worker_column_1 AS store_id, worker_column_2 AS name, count(worker_column_3) AS order_count, COALESCE(sum(worker_column_4), (0)::numeric) AS revenue FROM (SELECT s.store_id AS worker_column_1, s.name AS worker_column_2, a.order_id AS worker_column_3, a.total AS worker_column_4 FROM (shop.stores_103087 s(store_id, name) LEFT JOIN (SELECT o.store_id, o.order_id, sum((i.unit_price OPERATOR(pg_catalog.*) (i.quantity)::numeric)) AS total FROM (shop.orders_103135 o(store_id, order_id, customer_id, status, created_at) JOIN shop.order_items_103151 i(store_id, order_id, line_no, product_id, title, quantity, unit_price) USING (store_id, order_id)) GROUP BY o.store_id, o.order_id) a USING (store_id))) worker_subquery GROUP BY worker_column_1, worker_column_2
+              Tuple data received from node: 46 bytes
+              Node: host=bench-worker-2 port=5432 dbname=citus_benchmark
+              ->  GroupAggregate (actual time=0.315..0.315 rows=1.00 loops=1)
+                    Output: s.store_id, s.name, count(o.order_id), COALESCE(sum((sum((i.unit_price * (i.quantity)::numeric)))), '0'::numeric)
+                    Group Key: s.store_id
+                    Buffers: shared hit=11
+                    ->  Sort (actual time=0.291..0.298 rows=300.00 loops=1)
+                          Output: s.store_id, s.name, o.order_id, (sum((i.unit_price * (i.quantity)::numeric)))
+                          Sort Key: s.store_id
+                          Sort Method: quicksort  Memory: 44kB
+                          Buffers: shared hit=11
+                          ->  Hash Right Join (actual time=0.225..0.275 rows=300.00 loops=1)
+                                Output: s.store_id, s.name, o.order_id, (sum((i.unit_price * (i.quantity)::numeric)))
+                                Inner Unique: true
+                                Hash Cond: (o.store_id = s.store_id)
+                                Buffers: shared hit=11
+                                ->  HashAggregate (actual time=0.221..0.250 rows=300.00 loops=1)
+                                      Output: o.store_id, o.order_id, sum((i.unit_price * (i.quantity)::numeric))
+                                      Group Key: o.store_id, o.order_id
+                                      Batches: 1  Memory Usage: 192kB
+                                      Buffers: shared hit=10
+                                      ->  Hash Join (actual time=0.034..0.111 rows=600.00 loops=1)
+                                            Output: o.store_id, o.order_id, i.unit_price, i.quantity
+                                            Inner Unique: true
+                                            Hash Cond: ((i.store_id = o.store_id) AND (i.order_id = o.order_id))
+                                            Buffers: shared hit=10
+                                            ->  Seq Scan on shop.order_items_103151 i (actual time=0.003..0.021 rows=600.00 loops=1)
+                                                  Output: i.store_id, i.order_id, i.line_no, i.product_id, i.title, i.quantity, i.unit_price
+                                                  Buffers: shared hit=7
+                                            ->  Hash (actual time=0.030..0.030 rows=300.00 loops=1)
+                                                  Output: o.store_id, o.order_id
+                                                  Buckets: 1024  Batches: 1  Memory Usage: 24kB
+                                                  Buffers: shared hit=3
+                                                  ->  Seq Scan on shop.orders_103135 o (actual time=0.002..0.014 rows=300.00 loops=1)
+                                                        Output: o.store_id, o.order_id
+                                                        Buffers: shared hit=3
+                                ->  Hash (actual time=0.003..0.003 rows=1.00 loops=1)
+                                      Output: s.store_id, s.name
+                                      Buckets: 1024  Batches: 1  Memory Usage: 9kB
+                                      Buffers: shared hit=1
+                                      ->  Seq Scan on shop.stores_103087 s (actual time=0.001..0.001 rows=1.00 loops=1)
+                                            Output: s.store_id, s.name
+                                            Buffers: shared hit=1
+                  Planning Time: 0.087 ms
+                  Execution Time: 0.338 ms
+        ->  Task
+              Query: SELECT worker_column_1 AS store_id, worker_column_2 AS name, count(worker_column_3) AS order_count, COALESCE(sum(worker_column_4), (0)::numeric) AS revenue FROM (SELECT s.store_id AS worker_column_1, s.name AS worker_column_2, a.order_id AS worker_column_3, a.total AS worker_column_4 FROM (shop.stores_103082 s(store_id, name) LEFT JOIN (SELECT o.store_id, o.order_id, sum((i.unit_price OPERATOR(pg_catalog.*) (i.quantity)::numeric)) AS total FROM (shop.orders_103130 o(store_id, order_id, customer_id, status, created_at) JOIN shop.order_items_103146 i(store_id, order_id, line_no, product_id, title, quantity, unit_price) USING (store_id, order_id)) GROUP BY o.store_id, o.order_id) a USING (store_id))) worker_subquery GROUP BY worker_column_1, worker_column_2
+              Tuple data received from node: 44 bytes
+              Node: host=bench-worker-1 port=5432 dbname=citus_benchmark
+              ->  GroupAggregate (actual time=0.304..0.305 rows=1.00 loops=1)
+                    Output: s.store_id, s.name, count(o.order_id), COALESCE(sum((sum((i.unit_price * (i.quantity)::numeric)))), '0'::numeric)
+                    Group Key: s.store_id
+                    Buffers: shared hit=11
+                    ->  Sort (actual time=0.285..0.291 rows=300.00 loops=1)
+                          Output: s.store_id, s.name, o.order_id, (sum((i.unit_price * (i.quantity)::numeric)))
+                          Sort Key: s.store_id
+                          Sort Method: quicksort  Memory: 44kB
+                          Buffers: shared hit=11
+                          ->  Hash Right Join (actual time=0.227..0.270 rows=300.00 loops=1)
+                                Output: s.store_id, s.name, o.order_id, (sum((i.unit_price * (i.quantity)::numeric)))
+                                Inner Unique: true
+                                Hash Cond: (o.store_id = s.store_id)
+                                Buffers: shared hit=11
+                                ->  HashAggregate (actual time=0.222..0.246 rows=300.00 loops=1)
+                                      Output: o.store_id, o.order_id, sum((i.unit_price * (i.quantity)::numeric))
+                                      Group Key: o.store_id, o.order_id
+                                      Batches: 1  Memory Usage: 192kB
+                                      Buffers: shared hit=10
+                                      ->  Hash Join (actual time=0.034..0.111 rows=600.00 loops=1)
+                                            Output: o.store_id, o.order_id, i.unit_price, i.quantity
+                                            Inner Unique: true
+                                            Hash Cond: ((i.store_id = o.store_id) AND (i.order_id = o.order_id))
+                                            Buffers: shared hit=10
+                                            ->  Seq Scan on shop.order_items_103146 i (actual time=0.002..0.022 rows=600.00 loops=1)
+                                                  Output: i.store_id, i.order_id, i.line_no, i.product_id, i.title, i.quantity, i.unit_price
+                                                  Buffers: shared hit=7
+                                            ->  Hash (actual time=0.030..0.030 rows=300.00 loops=1)
+                                                  Output: o.store_id, o.order_id
+                                                  Buckets: 1024  Batches: 1  Memory Usage: 24kB
+                                                  Buffers: shared hit=3
+                                                  ->  Seq Scan on shop.orders_103130 o (actual time=0.002..0.014 rows=300.00 loops=1)
+                                                        Output: o.store_id, o.order_id
+                                                        Buffers: shared hit=3
+                                ->  Hash (actual time=0.003..0.003 rows=1.00 loops=1)
+                                      Output: s.store_id, s.name
+                                      Buckets: 1024  Batches: 1  Memory Usage: 9kB
+                                      Buffers: shared hit=1
+                                      ->  Seq Scan on shop.stores_103082 s (actual time=0.002..0.002 rows=1.00 loops=1)
+                                            Output: s.store_id, s.name
+                                            Buffers: shared hit=1
+                  Planning Time: 0.090 ms
+                  Execution Time: 0.332 ms
+        ->  Task
+              Query: SELECT worker_column_1 AS store_id, worker_column_2 AS name, count(worker_column_3) AS order_count, COALESCE(sum(worker_column_4), (0)::numeric) AS revenue FROM (SELECT s.store_id AS worker_column_1, s.name AS worker_column_2, a.order_id AS worker_column_3, a.total AS worker_column_4 FROM (shop.stores_103085 s(store_id, name) LEFT JOIN (SELECT o.store_id, o.order_id, sum((i.unit_price OPERATOR(pg_catalog.*) (i.quantity)::numeric)) AS total FROM (shop.orders_103133 o(store_id, order_id, customer_id, status, created_at) JOIN shop.order_items_103149 i(store_id, order_id, line_no, product_id, title, quantity, unit_price) USING (store_id, order_id)) GROUP BY o.store_id, o.order_id) a USING (store_id))) worker_subquery GROUP BY worker_column_1, worker_column_2
+              Tuple data received from node: 46 bytes
+              Node: host=bench-worker-2 port=5432 dbname=citus_benchmark
+              ->  GroupAggregate (actual time=0.308..0.308 rows=1.00 loops=1)
+                    Output: s.store_id, s.name, count(o.order_id), COALESCE(sum((sum((i.unit_price * (i.quantity)::numeric)))), '0'::numeric)
+                    Group Key: s.store_id
+                    Buffers: shared hit=11
+                    ->  Sort (actual time=0.289..0.294 rows=300.00 loops=1)
+                          Output: s.store_id, s.name, o.order_id, (sum((i.unit_price * (i.quantity)::numeric)))
+                          Sort Key: s.store_id
+                          Sort Method: quicksort  Memory: 44kB
+                          Buffers: shared hit=11
+                          ->  Hash Right Join (actual time=0.229..0.273 rows=300.00 loops=1)
+                                Output: s.store_id, s.name, o.order_id, (sum((i.unit_price * (i.quantity)::numeric)))
+                                Inner Unique: true
+                                Hash Cond: (o.store_id = s.store_id)
+                                Buffers: shared hit=11
+                                ->  HashAggregate (actual time=0.225..0.250 rows=300.00 loops=1)
+                                      Output: o.store_id, o.order_id, sum((i.unit_price * (i.quantity)::numeric))
+                                      Group Key: o.store_id, o.order_id
+                                      Batches: 1  Memory Usage: 192kB
+                                      Buffers: shared hit=10
+                                      ->  Hash Join (actual time=0.033..0.113 rows=600.00 loops=1)
+                                            Output: o.store_id, o.order_id, i.unit_price, i.quantity
+                                            Inner Unique: true
+                                            Hash Cond: ((i.store_id = o.store_id) AND (i.order_id = o.order_id))
+                                            Buffers: shared hit=10
+                                            ->  Seq Scan on shop.order_items_103149 i (actual time=0.002..0.022 rows=600.00 loops=1)
+                                                  Output: i.store_id, i.order_id, i.line_no, i.product_id, i.title, i.quantity, i.unit_price
+                                                  Buffers: shared hit=7
+                                            ->  Hash (actual time=0.030..0.030 rows=300.00 loops=1)
+                                                  Output: o.store_id, o.order_id
+                                                  Buckets: 1024  Batches: 1  Memory Usage: 24kB
+                                                  Buffers: shared hit=3
+                                                  ->  Seq Scan on shop.orders_103133 o (actual time=0.002..0.014 rows=300.00 loops=1)
+                                                        Output: o.store_id, o.order_id
+                                                        Buffers: shared hit=3
+                                ->  Hash (actual time=0.003..0.003 rows=1.00 loops=1)
+                                      Output: s.store_id, s.name
+                                      Buckets: 1024  Batches: 1  Memory Usage: 9kB
+                                      Buffers: shared hit=1
+                                      ->  Seq Scan on shop.stores_103085 s (actual time=0.001..0.002 rows=1.00 loops=1)
+                                            Output: s.store_id, s.name
+                                            Buffers: shared hit=1
+                  Planning Time: 0.081 ms
+                  Execution Time: 0.331 ms
+        ->  Task
+              Query: SELECT worker_column_1 AS store_id, worker_column_2 AS name, count(worker_column_3) AS order_count, COALESCE(sum(worker_column_4), (0)::numeric) AS revenue FROM (SELECT s.store_id AS worker_column_1, s.name AS worker_column_2, a.order_id AS worker_column_3, a.total AS worker_column_4 FROM (shop.stores_103079 s(store_id, name) LEFT JOIN (SELECT o.store_id, o.order_id, sum((i.unit_price OPERATOR(pg_catalog.*) (i.quantity)::numeric)) AS total FROM (shop.orders_103127 o(store_id, order_id, customer_id, status, created_at) JOIN shop.order_items_103143 i(store_id, order_id, line_no, product_id, title, quantity, unit_price) USING (store_id, order_id)) GROUP BY o.store_id, o.order_id) a USING (store_id))) worker_subquery GROUP BY worker_column_1, worker_column_2
+              Tuple data received from node: 46 bytes
+              Node: host=bench-worker-2 port=5432 dbname=citus_benchmark
+              ->  GroupAggregate (actual time=0.284..0.284 rows=1.00 loops=1)
+                    Output: s.store_id, s.name, count(o.order_id), COALESCE(sum((sum((i.unit_price * (i.quantity)::numeric)))), '0'::numeric)
+                    Group Key: s.store_id
+                    Buffers: shared hit=11
+                    ->  Sort (actual time=0.264..0.270 rows=300.00 loops=1)
+                          Output: s.store_id, s.name, o.order_id, (sum((i.unit_price * (i.quantity)::numeric)))
+                          Sort Key: s.store_id
+                          Sort Method: quicksort  Memory: 44kB
+                          Buffers: shared hit=11
+                          ->  Hash Right Join (actual time=0.203..0.249 rows=300.00 loops=1)
+                                Output: s.store_id, s.name, o.order_id, (sum((i.unit_price * (i.quantity)::numeric)))
+                                Inner Unique: true
+                                Hash Cond: (o.store_id = s.store_id)
+                                Buffers: shared hit=11
+                                ->  HashAggregate (actual time=0.197..0.224 rows=300.00 loops=1)
+                                      Output: o.store_id, o.order_id, sum((i.unit_price * (i.quantity)::numeric))
+                                      Group Key: o.store_id, o.order_id
+                                      Batches: 1  Memory Usage: 192kB
+                                      Buffers: shared hit=10
+                                      ->  Hash Join (actual time=0.030..0.097 rows=600.00 loops=1)
+                                            Output: o.store_id, o.order_id, i.unit_price, i.quantity
+                                            Inner Unique: true
+                                            Hash Cond: ((i.store_id = o.store_id) AND (i.order_id = o.order_id))
+                                            Buffers: shared hit=10
+                                            ->  Seq Scan on shop.order_items_103143 i (actual time=0.002..0.020 rows=600.00 loops=1)
+                                                  Output: i.store_id, i.order_id, i.line_no, i.product_id, i.title, i.quantity, i.unit_price
+                                                  Buffers: shared hit=7
+                                            ->  Hash (actual time=0.026..0.026 rows=300.00 loops=1)
+                                                  Output: o.store_id, o.order_id
+                                                  Buckets: 1024  Batches: 1  Memory Usage: 24kB
+                                                  Buffers: shared hit=3
+                                                  ->  Seq Scan on shop.orders_103127 o (actual time=0.002..0.012 rows=300.00 loops=1)
+                                                        Output: o.store_id, o.order_id
+                                                        Buffers: shared hit=3
+                                ->  Hash (actual time=0.004..0.004 rows=1.00 loops=1)
+                                      Output: s.store_id, s.name
+                                      Buckets: 1024  Batches: 1  Memory Usage: 9kB
+                                      Buffers: shared hit=1
+                                      ->  Seq Scan on shop.stores_103079 s (actual time=0.002..0.002 rows=1.00 loops=1)
+                                            Output: s.store_id, s.name
+                                            Buffers: shared hit=1
+                  Planning Time: 0.091 ms
+                  Execution Time: 0.314 ms
+        ->  Task
+              Query: SELECT worker_column_1 AS store_id, worker_column_2 AS name, count(worker_column_3) AS order_count, COALESCE(sum(worker_column_4), (0)::numeric) AS revenue FROM (SELECT s.store_id AS worker_column_1, s.name AS worker_column_2, a.order_id AS worker_column_3, a.total AS worker_column_4 FROM (shop.stores_103084 s(store_id, name) LEFT JOIN (SELECT o.store_id, o.order_id, sum((i.unit_price OPERATOR(pg_catalog.*) (i.quantity)::numeric)) AS total FROM (shop.orders_103132 o(store_id, order_id, customer_id, status, created_at) JOIN shop.order_items_103148 i(store_id, order_id, line_no, product_id, title, quantity, unit_price) USING (store_id, order_id)) GROUP BY o.store_id, o.order_id) a USING (store_id))) worker_subquery GROUP BY worker_column_1, worker_column_2
+              Tuple data received from node: 0 bytes
+              Node: host=bench-worker-1 port=5432 dbname=citus_benchmark
+              ->  HashAggregate (actual time=0.001..0.001 rows=0.00 loops=1)
+                    Output: s.store_id, s.name, count(o.order_id), COALESCE(sum((sum((i.unit_price * (i.quantity)::numeric)))), '0'::numeric)
+                    Group Key: s.store_id
+                    Batches: 1  Memory Usage: 32kB
+                    ->  Nested Loop Left Join (actual time=0.001..0.001 rows=0.00 loops=1)
+                          Output: s.store_id, s.name, o.order_id, (sum((i.unit_price * (i.quantity)::numeric)))
+                          Join Filter: (s.store_id = o.store_id)
+                          ->  Seq Scan on shop.stores_103084 s (actual time=0.001..0.001 rows=0.00 loops=1)
+                                Output: s.store_id, s.name
+                          ->  HashAggregate (never executed)
+                                Output: o.store_id, o.order_id, sum((i.unit_price * (i.quantity)::numeric))
+                                Group Key: o.store_id, o.order_id
+                                ->  Nested Loop (never executed)
+                                      Output: o.store_id, o.order_id, i.unit_price, i.quantity
+                                      Join Filter: ((o.store_id = i.store_id) AND (i.order_id = o.order_id))
+                                      ->  Seq Scan on shop.orders_103132 o (never executed)
+                                            Output: o.store_id, o.order_id, o.customer_id, o.status, o.created_at
+                                      ->  Seq Scan on shop.order_items_103148 i (never executed)
+                                            Output: i.store_id, i.order_id, i.line_no, i.product_id, i.title, i.quantity, i.unit_price
+                  Planning:
+                    Buffers: shared hit=6
+                  Planning Time: 0.087 ms
+                  Execution Time: 0.015 ms
+        ->  Task
+              Query: SELECT worker_column_1 AS store_id, worker_column_2 AS name, count(worker_column_3) AS order_count, COALESCE(sum(worker_column_4), (0)::numeric) AS revenue FROM (SELECT s.store_id AS worker_column_1, s.name AS worker_column_2, a.order_id AS worker_column_3, a.total AS worker_column_4 FROM (shop.stores_103089 s(store_id, name) LEFT JOIN (SELECT o.store_id, o.order_id, sum((i.unit_price OPERATOR(pg_catalog.*) (i.quantity)::numeric)) AS total FROM (shop.orders_103137 o(store_id, order_id, customer_id, status, created_at) JOIN shop.order_items_103153 i(store_id, order_id, line_no, product_id, title, quantity, unit_price) USING (store_id, order_id)) GROUP BY o.store_id, o.order_id) a USING (store_id))) worker_subquery GROUP BY worker_column_1, worker_column_2
+              Tuple data received from node: 0 bytes
+              Node: host=bench-worker-2 port=5432 dbname=citus_benchmark
+              ->  HashAggregate (actual time=0.001..0.001 rows=0.00 loops=1)
+                    Output: s.store_id, s.name, count(o.order_id), COALESCE(sum((sum((i.unit_price * (i.quantity)::numeric)))), '0'::numeric)
+                    Group Key: s.store_id
+                    Batches: 1  Memory Usage: 32kB
+                    ->  Nested Loop Left Join (actual time=0.001..0.001 rows=0.00 loops=1)
+                          Output: s.store_id, s.name, o.order_id, (sum((i.unit_price * (i.quantity)::numeric)))
+                          Join Filter: (s.store_id = o.store_id)
+                          ->  Seq Scan on shop.stores_103089 s (actual time=0.001..0.001 rows=0.00 loops=1)
+                                Output: s.store_id, s.name
+                          ->  HashAggregate (never executed)
+                                Output: o.store_id, o.order_id, sum((i.unit_price * (i.quantity)::numeric))
+                                Group Key: o.store_id, o.order_id
+                                ->  Nested Loop (never executed)
+                                      Output: o.store_id, o.order_id, i.unit_price, i.quantity
+                                      Join Filter: ((o.store_id = i.store_id) AND (i.order_id = o.order_id))
+                                      ->  Seq Scan on shop.orders_103137 o (never executed)
+                                            Output: o.store_id, o.order_id, o.customer_id, o.status, o.created_at
+                                      ->  Seq Scan on shop.order_items_103153 i (never executed)
+                                            Output: i.store_id, i.order_id, i.line_no, i.product_id, i.title, i.quantity, i.unit_price
+                  Planning:
+                    Buffers: shared hit=6
+                  Planning Time: 0.072 ms
+                  Execution Time: 0.013 ms
+Planning Time: 0.483 ms
+Execution Time: 10.779 ms

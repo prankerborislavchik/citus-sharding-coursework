@@ -1,0 +1,52 @@
+{
+  "scope": "Read-only own integrated containers; current stats do not establish historical root cause",
+  "records": [
+    {
+      "command": [
+        "docker",
+        "logs",
+        "--since",
+        "2026-10-23T12:05:00Z",
+        "--until",
+        "2026-10-23T12:15:00Z",
+        "coursework-citus-integrated-coordinator-1"
+      ],
+      "at": "2026-10-23T12:17:31.304519+00:00",
+      "exit_code": 0,
+      "stdout": "\nPostgreSQL Database directory appears to contain a database; Skipping initialization\n\n",
+      "stderr": "2026-10-23 15:06:57.529 MSK [6337] ERROR:  canceling statement due to statement timeout\n2026-10-23 15:06:57.529 MSK [6337] STATEMENT:  SELECT * FROM shop_queue.requests\n\t            WHERE status IN ('queued','retrying','reconciling') AND next_attempt_at<=clock_timestamp()\n\t            ORDER BY next_attempt_at,accepted_at FOR UPDATE SKIP LOCKED LIMIT 1\n2026-10-23 15:07:49.282 MSK [6392] ERROR:  canceling statement due to statement timeout\n2026-10-23 15:07:49.282 MSK [6392] STATEMENT:  \n\tSELECT n.nodeid,n.nodename,n.nodeport,n.groupid,n.isactive,n.noderole,\n\t count(p.placementid) FILTER (WHERE d.partmethod <> 'n' AND left(ns.nspname,3) <> 'pg_'\n\t   AND ns.nspname <> 'information_schema') AS distributed_placements,\n\t count(p.placementid) FILTER (WHERE d.partmethod = 'n' AND left(ns.nspname,3) <> 'pg_'\n\t   AND ns.nspname <> 'information_schema') AS reference_placements\n\tFROM pg_dist_node n\n\tLEFT JOIN pg_dist_placement p ON p.groupid=n.groupid\n\tLEFT JOIN pg_dist_shard s USING(shardid)\n\tLEFT JOIN pg_dist_partition d ON d.logicalrelid=s.logicalrelid\n\tLEFT JOIN pg_class c ON c.oid=s.logicalrelid\n\tLEFT JOIN pg_namespace ns ON ns.oid=c.relnamespace\n\tGROUP BY n.nodeid,n.nodename,n.nodeport,n.groupid,n.isactive,n.noderole ORDER BY n.nodeid\n\t\n2026-10-23 15:07:53.659 MSK [6402] LOG:  could not receive data from client: Connection reset by peer\n2026-10-23 15:10:26.535 MSK [6518] FATAL:  canceling authentication due to timeout\n2026-10-23 15:10:28.612 MSK [6519] FATAL:  canceling authentication due to timeout\n2026-10-23 15:10:41.479 MSK [6604] ERROR:  canceling statement due to statement timeout\n2026-10-23 15:10:41.479 MSK [6604] STATEMENT:  SELECT * FROM shop.request_outcomes\n2026-10-23 15:10:49.748 MSK [6564] FATAL:  canceling authentication due to timeout\n2026-10-23 15:11:06.318 MSK [6625] ERROR:  canceling statement due to statement timeout\n2026-10-23 15:11:06.318 MSK [6625] STATEMENT:  \n\tSELECT n.nodeid,n.nodename,n.nodeport,n.groupid,n.isactive,n.noderole,\n\t count(p.placementid) FILTER (WHERE d.partmethod <> 'n' AND left(ns.nspname,3) <> 'pg_'\n\t   AND ns.nspname <> 'information_schema') AS distributed_placements,\n\t count(p.placementid) FILTER (WHERE d.partmethod = 'n' AND left(ns.nspname,3) <> 'pg_'\n\t   AND ns.nspname <> 'information_schema') AS reference_placements\n\tFROM pg_dist_node n\n\tLEFT JOIN pg_dist_placement p ON p.groupid=n.groupid\n\tLEFT JOIN pg_dist_shard s USING(shardid)\n\tLEFT JOIN pg_dist_partition d ON d.logicalrelid=s.logicalrelid\n\tLEFT JOIN pg_class c ON c.oid=s.logicalrelid\n\tLEFT JOIN pg_namespace ns ON ns.oid=c.relnamespace\n\tGROUP BY n.nodeid,n.nodename,n.nodeport,n.groupid,n.isactive,n.noderole ORDER BY n.nodeid\n\t\n2026-10-23 15:11:32.793 MSK [6612] FATAL:  canceling authentication due to timeout\n2026-10-23 15:12:05.773 MSK [6631] FATAL:  canceling authentication due to timeout\n2026-10-23 15:12:19.028 MSK [6652] FATAL:  canceling authentication due to timeout\n2026-10-23 15:13:24.591 MSK [6760] FATAL:  canceling authentication due to timeout\n2026-10-23 15:13:24.697 MSK [6761] FATAL:  canceling authentication due to timeout\n2026-10-23 15:13:24.930 MSK [6764] FATAL:  canceling authentication due to timeout\n2026-10-23 15:14:03.708 MSK [7249] FATAL:  terminating connection due to unexpected postmaster exit\n2026-10-23 15:14:03.708 MSK [1685] FATAL:  terminating connection due to unexpected postmaster exit\n2026-10-23 15:14:18.568 MSK [1] LOG:  There is no designated Main database.\n2026-10-23 15:14:18.569 MSK [1] LOG:  number of prepared transactions has not been configured, overriding\n2026-10-23 15:14:18.569 MSK [1] DETAIL:  max_prepared_transactions is now set to 120\n2026-10-23 15:14:18.635 MSK [1] LOG:  starting PostgreSQL 18.4 on aarch64-unknown-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit\n2026-10-23 15:14:18.635 MSK [1] LOG:  listening on IPv4 address \"0.0.0.0\", port 5432\n2026-10-23 15:14:18.635 MSK [1] LOG:  listening on IPv6 address \"::\", port 5432\n2026-10-23 15:14:18.654 MSK [1] LOG:  listening on Unix socket \"/var/run/postgresql/.s.PGSQL.5432\"\n2026-10-23 15:14:18.706 MSK [31] LOG:  database system was interrupted; last known up at 2026-10-23 15:04:00 MSK\n2026-10-23 15:14:18.707 MSK [32] FATAL:  the database system is starting up\n2026-10-23 15:14:18.739 MSK [33] FATAL:  the database system is starting up\n2026-10-23 15:14:18.799 MSK [31] LOG:  database system was not properly shut down; automatic recovery in progress\n2026-10-23 15:14:18.838 MSK [31] LOG:  redo starts at 0/3B8ABC8\n2026-10-23 15:14:18.838 MSK [31] LOG:  invalid record length at 0/3B8AD08: expected at least 24, got 0\n2026-10-23 15:14:18.838 MSK [31] LOG:  redo done at 0/3B8ACD0 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s\n2026-10-23 15:14:18.904 MSK [35] FATAL:  the database system is not yet accepting connections\n2026-10-23 15:14:18.904 MSK [35] DETAIL:  Consistent recovery state has not been yet reached.\n2026-10-23 15:14:18.904 MSK [34] FATAL:  the database system is not yet accepting connections\n2026-10-23 15:14:18.904 MSK [34] DETAIL:  Consistent recovery state has not been yet reached.\n2026-10-23 15:14:18.913 MSK [36] FATAL:  the database system is not yet accepting connections\n2026-10-23 15:14:18.913 MSK [36] DETAIL:  Consistent recovery state has not been yet reached.\n2026-10-23 15:14:18.961 MSK [29] LOG:  checkpoint starting: end-of-recovery immediate wait\n2026-10-23 15:14:19.022 MSK [29] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.002 s, sync=0.008 s, total=0.129 s; sync files=2, longest=0.005 s, average=0.004 s; distance=0 kB, estimate=0 kB; lsn=0/3B8AD08, redo lsn=0/3B8AD08\n2026-10-23 15:14:19.032 MSK [1] LOG:  database system is ready to accept connections\n2026-10-23 15:14:19.412 MSK [42] LOG:  starting maintenance daemon on database 16384 user 10\n2026-10-23 15:14:19.412 MSK [42] CONTEXT:  Citus maintenance daemon for database 16384 user 10\n"
+    },
+    {
+      "command": [
+        "docker",
+        "stats",
+        "--no-stream",
+        "coursework-citus-integrated-coordinator-1",
+        "coursework-citus-integrated-worker-2-1",
+        "coursework-citus-integrated-worker-3-1"
+      ],
+      "at": "2026-10-23T12:17:33.357842+00:00",
+      "exit_code": 0,
+      "stdout": "CONTAINER ID   NAME                                        CPU %     MEM USAGE / LIMIT   MEM %     NET I/O          BLOCK I/O         PIDS\n663da9b27730   coursework-citus-integrated-coordinator-1   12.95%    46.21MiB / 512MiB   9.03%     7.43MB / 13MB    29.4MB / 418kB    13\n46650dc32c00   coursework-citus-integrated-worker-2-1      5.49%     45.45MiB / 512MiB   8.88%     968kB / 7.41MB   37.6MB / 3.13MB   13\n0128d54564b8   coursework-citus-integrated-worker-3-1      0.14%     53.85MiB / 512MiB   10.52%    5MB / 13.1MB     68.1MB / 122MB    13\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "memory_pressure"
+      ],
+      "at": "2026-10-23T12:17:33.365682+00:00",
+      "exit_code": 0,
+      "stdout": "The system has 17179869184 (1048576 pages with a page size of 16384).\n\nStats: \nPages free: 6683 \nPages purgeable: 2803 \nPages purged: 117718768 \n\nSwap I/O:\nSwapins: 27198592 \nSwapouts: 30532340 \n\nPage Q counts:\nPages active: 190092 \nPages inactive: 189361 \nPages speculative: 813 \nPages throttled: 0 \nPages wired down: 247104 \n\nCompressor Stats:\nPages used by compressor: 374780 \nPages decompressed: 2211031030 \nPages compressed: 2314288516 \n\nFile I/O:\nPageins: 152410675 \nPageouts: 466131 \n\nSystem-wide memory free percentage: 38%\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "uptime"
+      ],
+      "at": "2026-10-23T12:17:33.386900+00:00",
+      "exit_code": 0,
+      "stdout": "15:17  up 3 days,  1:31, 2 users, load averages: 13.68 44.23 53.69\n",
+      "stderr": ""
+    }
+  ]
+}

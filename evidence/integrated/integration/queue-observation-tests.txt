@@ -1,0 +1,35 @@
+<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-shop/.venv/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_accepted_name_and_price_are_fixed (tests.test_order_queue.QueueIntegrationTests.test_accepted_name_and_price_are_fixed) ... ok
+test_blocked_old_requests_do_not_starve_a_new_request (tests.test_order_queue.QueueIntegrationTests.test_blocked_old_requests_do_not_starve_a_new_request) ... ok
+test_cancel_intent_wins_before_order_attempt (tests.test_order_queue.QueueIntegrationTests.test_cancel_intent_wins_before_order_attempt) ... ok
+test_changed_price_requires_confirmation_before_acceptance (tests.test_order_queue.QueueIntegrationTests.test_changed_price_requires_confirmation_before_acceptance) ... ok
+test_concurrent_intake_creates_one_durable_receipt (tests.test_order_queue.QueueIntegrationTests.test_concurrent_intake_creates_one_durable_receipt) ... ok
+test_concurrent_processors_create_exactly_one_order (tests.test_order_queue.QueueIntegrationTests.test_concurrent_processors_create_exactly_one_order) ... ok
+test_crash_after_remote_commit_before_local_projection_is_recovered (tests.test_order_queue.QueueIntegrationTests.test_crash_after_remote_commit_before_local_projection_is_recovered) ... ok
+test_expiry_and_cancellation_are_terminal_fences (tests.test_order_queue.QueueIntegrationTests.test_expiry_and_cancellation_are_terminal_fences) ... ok
+test_expiry_waits_for_predeadline_transaction_and_returns_its_order (tests.test_order_queue.QueueIntegrationTests.test_expiry_waits_for_predeadline_transaction_and_returns_its_order) ... ok
+test_http_contract_and_validation (tests.test_order_queue.QueueIntegrationTests.test_http_contract_and_validation) ... ok
+test_idempotency_replays_receipt_and_rejects_changed_intent (tests.test_order_queue.QueueIntegrationTests.test_idempotency_replays_receipt_and_rejects_changed_intent) ... ok
+test_known_foreign_key_failure_is_rejected_without_retry (tests.test_order_queue.QueueIntegrationTests.test_known_foreign_key_failure_is_rejected_without_retry) ... ok
+test_lost_commit_reply_reconciles_real_order_without_duplicate (tests.test_order_queue.QueueIntegrationTests.test_lost_commit_reply_reconciles_real_order_without_duplicate) ... ok
+test_mid_order_failure_rolls_back_guard_header_and_lines (tests.test_order_queue.QueueIntegrationTests.test_mid_order_failure_rolls_back_guard_header_and_lines) ... ok
+test_restart_reuses_saved_deadline_and_snapshot (tests.test_order_queue.QueueIntegrationTests.test_restart_reuses_saved_deadline_and_snapshot) ... ok
+test_unknown_guard_lock_timeout_never_confirms_false_cancellation (tests.test_order_queue.QueueIntegrationTests.test_unknown_guard_lock_timeout_never_confirms_false_cancellation) ... ok
+test_unknown_transaction_blocks_cancel_until_committed_outcome (tests.test_order_queue.QueueIntegrationTests.test_unknown_transaction_blocks_cancel_until_committed_outcome) ... ok
+test_control_events_have_stable_ids_and_bounded_structured_metadata (tests.test_observation.ObservationJournalTests.test_control_events_have_stable_ids_and_bounded_structured_metadata) ... ok
+test_fifo_spool_is_rejected_without_hanging_requests (tests.test_observation.ObservationJournalTests.test_fifo_spool_is_rejected_without_hanging_requests) ... ok
+test_interrupted_stream_is_not_reported_as_success (tests.test_observation.ObservationJournalTests.test_interrupted_stream_is_not_reported_as_success) ... ok
+test_short_write_does_not_corrupt_prior_or_following_records (tests.test_observation.ObservationJournalTests.test_short_write_does_not_corrupt_prior_or_following_records) ... ok
+test_spool_failure_is_logged_without_breaking_response (tests.test_observation.ObservationJournalTests.test_spool_failure_is_logged_without_breaking_response) ... ok
+test_stream_duration_finishes_after_last_body_chunk (tests.test_observation.ObservationJournalTests.test_stream_duration_finishes_after_last_body_chunk) ... ok
+test_successful_request_has_correlated_duration_and_safe_run_label (tests.test_observation.ObservationJournalTests.test_successful_request_has_correlated_duration_and_safe_run_label) ... ok
+test_symlink_spool_cannot_overwrite_another_file (tests.test_observation.ObservationJournalTests.test_symlink_spool_cannot_overwrite_another_file) ... ok
+test_unhandled_error_response_has_completion_and_correlation (tests.test_observation.ObservationJournalTests.test_unhandled_error_response_has_completion_and_correlation) ... ok
+test_unknown_and_invalid_identifier_paths_do_not_leak_into_journal (tests.test_observation.ObservationJournalTests.test_unknown_and_invalid_identifier_paths_do_not_leak_into_journal) ... ok
+test_validation_and_unavailable_database_are_distinct_observations (tests.test_observation.ObservationJournalTests.test_validation_and_unavailable_database_are_distinct_observations) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 59.206s
+
+OK

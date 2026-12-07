@@ -1,0 +1,152 @@
+{
+  "success": true,
+  "source_port": 56432,
+  "destination_port": 61432,
+  "source_read_only": true,
+  "before": {
+    "baseline": {
+      "order_statuses": {
+        "rows": 3,
+        "sha256": "6693ffd943d3996f261c2230ff8ac1ed7b4a9204e80b44f17ecca7d47975ce14"
+      },
+      "product_categories": {
+        "rows": 24,
+        "sha256": "ced8ff3a4e432d1320d2003aa591964e0b23bbb1185fa4e33653ecc82c95aa20"
+      },
+      "stores": {
+        "rows": 32,
+        "sha256": "afb8fd37caf5c05cfa47606e9de3a5b4b4ed18c6ab5c733cbdae8612c4dfc50c"
+      },
+      "customers": {
+        "rows": 1600,
+        "sha256": "71ba720085a763107304557c529367cc1fa07e0920f3cd5a83ccbfe339873cf7"
+      },
+      "products": {
+        "rows": 6208,
+        "sha256": "74d5a94ace81de15fed463a1abcac79565de10f52d02b2435cb86cfd15be254d"
+      },
+      "orders": {
+        "rows": 9600,
+        "sha256": "e758cd8f58677608f3d715cbbc06b22c8dc1da48ce192219ea3c59350dccc7d2"
+      },
+      "order_items": {
+        "rows": 19200,
+        "sha256": "ce6058a0bfe1e4f211f3b2f7e4f9d04f27267c18ee4642dd5c64570ac40f0239"
+      },
+      "revenue": "75488596.40"
+    },
+    "shop": {
+      "order_statuses": {
+        "rows": 3,
+        "sha256": "6693ffd943d3996f261c2230ff8ac1ed7b4a9204e80b44f17ecca7d47975ce14"
+      },
+      "product_categories": {
+        "rows": 24,
+        "sha256": "ced8ff3a4e432d1320d2003aa591964e0b23bbb1185fa4e33653ecc82c95aa20"
+      },
+      "stores": {
+        "rows": 32,
+        "sha256": "afb8fd37caf5c05cfa47606e9de3a5b4b4ed18c6ab5c733cbdae8612c4dfc50c"
+      },
+      "customers": {
+        "rows": 1600,
+        "sha256": "71ba720085a763107304557c529367cc1fa07e0920f3cd5a83ccbfe339873cf7"
+      },
+      "products": {
+        "rows": 6208,
+        "sha256": "74d5a94ace81de15fed463a1abcac79565de10f52d02b2435cb86cfd15be254d"
+      },
+      "orders": {
+        "rows": 9603,
+        "sha256": "685f0bda41200992fd71051cd0237718bb9c00ed751ff398e61b7bf688c76f6d"
+      },
+      "order_items": {
+        "rows": 19205,
+        "sha256": "7e67e4c062d938cc848e939dc5f5d49b73624d52331d00d954c84c8d418cf031"
+      },
+      "revenue": "75488686.33"
+    }
+  },
+  "after": {
+    "baseline": {
+      "order_statuses": {
+        "rows": 3,
+        "sha256": "6693ffd943d3996f261c2230ff8ac1ed7b4a9204e80b44f17ecca7d47975ce14"
+      },
+      "product_categories": {
+        "rows": 24,
+        "sha256": "ced8ff3a4e432d1320d2003aa591964e0b23bbb1185fa4e33653ecc82c95aa20"
+      },
+      "stores": {
+        "rows": 32,
+        "sha256": "afb8fd37caf5c05cfa47606e9de3a5b4b4ed18c6ab5c733cbdae8612c4dfc50c"
+      },
+      "customers": {
+        "rows": 1600,
+        "sha256": "71ba720085a763107304557c529367cc1fa07e0920f3cd5a83ccbfe339873cf7"
+      },
+      "products": {
+        "rows": 6208,
+        "sha256": "74d5a94ace81de15fed463a1abcac79565de10f52d02b2435cb86cfd15be254d"
+      },
+      "orders": {
+        "rows": 9600,
+        "sha256": "e758cd8f58677608f3d715cbbc06b22c8dc1da48ce192219ea3c59350dccc7d2"
+      },
+      "order_items": {
+        "rows": 19200,
+        "sha256": "ce6058a0bfe1e4f211f3b2f7e4f9d04f27267c18ee4642dd5c64570ac40f0239"
+      },
+      "revenue": "75488596.40"
+    },
+    "shop": {
+      "order_statuses": {
+        "rows": 3,
+        "sha256": "6693ffd943d3996f261c2230ff8ac1ed7b4a9204e80b44f17ecca7d47975ce14"
+      },
+      "product_categories": {
+        "rows": 24,
+        "sha256": "ced8ff3a4e432d1320d2003aa591964e0b23bbb1185fa4e33653ecc82c95aa20"
+      },
+      "stores": {
+        "rows": 32,
+        "sha256": "afb8fd37caf5c05cfa47606e9de3a5b4b4ed18c6ab5c733cbdae8612c4dfc50c"
+      },
+      "customers": {
+        "rows": 1600,
+        "sha256": "71ba720085a763107304557c529367cc1fa07e0920f3cd5a83ccbfe339873cf7"
+      },
+      "products": {
+        "rows": 6208,
+        "sha256": "74d5a94ace81de15fed463a1abcac79565de10f52d02b2435cb86cfd15be254d"
+      },
+      "orders": {
+        "rows": 9603,
+        "sha256": "685f0bda41200992fd71051cd0237718bb9c00ed751ff398e61b7bf688c76f6d"
+      },
+      "order_items": {
+        "rows": 19205,
+        "sha256": "7e67e4c062d938cc848e939dc5f5d49b73624d52331d00d954c84c8d418cf031"
+      },
+      "revenue": "75488686.33"
+    }
+  },
+  "pilot_rows": {
+    "probe": 10000,
+    "persistence_probe": 1
+  },
+  "invariants": {
+    "baseline": {
+      "orders_without_customer": 0,
+      "items_without_order": 0,
+      "items_without_product": 0,
+      "empty_orders": 0
+    },
+    "shop": {
+      "orders_without_customer": 0,
+      "items_without_order": 0,
+      "items_without_product": 0,
+      "empty_orders": 0
+    }
+  }
+}

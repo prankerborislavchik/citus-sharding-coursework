@@ -1,0 +1,3218 @@
+{
+  "version": 1,
+  "policy": "first-valid-environment-only/v1",
+  "created_utc": "2026-10-22T23:22:14.067300+00:00",
+  "configuration_id": "f08be6b3856a0a8ecfb29043e2efe303668687f35de1bcabf5572ab07ed374ff",
+  "fixed_files": {
+    "configuration.json": "bb2a49df3f745d951719f59073495dc507943d247b7e994a7377f7122d1ee84b",
+    "schedule.json": "0c8f2a4897282bb77ff1abfb82ffef0f2a487acf069f818ad05f1390b756ec22",
+    "preparation/plan-postgres-9600-store-aggregate.txt": "249cf7cc7bf9eac93cc6265afedff6173507f4dbd6c5157cdbb217ca57414906",
+    "preparation/plan-postgres-9600-recent.txt": "66af9a3aeb705659ee1e38db022f27fdb348775e0ce9a4f2be6ddf5632a4ca25",
+    "preparation/plan-citus-9600-aggregate.txt": "db16eb741d13f168e6cfa285721c731f08c06ac36e3a02418db1f93698419f0b",
+    "preparation/prepare-postgres-9600.json": "8110e3655e633ea3e93bfdb41c5f9d7b2dc38d9459b5a0873d5731ec2c831289",
+    "preparation/plan-citus-9600-recent.txt": "9091c1b60e9efd7c994a59c52ae3955cfb4cb4e8e3902dcc34f033bd52e88f98",
+    "preparation/plan-citus-9600-store-aggregate.txt": "776c92e430a29d32b31e89f8e3c1c97e96c33879976cb8bd9b18b311ff191420",
+    "preparation/plan-postgres-9600-aggregate.txt": "d27c6aa210efe6baacb113fac6c330ee08facafc9ffac890dbdfd9d1cbc6ad4c",
+    "preparation/prepare-citus-9600.json": "cb8eab4fdc26617c3d5595699d347828903f03bb81defeb6ecbede56e71b54a6",
+    "preparation/plan-postgres-96000-aggregate.txt": "6874c271686918c8ab74cd02f68f8684a7b13608504aa66e67c095599bf3ebbe",
+    "preparation/plan-citus-96000-store-aggregate.txt": "8786a768af1aaf260630287d50c1732b5773843212e894d9aa4da60367b86c24",
+    "preparation/plan-citus-96000-aggregate.txt": "6d2918bd4f8c7705c85ea5535c36a46eee0ab35793189fc696d482e81a61ec28",
+    "preparation/plan-citus-96000-recent.txt": "4cf2feec836a2be3f73d011764ecdbf39861e2d15653c521273169a49e9c1576",
+    "preparation/plan-postgres-96000-recent.txt": "2fdfa54f9fafa317d631349b129fba62f8a96d00b52b6ecc33075d0bbe8c39c6",
+    "preparation/plan-postgres-96000-store-aggregate.txt": "bb6a7e02a59defe45d1f11c9e452bca6d98c3fc658806004154096a62b68f5d8",
+    "preparation/prepare-citus-96000.json": "3d43ab53f105999c82f9aaf593268e66bc187c15f190f540615df082253b8b65",
+    "preparation/prepare-postgres-96000.json": "6448ab07bddb0c8af0471aa45dfda93aa90bacefe19cbb2f59f2ae2e30a51207"
+  },
+  "calibration": {
+    "9600/insert": {
+      "operations": 1632,
+      "probe_operations": 64,
+      "probe_seconds": [
+        0.1987484580022283,
+        0.28266179098864086
+      ],
+      "target_seconds_faster_single_client": 5.0,
+      "cap": 8192,
+      "warmup_operations": 32
+    },
+    "9600/recent": {
+      "operations": 4832,
+      "probe_operations": 64,
+      "probe_seconds": [
+        0.06630545799271204,
+        0.13194766599917784
+      ],
+      "target_seconds_faster_single_client": 5.0,
+      "cap": 8192,
+      "warmup_operations": 32
+    },
+    "9600/aggregate": {
+      "operations": 672,
+      "probe_operations": 64,
+      "probe_seconds": [
+        0.5509282919811085,
+        0.497423875000095
+      ],
+      "target_seconds_faster_single_client": 5.0,
+      "cap": 1024,
+      "warmup_operations": 32
+    },
+    "96000/insert": {
+      "operations": 2336,
+      "probe_operations": 64,
+      "probe_seconds": [
+        0.13732779200654477,
+        0.19839725000201724
+      ],
+      "target_seconds_faster_single_client": 5.0,
+      "cap": 8192,
+      "warmup_operations": 32
+    },
+    "96000/recent": {
+      "operations": 1280,
+      "probe_operations": 64,
+      "probe_seconds": [
+        0.25252125001861714,
+        0.3255305420025252
+      ],
+      "target_seconds_faster_single_client": 5.0,
+      "cap": 8192,
+      "warmup_operations": 32
+    },
+    "96000/aggregate": {
+      "operations": 64,
+      "probe_operations": 64,
+      "probe_seconds": [
+        5.514353667007526,
+        5.8715649580117315
+      ],
+      "target_seconds_faster_single_client": 5.0,
+      "cap": 1024,
+      "warmup_operations": 32
+    }
+  },
+  "attempts": [
+    {
+      "kind": "calibration",
+      "slot": "postgres-9600-1-insert-r1",
+      "job": {
+        "backend": "postgres",
+        "orders": 9600,
+        "clients": 1,
+        "workload": "insert",
+        "repeat": 1
+      },
+      "attempt": 1,
+      "path": "attempts/calibration/postgres-9600-1-insert-r1/0001/runs/postgres-9600-1-insert-r1.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/calibration/postgres-9600-1-insert-r1/0001/runs/postgres-9600-1-insert-r1.json": "b3e3f73416010ebe4e8e5e1bc3262abf2a34cdf29183fc65d96118b1547014b5",
+        "attempts/calibration/postgres-9600-1-insert-r1/0001/runs/postgres-9600-1-insert-r1.csv": "06fce790b384f16d5394f8c38c0ccba81819070d02c0a31b46a618a0d13e1816",
+        "attempts/calibration/postgres-9600-1-insert-r1/0001/warmups/postgres-9600-1-insert-r1.json": "1266ea6559a1cfdbc2d37fae64c219a9dca62201d8fc8607c5782f0e7efbf80a"
+      },
+      "intent_utc": "2026-10-22T23:22:35.913201+00:00",
+      "recorded_utc": "2026-10-22T23:22:44.490692+00:00"
+    },
+    {
+      "kind": "calibration",
+      "slot": "citus-9600-1-insert-r1",
+      "job": {
+        "backend": "citus",
+        "orders": 9600,
+        "clients": 1,
+        "workload": "insert",
+        "repeat": 1
+      },
+      "attempt": 1,
+      "path": "attempts/calibration/citus-9600-1-insert-r1/0001/runs/citus-9600-1-insert-r1.json",
+      "state": "rejected_environment",
+      "reason": "observed swap/load/background CPU exceeded unchanged thresholds",
+      "files": {
+        "attempts/calibration/citus-9600-1-insert-r1/0001/runs/citus-9600-1-insert-r1.json": "898285bee1f4d1830acc3b3c197d4422fc29251b59ecdfc5cc36ae8e7e74b048",
+        "attempts/calibration/citus-9600-1-insert-r1/0001/runs/citus-9600-1-insert-r1.csv": "ebec48b6595fb550ac5f1965170b19e7f83f17a644509638959cb7b80a02de43",
+        "attempts/calibration/citus-9600-1-insert-r1/0001/warmups/citus-9600-1-insert-r1.json": "d17732aba0e7423985ef2da80f97bac8c07474bdda7b6990d3837f337061ddb0"
+      },
+      "intent_utc": "2026-10-22T23:22:54.696051+00:00",
+      "recorded_utc": "2026-10-22T23:23:04.599101+00:00"
+    },
+    {
+      "kind": "calibration",
+      "slot": "citus-9600-1-insert-r1",
+      "job": {
+        "backend": "citus",
+        "orders": 9600,
+        "clients": 1,
+        "workload": "insert",
+        "repeat": 1
+      },
+      "attempt": 2,
+      "path": "attempts/calibration/citus-9600-1-insert-r1/0002/runs/citus-9600-1-insert-r1.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/calibration/citus-9600-1-insert-r1/0002/runs/citus-9600-1-insert-r1.json": "716eb703dd93d452517819993a42c97a2b8e81957bc5984c169377d84e94e95c",
+        "attempts/calibration/citus-9600-1-insert-r1/0002/runs/citus-9600-1-insert-r1.csv": "ea3f5e4653eb4f88606a439cc131891ce8a819033c85ad96ec0bd59f218cddfc",
+        "attempts/calibration/citus-9600-1-insert-r1/0002/warmups/citus-9600-1-insert-r1.json": "08e19939892951fafa361b9cdf2b0dfb0c5a7adf1b0d94ad24779d3cc94cf65b"
+      },
+      "intent_utc": "2026-10-22T23:23:09.493098+00:00",
+      "recorded_utc": "2026-10-22T23:23:19.380802+00:00"
+    },
+    {
+      "kind": "calibration",
+      "slot": "postgres-9600-1-recent-r1",
+      "job": {
+        "backend": "postgres",
+        "orders": 9600,
+        "clients": 1,
+        "workload": "recent",
+        "repeat": 1
+      },
+      "attempt": 1,
+      "path": "attempts/calibration/postgres-9600-1-recent-r1/0001/runs/postgres-9600-1-recent-r1.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/calibration/postgres-9600-1-recent-r1/0001/runs/postgres-9600-1-recent-r1.json": "de186db30c6f28f8f61085c3458f05f50648f94ca39c1faf3cae3c3067d4da99",
+        "attempts/calibration/postgres-9600-1-recent-r1/0001/runs/postgres-9600-1-recent-r1.csv": "bcae82eb242e413afe62b586ed8c8f879ade6e3e038c92c690e1cdd0b33d5771",
+        "attempts/calibration/postgres-9600-1-recent-r1/0001/warmups/postgres-9600-1-recent-r1.json": "a7235edbeb9361cff14d870a18a65b086eed5fff404d9cd9493c2994bc58b331"
+      },
+      "intent_utc": "2026-10-22T23:23:28.820868+00:00",
+      "recorded_utc": "2026-10-22T23:23:37.270449+00:00"
+    },
+    {
+      "kind": "calibration",
+      "slot": "citus-9600-1-recent-r1",
+      "job": {
+        "backend": "citus",
+        "orders": 9600,
+        "clients": 1,
+        "workload": "recent",
+        "repeat": 1
+      },
+      "attempt": 1,
+      "path": "attempts/calibration/citus-9600-1-recent-r1/0001/runs/citus-9600-1-recent-r1.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/calibration/citus-9600-1-recent-r1/0001/runs/citus-9600-1-recent-r1.json": "95d4b4418088a0812ea21b5985dbbd87047746c79b656c2bd174573ed8cc614f",
+        "attempts/calibration/citus-9600-1-recent-r1/0001/runs/citus-9600-1-recent-r1.csv": "c7b4907bce3ffaf27296cbb2071cb7e0cc1bb5d07132a994790e7ed4e609281e",
+        "attempts/calibration/citus-9600-1-recent-r1/0001/warmups/citus-9600-1-recent-r1.json": "805483485a2b0207f2fb1d37157a86d442b8c2fa751481cd0a9a12a4d742351b"
+      },
+      "intent_utc": "2026-10-22T23:23:47.527177+00:00",
+      "recorded_utc": "2026-10-22T23:23:57.473431+00:00"
+    },
+    {
+      "kind": "calibration",
+      "slot": "postgres-9600-1-aggregate-r1",
+      "job": {
+        "backend": "postgres",
+        "orders": 9600,
+        "clients": 1,
+        "workload": "aggregate",
+        "repeat": 1
+      },
+      "attempt": 1,
+      "path": "attempts/calibration/postgres-9600-1-aggregate-r1/0001/runs/postgres-9600-1-aggregate-r1.json",
+      "state": "rejected_environment",
+      "reason": "observed swap/load/background CPU exceeded unchanged thresholds",
+      "files": {
+        "attempts/calibration/postgres-9600-1-aggregate-r1/0001/runs/postgres-9600-1-aggregate-r1.json": "1572212eadd7294aeb221cf70c9ab3616dbd693812d93bf2b8203a205f6249c8",
+        "attempts/calibration/postgres-9600-1-aggregate-r1/0001/runs/postgres-9600-1-aggregate-r1.csv": "3022949c69bc924638c1205a0071547ce8edf3c4c6c8d7c9ed2a63db364de5eb",
+        "attempts/calibration/postgres-9600-1-aggregate-r1/0001/warmups/postgres-9600-1-aggregate-r1.json": "26ba9bbeb342722a899eac7ff678a0c3a526220f78b4d7329e10e605575c5536"
+      },
+      "intent_utc": "2026-10-22T23:24:07.061190+00:00",
+      "recorded_utc": "2026-10-22T23:25:17.950602+00:00"
+    },
+    {
+      "kind": "calibration",
+      "slot": "postgres-9600-1-aggregate-r1",
+      "job": {
+        "backend": "postgres",
+        "orders": 9600,
+        "clients": 1,
+        "workload": "aggregate",
+        "repeat": 1
+      },
+      "attempt": 2,
+      "path": "attempts/calibration/postgres-9600-1-aggregate-r1/0002/runs/postgres-9600-1-aggregate-r1.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/calibration/postgres-9600-1-aggregate-r1/0002/runs/postgres-9600-1-aggregate-r1.json": "2ae7ee9cd71eb0fa1a94d99812b4befb7198a9d4548bac11190f67120b626e38",
+        "attempts/calibration/postgres-9600-1-aggregate-r1/0002/runs/postgres-9600-1-aggregate-r1.csv": "79169a78cea0cdebca17927b4d44343b9863a0bd424af0d2b5cf825c17447d04",
+        "attempts/calibration/postgres-9600-1-aggregate-r1/0002/warmups/postgres-9600-1-aggregate-r1.json": "64fb1f6a538c876ef2c889420cc0246b5a720a8a5ed2a02df86e32bf7bdffc45"
+      },
+      "intent_utc": "2026-10-22T23:25:22.078839+00:00",
+      "recorded_utc": "2026-10-22T23:25:30.777866+00:00"
+    },
+    {
+      "kind": "calibration",
+      "slot": "citus-9600-1-aggregate-r1",
+      "job": {
+        "backend": "citus",
+        "orders": 9600,
+        "clients": 1,
+        "workload": "aggregate",
+        "repeat": 1
+      },
+      "attempt": 1,
+      "path": "attempts/calibration/citus-9600-1-aggregate-r1/0001/runs/citus-9600-1-aggregate-r1.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/calibration/citus-9600-1-aggregate-r1/0001/runs/citus-9600-1-aggregate-r1.json": "444e71c83d6ad5265a4c35f8740f920cfe8dfbdfc2ad4bd93ef4c153b6949865",
+        "attempts/calibration/citus-9600-1-aggregate-r1/0001/runs/citus-9600-1-aggregate-r1.csv": "48e1fff64cb1c082a76e87a10c1be0592a48338e61bd37803ea1a27d952996f0",
+        "attempts/calibration/citus-9600-1-aggregate-r1/0001/warmups/citus-9600-1-aggregate-r1.json": "dafc9facd04563ee273f918d19c0ab28cdc4966c2ca056f2ee65609016282011"
+      },
+      "intent_utc": "2026-10-22T23:25:41.167602+00:00",
+      "recorded_utc": "2026-10-22T23:25:51.220261+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-9600-1-insert-r1",
+      "job": {
+        "backend": "postgres",
+        "orders": 9600,
+        "clients": 1,
+        "workload": "insert",
+        "repeat": 1
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-9600-1-insert-r1/0001/runs/postgres-9600-1-insert-r1.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-9600-1-insert-r1/0001/runs/postgres-9600-1-insert-r1.json": "a07c35aa3ebee6d9c3ff86e66a96cb8513b601bfd5e3014e0161c4c5b759a0c5",
+        "attempts/measured/postgres-9600-1-insert-r1/0001/runs/postgres-9600-1-insert-r1.csv": "083cb6ef124f1b0c1b7d16d0ebf1347f971ab31d43498018dbaefa82beef43c6",
+        "attempts/measured/postgres-9600-1-insert-r1/0001/warmups/postgres-9600-1-insert-r1.json": "91eef155ef5ecdc041616c416bf57f70e993f4bfc20a91acfbb4297c4ee7d8a2"
+      },
+      "intent_utc": "2026-10-22T23:26:00.565436+00:00",
+      "recorded_utc": "2026-10-22T23:26:10.700477+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-9600-1-insert-r1",
+      "job": {
+        "backend": "citus",
+        "orders": 9600,
+        "clients": 1,
+        "workload": "insert",
+        "repeat": 1
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-9600-1-insert-r1/0001/runs/citus-9600-1-insert-r1.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-9600-1-insert-r1/0001/runs/citus-9600-1-insert-r1.json": "4141cd293d536891dad5dcf39dd2705720e7702be1558aac3a3141fbaab2df74",
+        "attempts/measured/citus-9600-1-insert-r1/0001/runs/citus-9600-1-insert-r1.csv": "c92a1575605711e4287a9af2ed6befa4c0602ae1630f380025db3deae909547e",
+        "attempts/measured/citus-9600-1-insert-r1/0001/warmups/citus-9600-1-insert-r1.json": "bfae7c3bfabbcb20b9e1511fa2c668942c31bf332c6be2b5c9611641efdeb41c"
+      },
+      "intent_utc": "2026-10-22T23:27:25.232940+00:00",
+      "recorded_utc": "2026-10-22T23:27:38.532621+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-9600-1-insert-r2",
+      "job": {
+        "backend": "citus",
+        "orders": 9600,
+        "clients": 1,
+        "workload": "insert",
+        "repeat": 2
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-9600-1-insert-r2/0001/runs/citus-9600-1-insert-r2.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-9600-1-insert-r2/0001/runs/citus-9600-1-insert-r2.json": "7c2acbd66c88575721021ebb38b560f30758469be6e63c0e52d6b75f53108abe",
+        "attempts/measured/citus-9600-1-insert-r2/0001/runs/citus-9600-1-insert-r2.csv": "099ccad34c57156d4fef24d986f9e769fdc519b7108380c7193d50ef3c6e8fa1",
+        "attempts/measured/citus-9600-1-insert-r2/0001/warmups/citus-9600-1-insert-r2.json": "95dd9286ee6a8c3a45bb33d65f368439a44b425c2d07079356decdf56fd7175a"
+      },
+      "intent_utc": "2026-10-22T23:27:43.476503+00:00",
+      "recorded_utc": "2026-10-22T23:27:57.075473+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-9600-1-insert-r2",
+      "job": {
+        "backend": "postgres",
+        "orders": 9600,
+        "clients": 1,
+        "workload": "insert",
+        "repeat": 2
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-9600-1-insert-r2/0001/runs/postgres-9600-1-insert-r2.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-9600-1-insert-r2/0001/runs/postgres-9600-1-insert-r2.json": "263ca5c44d9892855e5c004d697e07eb211a28021595d2d9c5acb2e38ee72e2f",
+        "attempts/measured/postgres-9600-1-insert-r2/0001/runs/postgres-9600-1-insert-r2.csv": "d8c47548d8f0c9859fa678188cea4cb4b69e5797b9101e6a034b653346dfe38b",
+        "attempts/measured/postgres-9600-1-insert-r2/0001/warmups/postgres-9600-1-insert-r2.json": "a8ff682ae5f42311f3c989f15425822e85da3a028df328bb7dfd438e0b2da08f"
+      },
+      "intent_utc": "2026-10-22T23:28:06.579757+00:00",
+      "recorded_utc": "2026-10-22T23:28:16.419336+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-9600-1-insert-r3",
+      "job": {
+        "backend": "postgres",
+        "orders": 9600,
+        "clients": 1,
+        "workload": "insert",
+        "repeat": 3
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-9600-1-insert-r3/0001/runs/postgres-9600-1-insert-r3.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-9600-1-insert-r3/0001/runs/postgres-9600-1-insert-r3.json": "e05200ec7e616714d06fecf622b24c4d22d6c079b2f43df5b6b38abe792f0f56",
+        "attempts/measured/postgres-9600-1-insert-r3/0001/runs/postgres-9600-1-insert-r3.csv": "f600506b80abb6cc6dbc2a9249d1bccaf3c28b1a32591c8cb6482e4bbe9efbed",
+        "attempts/measured/postgres-9600-1-insert-r3/0001/warmups/postgres-9600-1-insert-r3.json": "7bff5103e525e5c2cb775c101f7d31338057d64f40d8811253e32e7542b1a16f"
+      },
+      "intent_utc": "2026-10-22T23:28:20.307441+00:00",
+      "recorded_utc": "2026-10-22T23:28:30.108266+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-9600-1-insert-r3",
+      "job": {
+        "backend": "citus",
+        "orders": 9600,
+        "clients": 1,
+        "workload": "insert",
+        "repeat": 3
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-9600-1-insert-r3/0001/runs/citus-9600-1-insert-r3.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-9600-1-insert-r3/0001/runs/citus-9600-1-insert-r3.json": "d142dc0bd8ff1674c154e10e92aacf27da46819b4ac96e6e76784d1b309272ac",
+        "attempts/measured/citus-9600-1-insert-r3/0001/runs/citus-9600-1-insert-r3.csv": "6719406118b70426630939c2e518f212254e3fd3bb905724686992027d1e86f1",
+        "attempts/measured/citus-9600-1-insert-r3/0001/warmups/citus-9600-1-insert-r3.json": "ec5152642b9e6446333895a856c54a2fab1309d8cfb430c2027d647a429bf30b"
+      },
+      "intent_utc": "2026-10-22T23:28:40.530145+00:00",
+      "recorded_utc": "2026-10-22T23:28:54.027617+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-9600-1-insert-r4",
+      "job": {
+        "backend": "citus",
+        "orders": 9600,
+        "clients": 1,
+        "workload": "insert",
+        "repeat": 4
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-9600-1-insert-r4/0001/runs/citus-9600-1-insert-r4.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-9600-1-insert-r4/0001/runs/citus-9600-1-insert-r4.json": "803b53c71c0454396c3ef65fd40058a399393a014971d03e98fb2c7e8437c39c",
+        "attempts/measured/citus-9600-1-insert-r4/0001/runs/citus-9600-1-insert-r4.csv": "a337671fa843d287b7247328166dc6070687b3a92bcb0da05609530534615565",
+        "attempts/measured/citus-9600-1-insert-r4/0001/warmups/citus-9600-1-insert-r4.json": "eb53595750afda88aae014d0352e7e230224dbbeefe5966189d54bd241622f2d"
+      },
+      "intent_utc": "2026-10-22T23:28:58.942401+00:00",
+      "recorded_utc": "2026-10-22T23:29:12.769622+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-9600-1-insert-r4",
+      "job": {
+        "backend": "postgres",
+        "orders": 9600,
+        "clients": 1,
+        "workload": "insert",
+        "repeat": 4
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-9600-1-insert-r4/0001/runs/postgres-9600-1-insert-r4.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-9600-1-insert-r4/0001/runs/postgres-9600-1-insert-r4.json": "301fdd07f74c3f1fc95ed760ba3584e38705d9b068d5759d23b11c58887f13dd",
+        "attempts/measured/postgres-9600-1-insert-r4/0001/runs/postgres-9600-1-insert-r4.csv": "5aefe9f3e44fa520a2119246c7fc8fa7d14c8b56ff371bfdf5ef93b2941d125e",
+        "attempts/measured/postgres-9600-1-insert-r4/0001/warmups/postgres-9600-1-insert-r4.json": "6e92e9895893d7d506cfc9cbd0dfe96ecea8b327621eccf856b75ea5166ee616"
+      },
+      "intent_utc": "2026-10-22T23:29:22.263720+00:00",
+      "recorded_utc": "2026-10-22T23:29:32.270687+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-9600-1-insert-r5",
+      "job": {
+        "backend": "postgres",
+        "orders": 9600,
+        "clients": 1,
+        "workload": "insert",
+        "repeat": 5
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-9600-1-insert-r5/0001/runs/postgres-9600-1-insert-r5.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-9600-1-insert-r5/0001/runs/postgres-9600-1-insert-r5.json": "5e1996c05bd9ad6c0c55f57c0b2509e739a016991c320a039dc4bfc2397df17a",
+        "attempts/measured/postgres-9600-1-insert-r5/0001/runs/postgres-9600-1-insert-r5.csv": "e4ef481ff950206a537fc494b374aa6052e45f86a680fb351a3a99bc710c8d79",
+        "attempts/measured/postgres-9600-1-insert-r5/0001/warmups/postgres-9600-1-insert-r5.json": "54bfa3c1cb7430ebc402c53a8bce62210f1f2e6bcbac452a20cdea1f3fb35c7c"
+      },
+      "intent_utc": "2026-10-22T23:29:36.195691+00:00",
+      "recorded_utc": "2026-10-22T23:29:46.118874+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-9600-1-insert-r5",
+      "job": {
+        "backend": "citus",
+        "orders": 9600,
+        "clients": 1,
+        "workload": "insert",
+        "repeat": 5
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-9600-1-insert-r5/0001/runs/citus-9600-1-insert-r5.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-9600-1-insert-r5/0001/runs/citus-9600-1-insert-r5.json": "826e11640c683e00c10b6fac5c6dde7ccb838db91e90a8c103210376d92f4824",
+        "attempts/measured/citus-9600-1-insert-r5/0001/runs/citus-9600-1-insert-r5.csv": "7060f0be77a50b7dd94cab85c7073e90f6639e086daf943d499caa8cdce39788",
+        "attempts/measured/citus-9600-1-insert-r5/0001/warmups/citus-9600-1-insert-r5.json": "ee219e8b4ff5e5be5f958d7ea465357a0fd503355d943899103975ce8a422797"
+      },
+      "intent_utc": "2026-10-22T23:29:56.394805+00:00",
+      "recorded_utc": "2026-10-22T23:30:09.950430+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-9600-1-recent-r1",
+      "job": {
+        "backend": "postgres",
+        "orders": 9600,
+        "clients": 1,
+        "workload": "recent",
+        "repeat": 1
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-9600-1-recent-r1/0001/runs/postgres-9600-1-recent-r1.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-9600-1-recent-r1/0001/runs/postgres-9600-1-recent-r1.json": "45c35deb43613aa39970638b38cd0f46f6f010f4a0be12c36cf2333ee6c9acb7",
+        "attempts/measured/postgres-9600-1-recent-r1/0001/runs/postgres-9600-1-recent-r1.csv": "411fec0e33ce1b5ddfd17cf9d7647b1435f6038079241dec78d83e6f51e60be6",
+        "attempts/measured/postgres-9600-1-recent-r1/0001/warmups/postgres-9600-1-recent-r1.json": "b981b4cbcd91a541974bf7b9734c0ea8f6b9a8063c129c3ac8575d954981324e"
+      },
+      "intent_utc": "2026-10-22T23:30:19.403585+00:00",
+      "recorded_utc": "2026-10-22T23:30:30.861131+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-9600-1-recent-r1",
+      "job": {
+        "backend": "citus",
+        "orders": 9600,
+        "clients": 1,
+        "workload": "recent",
+        "repeat": 1
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-9600-1-recent-r1/0001/runs/citus-9600-1-recent-r1.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-9600-1-recent-r1/0001/runs/citus-9600-1-recent-r1.json": "4b1f549a0c924578ec70a21bf31e9b3d01b6c7b234c2151f05b4dbcda17c31b9",
+        "attempts/measured/citus-9600-1-recent-r1/0001/runs/citus-9600-1-recent-r1.csv": "e6894c181df926f3bb3114fcc514040f18264af3757819a906e9e8c1221188e9",
+        "attempts/measured/citus-9600-1-recent-r1/0001/warmups/citus-9600-1-recent-r1.json": "69de11ecc5b49f9a3a660e7f9bbd852107f70dd52cbb98118c8218e169e6ab68"
+      },
+      "intent_utc": "2026-10-22T23:30:41.207678+00:00",
+      "recorded_utc": "2026-10-22T23:30:58.346061+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-9600-1-recent-r2",
+      "job": {
+        "backend": "citus",
+        "orders": 9600,
+        "clients": 1,
+        "workload": "recent",
+        "repeat": 2
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-9600-1-recent-r2/0001/runs/citus-9600-1-recent-r2.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-9600-1-recent-r2/0001/runs/citus-9600-1-recent-r2.json": "6e3514b11b41a39787107307f4587275f28b51dea397662db30b0d686e61f640",
+        "attempts/measured/citus-9600-1-recent-r2/0001/runs/citus-9600-1-recent-r2.csv": "a05ba21687e526eec2e920cd20618bbf08dd72b3480c584f738426910871ee22",
+        "attempts/measured/citus-9600-1-recent-r2/0001/warmups/citus-9600-1-recent-r2.json": "f805bc6212dd182714bbf58eb2048c79a24a16ba3bef437ed19414b244307db7"
+      },
+      "intent_utc": "2026-10-22T23:31:03.279426+00:00",
+      "recorded_utc": "2026-10-22T23:31:20.333630+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-9600-1-recent-r2",
+      "job": {
+        "backend": "postgres",
+        "orders": 9600,
+        "clients": 1,
+        "workload": "recent",
+        "repeat": 2
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-9600-1-recent-r2/0001/runs/postgres-9600-1-recent-r2.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-9600-1-recent-r2/0001/runs/postgres-9600-1-recent-r2.json": "9aa5eeeefa6baec9c506b2303e05da45efc962e386e85c7fb2fa79e72b38df2a",
+        "attempts/measured/postgres-9600-1-recent-r2/0001/runs/postgres-9600-1-recent-r2.csv": "e661519d3f7d165fbe1e17c31dfcfbb55e7ebe5a0def83e1c2910394c83b0f68",
+        "attempts/measured/postgres-9600-1-recent-r2/0001/warmups/postgres-9600-1-recent-r2.json": "ae133f422a72b21b63049053be63b2f853e040b3df5e7c0f82cb71c1ce8b222f"
+      },
+      "intent_utc": "2026-10-22T23:31:29.802968+00:00",
+      "recorded_utc": "2026-10-22T23:31:41.150072+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-9600-1-recent-r3",
+      "job": {
+        "backend": "postgres",
+        "orders": 9600,
+        "clients": 1,
+        "workload": "recent",
+        "repeat": 3
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-9600-1-recent-r3/0001/runs/postgres-9600-1-recent-r3.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-9600-1-recent-r3/0001/runs/postgres-9600-1-recent-r3.json": "96b556d0fe067bf0825a83c92b60f22f6b6e7990ee73a0b65a31c711211dfa08",
+        "attempts/measured/postgres-9600-1-recent-r3/0001/runs/postgres-9600-1-recent-r3.csv": "66b8f39a8f3e57ba5655d8e772767258a67f1513c3091badc6b781ed6e904b6f",
+        "attempts/measured/postgres-9600-1-recent-r3/0001/warmups/postgres-9600-1-recent-r3.json": "557021998b368834c837d7cc0f8a3d32caf35364d029e06bfbf51db759f631fd"
+      },
+      "intent_utc": "2026-10-22T23:31:44.993230+00:00",
+      "recorded_utc": "2026-10-22T23:31:56.321556+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-9600-1-recent-r3",
+      "job": {
+        "backend": "citus",
+        "orders": 9600,
+        "clients": 1,
+        "workload": "recent",
+        "repeat": 3
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-9600-1-recent-r3/0001/runs/citus-9600-1-recent-r3.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-9600-1-recent-r3/0001/runs/citus-9600-1-recent-r3.json": "273473eefcd9f906eb5a33f8d50e86b9cb3a8ff11057ef214da9187cb079d357",
+        "attempts/measured/citus-9600-1-recent-r3/0001/runs/citus-9600-1-recent-r3.csv": "160e97d3aba1c062b7df6418a14004dce219d47a8f5ec394586ae853f5752d88",
+        "attempts/measured/citus-9600-1-recent-r3/0001/warmups/citus-9600-1-recent-r3.json": "616baf835866b99bbb08210946204995dc4faa67bf5d45e5754e7e1fc6468031"
+      },
+      "intent_utc": "2026-10-22T23:32:06.522763+00:00",
+      "recorded_utc": "2026-10-22T23:32:23.700151+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-9600-1-recent-r4",
+      "job": {
+        "backend": "citus",
+        "orders": 9600,
+        "clients": 1,
+        "workload": "recent",
+        "repeat": 4
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-9600-1-recent-r4/0001/runs/citus-9600-1-recent-r4.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-9600-1-recent-r4/0001/runs/citus-9600-1-recent-r4.json": "78233bb0cbd6bc0be7ab55a3bf1b69a6906630a1ae18d4dee75c538899a1261b",
+        "attempts/measured/citus-9600-1-recent-r4/0001/runs/citus-9600-1-recent-r4.csv": "e8e460546bc29b4fa894603dd89d23cd0196b084796484490f77adcbe37f2f76",
+        "attempts/measured/citus-9600-1-recent-r4/0001/warmups/citus-9600-1-recent-r4.json": "5a8916877fd77cfcf1a3ac0ca8e2c883b959571887926fec9245f6bb15d687df"
+      },
+      "intent_utc": "2026-10-22T23:32:28.643781+00:00",
+      "recorded_utc": "2026-10-22T23:34:22.029517+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-9600-1-recent-r4",
+      "job": {
+        "backend": "postgres",
+        "orders": 9600,
+        "clients": 1,
+        "workload": "recent",
+        "repeat": 4
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-9600-1-recent-r4/0001/runs/postgres-9600-1-recent-r4.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-9600-1-recent-r4/0001/runs/postgres-9600-1-recent-r4.json": "4884f1015305614e6178d2313225597ce12bade40f40e738ef129e4981a515e8",
+        "attempts/measured/postgres-9600-1-recent-r4/0001/runs/postgres-9600-1-recent-r4.csv": "7b94286d370ce17417c90661c41b27e0d47e9de7eeea3e4b9ee56b97a3e7a4d3",
+        "attempts/measured/postgres-9600-1-recent-r4/0001/warmups/postgres-9600-1-recent-r4.json": "78369777709402e29d20051386c4c08deb414669e9fc63b1f05f79be93a82a0e"
+      },
+      "intent_utc": "2026-10-22T23:34:31.546162+00:00",
+      "recorded_utc": "2026-10-22T23:34:42.902594+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-9600-1-recent-r5",
+      "job": {
+        "backend": "postgres",
+        "orders": 9600,
+        "clients": 1,
+        "workload": "recent",
+        "repeat": 5
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-9600-1-recent-r5/0001/runs/postgres-9600-1-recent-r5.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-9600-1-recent-r5/0001/runs/postgres-9600-1-recent-r5.json": "1aed67a65489f847514d477af843a603b30228b0d5ba87b97dbb478d9ab86991",
+        "attempts/measured/postgres-9600-1-recent-r5/0001/runs/postgres-9600-1-recent-r5.csv": "0a8f142158649f0d0f9a548b6097370a5af9501cadbe8b68bb4f49f3e4546e99",
+        "attempts/measured/postgres-9600-1-recent-r5/0001/warmups/postgres-9600-1-recent-r5.json": "4b5a80929a21c83847a335ae8605118815a155e9144ad14d20692e6120442357"
+      },
+      "intent_utc": "2026-10-22T23:34:46.743901+00:00",
+      "recorded_utc": "2026-10-22T23:34:58.105210+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-9600-1-recent-r5",
+      "job": {
+        "backend": "citus",
+        "orders": 9600,
+        "clients": 1,
+        "workload": "recent",
+        "repeat": 5
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-9600-1-recent-r5/0001/runs/citus-9600-1-recent-r5.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-9600-1-recent-r5/0001/runs/citus-9600-1-recent-r5.json": "2d1c03d20c0c25401507ed271b5876f29c0a62e6681ead64b39342efa95dbf80",
+        "attempts/measured/citus-9600-1-recent-r5/0001/runs/citus-9600-1-recent-r5.csv": "13751e6a106606261868082319638e4dbfabd29931303adc138b204eebdb6450",
+        "attempts/measured/citus-9600-1-recent-r5/0001/warmups/citus-9600-1-recent-r5.json": "a22ea0a588fc01d4454d3d23fff8d44e4c7d71143519c3b9b88cd3940a4ae502"
+      },
+      "intent_utc": "2026-10-22T23:35:08.360540+00:00",
+      "recorded_utc": "2026-10-22T23:35:25.421196+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-9600-1-aggregate-r1",
+      "job": {
+        "backend": "postgres",
+        "orders": 9600,
+        "clients": 1,
+        "workload": "aggregate",
+        "repeat": 1
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-9600-1-aggregate-r1/0001/runs/postgres-9600-1-aggregate-r1.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-9600-1-aggregate-r1/0001/runs/postgres-9600-1-aggregate-r1.json": "7096a85449c2504c4bcc8f256495aac90034ae54855fbd2827f564dee2edb5e7",
+        "attempts/measured/postgres-9600-1-aggregate-r1/0001/runs/postgres-9600-1-aggregate-r1.csv": "19ff303e699d184a6344e92ae8894d028090f9a4bc59df1f047255e1521cd362",
+        "attempts/measured/postgres-9600-1-aggregate-r1/0001/warmups/postgres-9600-1-aggregate-r1.json": "caf830133839fe8d9f538c3befc2cdb76f2b3f7480fe64617e19a27ae4865ee0"
+      },
+      "intent_utc": "2026-10-22T23:35:34.771407+00:00",
+      "recorded_utc": "2026-10-22T23:35:49.583050+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-9600-1-aggregate-r1",
+      "job": {
+        "backend": "citus",
+        "orders": 9600,
+        "clients": 1,
+        "workload": "aggregate",
+        "repeat": 1
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-9600-1-aggregate-r1/0001/runs/citus-9600-1-aggregate-r1.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-9600-1-aggregate-r1/0001/runs/citus-9600-1-aggregate-r1.json": "f953e2e4c8e75b45360fce35de9a03db2e0372c8f82ed69a8ce776a1eb1b6b69",
+        "attempts/measured/citus-9600-1-aggregate-r1/0001/runs/citus-9600-1-aggregate-r1.csv": "65cefe7350e894c25da9d100d0ab0f4e671e744cebe11babfc46bf4960f5c239",
+        "attempts/measured/citus-9600-1-aggregate-r1/0001/warmups/citus-9600-1-aggregate-r1.json": "85e7fb1fc61a4bcb056fae1e8882b075c44031a60ad9985e5ff42c3eb09df7ca"
+      },
+      "intent_utc": "2026-10-22T23:35:59.798950+00:00",
+      "recorded_utc": "2026-10-22T23:36:17.026435+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-9600-1-aggregate-r2",
+      "job": {
+        "backend": "citus",
+        "orders": 9600,
+        "clients": 1,
+        "workload": "aggregate",
+        "repeat": 2
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-9600-1-aggregate-r2/0001/runs/citus-9600-1-aggregate-r2.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-9600-1-aggregate-r2/0001/runs/citus-9600-1-aggregate-r2.json": "3ba7b0e564bb63998c140c979265a7757c967088a7533e03f70b70e459a9aceb",
+        "attempts/measured/citus-9600-1-aggregate-r2/0001/runs/citus-9600-1-aggregate-r2.csv": "3aa33a0bdc8e1578cd44e0107f1abb28044427db8d8b54ed5c9dddc4d8184bb7",
+        "attempts/measured/citus-9600-1-aggregate-r2/0001/warmups/citus-9600-1-aggregate-r2.json": "4cac341df9ade5b3e30d74fef9a103f26a1b703b40d47cd338b122152352cb5f"
+      },
+      "intent_utc": "2026-10-22T23:36:21.919531+00:00",
+      "recorded_utc": "2026-10-22T23:36:39.174993+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-9600-1-aggregate-r2",
+      "job": {
+        "backend": "postgres",
+        "orders": 9600,
+        "clients": 1,
+        "workload": "aggregate",
+        "repeat": 2
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-9600-1-aggregate-r2/0001/runs/postgres-9600-1-aggregate-r2.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-9600-1-aggregate-r2/0001/runs/postgres-9600-1-aggregate-r2.json": "73c27643a2522757e0750b0c1bc85aa1ccb630cde5fd43221c143b814d288ae8",
+        "attempts/measured/postgres-9600-1-aggregate-r2/0001/runs/postgres-9600-1-aggregate-r2.csv": "0bfa29012bd728da97bbe763b4aa5cfd3291c0bb9d267cfd138fa47eb39f8f4e",
+        "attempts/measured/postgres-9600-1-aggregate-r2/0001/warmups/postgres-9600-1-aggregate-r2.json": "25dbf5cb3fbebfc44dbf70d1f3bab1bb28ee4cc3fc588b7ccc7e6586c7ddde46"
+      },
+      "intent_utc": "2026-10-22T23:36:48.607465+00:00",
+      "recorded_utc": "2026-10-22T23:37:03.335889+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-9600-1-aggregate-r3",
+      "job": {
+        "backend": "postgres",
+        "orders": 9600,
+        "clients": 1,
+        "workload": "aggregate",
+        "repeat": 3
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-9600-1-aggregate-r3/0001/runs/postgres-9600-1-aggregate-r3.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-9600-1-aggregate-r3/0001/runs/postgres-9600-1-aggregate-r3.json": "40888ab602d2dc28baded98aceedfc39ef500521ec33c323ef95eb38bf10ba94",
+        "attempts/measured/postgres-9600-1-aggregate-r3/0001/runs/postgres-9600-1-aggregate-r3.csv": "a2c30f1e29791bf8d63b5b40ca3d5fdf820a7f9337769b507734a051e8a32c08",
+        "attempts/measured/postgres-9600-1-aggregate-r3/0001/warmups/postgres-9600-1-aggregate-r3.json": "acdd070c4b143cc09592eb51d66562a78ca39f342eddcf367a1892709bdb5091"
+      },
+      "intent_utc": "2026-10-22T23:37:07.206717+00:00",
+      "recorded_utc": "2026-10-22T23:37:21.898775+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-9600-1-aggregate-r3",
+      "job": {
+        "backend": "citus",
+        "orders": 9600,
+        "clients": 1,
+        "workload": "aggregate",
+        "repeat": 3
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-9600-1-aggregate-r3/0001/runs/citus-9600-1-aggregate-r3.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-9600-1-aggregate-r3/0001/runs/citus-9600-1-aggregate-r3.json": "2aadddec9dcd8399617a8eea241d6559ee9d6a95c29ef224b837e72ba77a3b8d",
+        "attempts/measured/citus-9600-1-aggregate-r3/0001/runs/citus-9600-1-aggregate-r3.csv": "a019d0609934fcfc96c6e1af6ad3e0ed9be8cff42c30a5669f125e442421f1c9",
+        "attempts/measured/citus-9600-1-aggregate-r3/0001/warmups/citus-9600-1-aggregate-r3.json": "243a0c47f7715d87262acd8e3931a82e1031e454d6aa3b7ec2184b5418a3586a"
+      },
+      "intent_utc": "2026-10-22T23:37:32.227080+00:00",
+      "recorded_utc": "2026-10-22T23:37:49.442372+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-9600-1-aggregate-r4",
+      "job": {
+        "backend": "citus",
+        "orders": 9600,
+        "clients": 1,
+        "workload": "aggregate",
+        "repeat": 4
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-9600-1-aggregate-r4/0001/runs/citus-9600-1-aggregate-r4.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-9600-1-aggregate-r4/0001/runs/citus-9600-1-aggregate-r4.json": "fcf97159114fe0b4555383ab0f6c177abec658321048dc750d01b79cc80727fd",
+        "attempts/measured/citus-9600-1-aggregate-r4/0001/runs/citus-9600-1-aggregate-r4.csv": "4aad402d266d74834dfdc6c84162c0960f0a496599b60f836bf0687c61c1a80a",
+        "attempts/measured/citus-9600-1-aggregate-r4/0001/warmups/citus-9600-1-aggregate-r4.json": "e238805bde9468de2925e2b205d5757f772160b790acaa70fe70a8a4b65e7a98"
+      },
+      "intent_utc": "2026-10-22T23:37:54.340088+00:00",
+      "recorded_utc": "2026-10-22T23:38:11.511850+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-9600-1-aggregate-r4",
+      "job": {
+        "backend": "postgres",
+        "orders": 9600,
+        "clients": 1,
+        "workload": "aggregate",
+        "repeat": 4
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-9600-1-aggregate-r4/0001/runs/postgres-9600-1-aggregate-r4.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-9600-1-aggregate-r4/0001/runs/postgres-9600-1-aggregate-r4.json": "23e114d566024e2861526160caabb1804317111ed919c53771df15bcd598ccfb",
+        "attempts/measured/postgres-9600-1-aggregate-r4/0001/runs/postgres-9600-1-aggregate-r4.csv": "6f633dfa1fb9c871aabb52ce698215694acf69144e85cd924542899fbf4d2be6",
+        "attempts/measured/postgres-9600-1-aggregate-r4/0001/warmups/postgres-9600-1-aggregate-r4.json": "55fc7a6203d4793fb0b25764cd1cd41aface4db865fe1cd2f7d0e5198ca5b3c7"
+      },
+      "intent_utc": "2026-10-22T23:38:21.196300+00:00",
+      "recorded_utc": "2026-10-22T23:38:35.976161+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-9600-1-aggregate-r5",
+      "job": {
+        "backend": "postgres",
+        "orders": 9600,
+        "clients": 1,
+        "workload": "aggregate",
+        "repeat": 5
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-9600-1-aggregate-r5/0001/runs/postgres-9600-1-aggregate-r5.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-9600-1-aggregate-r5/0001/runs/postgres-9600-1-aggregate-r5.json": "4630a305a4cc6d75dc4e2d01e2e4085b9bdb4d42aa0e50a6eefbae95d3aba3fe",
+        "attempts/measured/postgres-9600-1-aggregate-r5/0001/runs/postgres-9600-1-aggregate-r5.csv": "7d0c150d70ecec9e59128c3e231018fc3f4b99878a1e2b2d9739aa5018cd5ca6",
+        "attempts/measured/postgres-9600-1-aggregate-r5/0001/warmups/postgres-9600-1-aggregate-r5.json": "8539a3237ed29771dcd434344b587af064ba9023305ddfdd23948da126f4b3d9"
+      },
+      "intent_utc": "2026-10-22T23:38:39.821569+00:00",
+      "recorded_utc": "2026-10-22T23:38:54.542477+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-9600-1-aggregate-r5",
+      "job": {
+        "backend": "citus",
+        "orders": 9600,
+        "clients": 1,
+        "workload": "aggregate",
+        "repeat": 5
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-9600-1-aggregate-r5/0001/runs/citus-9600-1-aggregate-r5.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-9600-1-aggregate-r5/0001/runs/citus-9600-1-aggregate-r5.json": "479fbcd93863d48cdf3d9658d794e9d6815c67990359cdebde4a50f04bd99edd",
+        "attempts/measured/citus-9600-1-aggregate-r5/0001/runs/citus-9600-1-aggregate-r5.csv": "d953983e009f289ee561617ea8aac08687e01d807249c63ee028f637e0a0e815",
+        "attempts/measured/citus-9600-1-aggregate-r5/0001/warmups/citus-9600-1-aggregate-r5.json": "45f62e4de980a5bccb1eab8f2edc025ef4d1bef0ed9513541fc62150c43b3491"
+      },
+      "intent_utc": "2026-10-22T23:39:04.710707+00:00",
+      "recorded_utc": "2026-10-22T23:39:21.842015+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-9600-8-insert-r1",
+      "job": {
+        "backend": "postgres",
+        "orders": 9600,
+        "clients": 8,
+        "workload": "insert",
+        "repeat": 1
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-9600-8-insert-r1/0001/runs/postgres-9600-8-insert-r1.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-9600-8-insert-r1/0001/runs/postgres-9600-8-insert-r1.json": "0cfdf19cc09be07df689dc082a5c92c00e22e2fcfac003e42a6bfcdb248412e8",
+        "attempts/measured/postgres-9600-8-insert-r1/0001/runs/postgres-9600-8-insert-r1.csv": "0074593e899cf66600172f245c88fa42178968c4fe7e8c7802ce7bfdd893b138",
+        "attempts/measured/postgres-9600-8-insert-r1/0001/warmups/postgres-9600-8-insert-r1.json": "eaf5e252dcb40b950e611cbce3918ddc0209fa43f7d7c57dca08811e1e486ec4"
+      },
+      "intent_utc": "2026-10-22T23:40:33.485617+00:00",
+      "recorded_utc": "2026-10-22T23:40:41.937668+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-9600-8-insert-r1",
+      "job": {
+        "backend": "citus",
+        "orders": 9600,
+        "clients": 8,
+        "workload": "insert",
+        "repeat": 1
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-9600-8-insert-r1/0001/runs/citus-9600-8-insert-r1.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-9600-8-insert-r1/0001/runs/citus-9600-8-insert-r1.json": "36efb1d0f48fbbfd38246645d91c9c23984e732b8dda0d6b4edae457e3e1045d",
+        "attempts/measured/citus-9600-8-insert-r1/0001/runs/citus-9600-8-insert-r1.csv": "bad7ec4d748ffa9694fd3ac356ec8b4470408d0d7ac374e7047fc0f089a0267a",
+        "attempts/measured/citus-9600-8-insert-r1/0001/warmups/citus-9600-8-insert-r1.json": "7382f15b77356eb93f81dece526ef5a1283c01f3462f9020683e5f135ba9cdc4"
+      },
+      "intent_utc": "2026-10-22T23:40:52.302323+00:00",
+      "recorded_utc": "2026-10-22T23:41:03.862020+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-9600-8-insert-r2",
+      "job": {
+        "backend": "citus",
+        "orders": 9600,
+        "clients": 8,
+        "workload": "insert",
+        "repeat": 2
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-9600-8-insert-r2/0001/runs/citus-9600-8-insert-r2.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-9600-8-insert-r2/0001/runs/citus-9600-8-insert-r2.json": "1661029d1f2788fa3ecf4d6f6704ace23ae95f2473b3e6bc24ccb9941001df30",
+        "attempts/measured/citus-9600-8-insert-r2/0001/runs/citus-9600-8-insert-r2.csv": "2d1ec3dfb6ee097cb097893b05d21a9dba4bd893feadcc3cf2a1662719c49e5e",
+        "attempts/measured/citus-9600-8-insert-r2/0001/warmups/citus-9600-8-insert-r2.json": "75a5542035845f45082ed82e308b21fe618dd932621ebc79565f777de380eece"
+      },
+      "intent_utc": "2026-10-22T23:41:08.760955+00:00",
+      "recorded_utc": "2026-10-22T23:41:20.076385+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-9600-8-insert-r2",
+      "job": {
+        "backend": "postgres",
+        "orders": 9600,
+        "clients": 8,
+        "workload": "insert",
+        "repeat": 2
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-9600-8-insert-r2/0001/runs/postgres-9600-8-insert-r2.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-9600-8-insert-r2/0001/runs/postgres-9600-8-insert-r2.json": "355d8eda9f60a0ab4b69885b1287b17c5a4ebb2c769ad720ad722bdf18255741",
+        "attempts/measured/postgres-9600-8-insert-r2/0001/runs/postgres-9600-8-insert-r2.csv": "eabc297c5f644977f7eab7e02885866fa0b8a7f36d6e3845e90d8c7b59478d91",
+        "attempts/measured/postgres-9600-8-insert-r2/0001/warmups/postgres-9600-8-insert-r2.json": "21d790a84d94f78487ee2fb2ce11da718e4825c79329b243f5d92380c420b7a9"
+      },
+      "intent_utc": "2026-10-22T23:41:29.482307+00:00",
+      "recorded_utc": "2026-10-22T23:41:37.944701+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-9600-8-insert-r3",
+      "job": {
+        "backend": "postgres",
+        "orders": 9600,
+        "clients": 8,
+        "workload": "insert",
+        "repeat": 3
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-9600-8-insert-r3/0001/runs/postgres-9600-8-insert-r3.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-9600-8-insert-r3/0001/runs/postgres-9600-8-insert-r3.json": "1f56116dcdfe4f51b0859f2e87abb8eb24cdec9f53879082cb9a54d1f1dd1632",
+        "attempts/measured/postgres-9600-8-insert-r3/0001/runs/postgres-9600-8-insert-r3.csv": "61770a22e1719bcac0a2a92c6831ad3b78f653f295688ecc3445b3be484b618b",
+        "attempts/measured/postgres-9600-8-insert-r3/0001/warmups/postgres-9600-8-insert-r3.json": "b8e6eceffe777617b6ae9160fa44f79db1bf0e51bdc3f518519e063b412d9f59"
+      },
+      "intent_utc": "2026-10-22T23:41:41.834572+00:00",
+      "recorded_utc": "2026-10-22T23:41:50.364386+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-9600-8-insert-r3",
+      "job": {
+        "backend": "citus",
+        "orders": 9600,
+        "clients": 8,
+        "workload": "insert",
+        "repeat": 3
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-9600-8-insert-r3/0001/runs/citus-9600-8-insert-r3.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-9600-8-insert-r3/0001/runs/citus-9600-8-insert-r3.json": "cea93899c61419fa37b0b923a282f2c592659173a3cb10ba8ce576612be79bcc",
+        "attempts/measured/citus-9600-8-insert-r3/0001/runs/citus-9600-8-insert-r3.csv": "597b70b34d925e8a71da6025b4500786a33caa6dd88fb825a910384b161c23b4",
+        "attempts/measured/citus-9600-8-insert-r3/0001/warmups/citus-9600-8-insert-r3.json": "2ffeedf4c1336d02020bcb7f509d713c2f0a8b1afc25d2d0f15f5e9feae98e51"
+      },
+      "intent_utc": "2026-10-22T23:42:00.693162+00:00",
+      "recorded_utc": "2026-10-22T23:42:12.090411+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-9600-8-insert-r4",
+      "job": {
+        "backend": "citus",
+        "orders": 9600,
+        "clients": 8,
+        "workload": "insert",
+        "repeat": 4
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-9600-8-insert-r4/0001/runs/citus-9600-8-insert-r4.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-9600-8-insert-r4/0001/runs/citus-9600-8-insert-r4.json": "cf7465d9593a5c7b8e0a6fa8ce144c24a73c17a5ed1cac8ca94802024c140a37",
+        "attempts/measured/citus-9600-8-insert-r4/0001/runs/citus-9600-8-insert-r4.csv": "9aad8272d3a60f4a85367094ccdfb502838c56c56d4716dc73ae04e2da7e96c5",
+        "attempts/measured/citus-9600-8-insert-r4/0001/warmups/citus-9600-8-insert-r4.json": "5ec9e5bb63524441adf282817237682dbab7590fcaf2f7f5eb4da0470aa35a2b"
+      },
+      "intent_utc": "2026-10-22T23:43:21.190570+00:00",
+      "recorded_utc": "2026-10-22T23:43:32.632325+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-9600-8-insert-r4",
+      "job": {
+        "backend": "postgres",
+        "orders": 9600,
+        "clients": 8,
+        "workload": "insert",
+        "repeat": 4
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-9600-8-insert-r4/0001/runs/postgres-9600-8-insert-r4.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-9600-8-insert-r4/0001/runs/postgres-9600-8-insert-r4.json": "7e6e150c333dd658cf657cc613ba8681cf1ffa5fbc4aa5034caf2d1dc35c1ac8",
+        "attempts/measured/postgres-9600-8-insert-r4/0001/runs/postgres-9600-8-insert-r4.csv": "187281bdcae6af08e349775c7afeb4db935638e46bfc3bfd45371044e1533c13",
+        "attempts/measured/postgres-9600-8-insert-r4/0001/warmups/postgres-9600-8-insert-r4.json": "4a3ed8a0d7bca61062a1607c3b5beaa97ea8a40494c15e4ff03f6b49d6f4b892"
+      },
+      "intent_utc": "2026-10-22T23:43:42.152271+00:00",
+      "recorded_utc": "2026-10-22T23:43:50.563863+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-9600-8-insert-r5",
+      "job": {
+        "backend": "postgres",
+        "orders": 9600,
+        "clients": 8,
+        "workload": "insert",
+        "repeat": 5
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-9600-8-insert-r5/0001/runs/postgres-9600-8-insert-r5.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-9600-8-insert-r5/0001/runs/postgres-9600-8-insert-r5.json": "946e5ef5366ba4bc6ec2e6610e509d9d4886931740d99a0d3523f248edbbeba0",
+        "attempts/measured/postgres-9600-8-insert-r5/0001/runs/postgres-9600-8-insert-r5.csv": "31a5c79678191eff537fa68f8859ee912043602d5800631f07453df470ea2249",
+        "attempts/measured/postgres-9600-8-insert-r5/0001/warmups/postgres-9600-8-insert-r5.json": "bfde57039865f31c13358b22d73c62d7e194ffd64e71fa4343c9811606b0df36"
+      },
+      "intent_utc": "2026-10-22T23:43:54.429696+00:00",
+      "recorded_utc": "2026-10-22T23:44:02.856317+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-9600-8-insert-r5",
+      "job": {
+        "backend": "citus",
+        "orders": 9600,
+        "clients": 8,
+        "workload": "insert",
+        "repeat": 5
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-9600-8-insert-r5/0001/runs/citus-9600-8-insert-r5.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-9600-8-insert-r5/0001/runs/citus-9600-8-insert-r5.json": "729772afb0aba85fbd9ed699ca475223d22c10fcc0973b77d4efe76c3337918c",
+        "attempts/measured/citus-9600-8-insert-r5/0001/runs/citus-9600-8-insert-r5.csv": "5117811267b78c3be3836e36d73f9744ce1c9c90d5eecca91032eb62cd773f25",
+        "attempts/measured/citus-9600-8-insert-r5/0001/warmups/citus-9600-8-insert-r5.json": "411cf9e3ef295605082f3232ff26b59ab5e1a98521a951a97e51afba99e5255d"
+      },
+      "intent_utc": "2026-10-22T23:44:13.145571+00:00",
+      "recorded_utc": "2026-10-22T23:44:25.213447+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-9600-8-recent-r1",
+      "job": {
+        "backend": "postgres",
+        "orders": 9600,
+        "clients": 8,
+        "workload": "recent",
+        "repeat": 1
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-9600-8-recent-r1/0001/runs/postgres-9600-8-recent-r1.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-9600-8-recent-r1/0001/runs/postgres-9600-8-recent-r1.json": "a1fc9167ff3cdf6d516631bfca208d4b97e5cdf94068298b51e913c2d4546ea5",
+        "attempts/measured/postgres-9600-8-recent-r1/0001/runs/postgres-9600-8-recent-r1.csv": "31bda580ac64aa4f5927c9de8a32291aa9d9ab938e24d388f2843d9bd36c7c65",
+        "attempts/measured/postgres-9600-8-recent-r1/0001/warmups/postgres-9600-8-recent-r1.json": "a3aeb8f9c9337c42a1aab10aeaf54d40393dafdc052f8dbdaf2911b0df641a0d"
+      },
+      "intent_utc": "2026-10-22T23:44:34.674206+00:00",
+      "recorded_utc": "2026-10-22T23:44:43.632807+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-9600-8-recent-r1",
+      "job": {
+        "backend": "citus",
+        "orders": 9600,
+        "clients": 8,
+        "workload": "recent",
+        "repeat": 1
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-9600-8-recent-r1/0001/runs/citus-9600-8-recent-r1.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-9600-8-recent-r1/0001/runs/citus-9600-8-recent-r1.json": "5b4b80f6901e06763c7795067a75b1245e7ac2092852e03cb1ffdc866915cc38",
+        "attempts/measured/citus-9600-8-recent-r1/0001/runs/citus-9600-8-recent-r1.csv": "14a72ce743f5801790ac322a76d0d63efaef7da892c6172c9cccaed0b1623207",
+        "attempts/measured/citus-9600-8-recent-r1/0001/warmups/citus-9600-8-recent-r1.json": "847a8a33e4a219eebcc64fc35848808e1acc2716e501a5c20ccc0c3f8ec0d574"
+      },
+      "intent_utc": "2026-10-22T23:44:53.861491+00:00",
+      "recorded_utc": "2026-10-22T23:45:06.651916+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-9600-8-recent-r2",
+      "job": {
+        "backend": "citus",
+        "orders": 9600,
+        "clients": 8,
+        "workload": "recent",
+        "repeat": 2
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-9600-8-recent-r2/0001/runs/citus-9600-8-recent-r2.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-9600-8-recent-r2/0001/runs/citus-9600-8-recent-r2.json": "ae5c3a0b343df9bbc31d0e10e7a96c753bb38e452dceab786d6936944b3cb88e",
+        "attempts/measured/citus-9600-8-recent-r2/0001/runs/citus-9600-8-recent-r2.csv": "d8ead98efc22ed69fe3fe5a96722f6153bcb7b4b2995151d0dbb4a640396c271",
+        "attempts/measured/citus-9600-8-recent-r2/0001/warmups/citus-9600-8-recent-r2.json": "790ef1ba8e15aa40d3c170b8e7d55059fcafb3c88004cc1ad6769869c8b716ec"
+      },
+      "intent_utc": "2026-10-22T23:45:11.546970+00:00",
+      "recorded_utc": "2026-10-22T23:45:24.332218+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-9600-8-recent-r2",
+      "job": {
+        "backend": "postgres",
+        "orders": 9600,
+        "clients": 8,
+        "workload": "recent",
+        "repeat": 2
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-9600-8-recent-r2/0001/runs/postgres-9600-8-recent-r2.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-9600-8-recent-r2/0001/runs/postgres-9600-8-recent-r2.json": "d1e0adb3ccf3dfcb1604c7c31007e3bea1ee319e1659fbc151570d079a01602d",
+        "attempts/measured/postgres-9600-8-recent-r2/0001/runs/postgres-9600-8-recent-r2.csv": "a4f9aa6abd30721dbdde7d384588fb7b49b6c0531d53567e60b9a3e33e495155",
+        "attempts/measured/postgres-9600-8-recent-r2/0001/warmups/postgres-9600-8-recent-r2.json": "e383602f6f71eb2a659980af14936f98ccb5cf46bdc0f9827b5c717496c5c88d"
+      },
+      "intent_utc": "2026-10-22T23:45:33.625795+00:00",
+      "recorded_utc": "2026-10-22T23:45:42.611296+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-9600-8-recent-r3",
+      "job": {
+        "backend": "postgres",
+        "orders": 9600,
+        "clients": 8,
+        "workload": "recent",
+        "repeat": 3
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-9600-8-recent-r3/0001/runs/postgres-9600-8-recent-r3.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-9600-8-recent-r3/0001/runs/postgres-9600-8-recent-r3.json": "d42a746c8058e677ca6f24b4426da20002ffcc518aa75b4d89ea07fb02d6b7d9",
+        "attempts/measured/postgres-9600-8-recent-r3/0001/runs/postgres-9600-8-recent-r3.csv": "41a9b5fbef2f3da7b81a47d91a535d024cc46f4dbd774b0d2b2693d8a25952f8",
+        "attempts/measured/postgres-9600-8-recent-r3/0001/warmups/postgres-9600-8-recent-r3.json": "8b4ba4c40ccf7fbfa546dea366fabb60c06fc921f731df4fed01dca1a99533cb"
+      },
+      "intent_utc": "2026-10-22T23:45:46.488300+00:00",
+      "recorded_utc": "2026-10-22T23:45:55.482466+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-9600-8-recent-r3",
+      "job": {
+        "backend": "citus",
+        "orders": 9600,
+        "clients": 8,
+        "workload": "recent",
+        "repeat": 3
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-9600-8-recent-r3/0001/runs/citus-9600-8-recent-r3.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-9600-8-recent-r3/0001/runs/citus-9600-8-recent-r3.json": "ccf2c3b309a006a732109c2ebf5848be77fa444fbb25ac30adc4e26df9d64b21",
+        "attempts/measured/citus-9600-8-recent-r3/0001/runs/citus-9600-8-recent-r3.csv": "80b98936e505228681575722a2543c1982660a15a24edf31ce46a88e92e46510",
+        "attempts/measured/citus-9600-8-recent-r3/0001/warmups/citus-9600-8-recent-r3.json": "95da80f942005e176a845be92f68c322bc9f1d5fb6e5c79122e78354cfdc0939"
+      },
+      "intent_utc": "2026-10-22T23:46:05.715324+00:00",
+      "recorded_utc": "2026-10-22T23:46:19.074017+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-9600-8-recent-r4",
+      "job": {
+        "backend": "citus",
+        "orders": 9600,
+        "clients": 8,
+        "workload": "recent",
+        "repeat": 4
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-9600-8-recent-r4/0001/runs/citus-9600-8-recent-r4.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-9600-8-recent-r4/0001/runs/citus-9600-8-recent-r4.json": "fe0347b5d16debb7a820a6dfc0f1be9b5c2311f85d295791841f4d7620d4a2cd",
+        "attempts/measured/citus-9600-8-recent-r4/0001/runs/citus-9600-8-recent-r4.csv": "41e3ac8deb72d3fff2a4136ad1e4c16430bdce1dd58e75d4b1f274f6a375a6a7",
+        "attempts/measured/citus-9600-8-recent-r4/0001/warmups/citus-9600-8-recent-r4.json": "2fd1cbfccb1ff08a2adb1ea950931a7b56807e38f2f715de697dffd2c9e47303"
+      },
+      "intent_utc": "2026-10-22T23:46:23.986863+00:00",
+      "recorded_utc": "2026-10-22T23:46:36.900683+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-9600-8-recent-r4",
+      "job": {
+        "backend": "postgres",
+        "orders": 9600,
+        "clients": 8,
+        "workload": "recent",
+        "repeat": 4
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-9600-8-recent-r4/0001/runs/postgres-9600-8-recent-r4.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-9600-8-recent-r4/0001/runs/postgres-9600-8-recent-r4.json": "f60463911c853e4938a05846985fdc8a387b89a86ba5d5035b45f36fd705a2b9",
+        "attempts/measured/postgres-9600-8-recent-r4/0001/runs/postgres-9600-8-recent-r4.csv": "331543410c51dcf396affcaf08099b1109799a7cf87330483e5e037b5fd97040",
+        "attempts/measured/postgres-9600-8-recent-r4/0001/warmups/postgres-9600-8-recent-r4.json": "87b069cba71926db0717e806e1c6cc6651f8e26c4dc956c13c48dbe1cad65413"
+      },
+      "intent_utc": "2026-10-22T23:46:46.313228+00:00",
+      "recorded_utc": "2026-10-22T23:46:55.397506+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-9600-8-recent-r5",
+      "job": {
+        "backend": "postgres",
+        "orders": 9600,
+        "clients": 8,
+        "workload": "recent",
+        "repeat": 5
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-9600-8-recent-r5/0001/runs/postgres-9600-8-recent-r5.json",
+      "state": "rejected_environment",
+      "reason": "observed swap/load/background CPU exceeded unchanged thresholds",
+      "files": {
+        "attempts/measured/postgres-9600-8-recent-r5/0001/runs/postgres-9600-8-recent-r5.json": "9bf60b04ccd4cfef8c6ea7e19a08abf5304d88708488cbdd4fc4eb43802a48f8",
+        "attempts/measured/postgres-9600-8-recent-r5/0001/runs/postgres-9600-8-recent-r5.csv": "fc1aa8bba8689fd0ca809a1b67d4b4944ae255140ee58e206ab42be2c67216ff",
+        "attempts/measured/postgres-9600-8-recent-r5/0001/warmups/postgres-9600-8-recent-r5.json": "8d5dec848dea6846ce2ab16837a26829a245595088ee961bacf58f53b13549fb"
+      },
+      "intent_utc": "2026-10-22T23:46:59.242167+00:00",
+      "recorded_utc": "2026-10-22T23:47:08.628993+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-9600-8-recent-r5",
+      "job": {
+        "backend": "postgres",
+        "orders": 9600,
+        "clients": 8,
+        "workload": "recent",
+        "repeat": 5
+      },
+      "attempt": 2,
+      "path": "attempts/measured/postgres-9600-8-recent-r5/0002/runs/postgres-9600-8-recent-r5.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-9600-8-recent-r5/0002/runs/postgres-9600-8-recent-r5.json": "2363b937ee12e568f1853ad15a3294d49bfb5f7bbdaab8fbf1cb910dca59d8ef",
+        "attempts/measured/postgres-9600-8-recent-r5/0002/runs/postgres-9600-8-recent-r5.csv": "66b59e668c187174258a8d175873a3a9affd1bdbbc0b455bc96c44d87f246745",
+        "attempts/measured/postgres-9600-8-recent-r5/0002/warmups/postgres-9600-8-recent-r5.json": "3672fc408eba2d0a068c3f7b8cd152793af78cd56b51ffabdbec8d2b908016ad"
+      },
+      "intent_utc": "2026-10-22T23:47:12.490031+00:00",
+      "recorded_utc": "2026-10-22T23:47:21.537034+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-9600-8-recent-r5",
+      "job": {
+        "backend": "citus",
+        "orders": 9600,
+        "clients": 8,
+        "workload": "recent",
+        "repeat": 5
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-9600-8-recent-r5/0001/runs/citus-9600-8-recent-r5.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-9600-8-recent-r5/0001/runs/citus-9600-8-recent-r5.json": "b898a92df9e90cc5fe168bda2aa2b3199fc8a1afc74c6dee36e98538e33fe79e",
+        "attempts/measured/citus-9600-8-recent-r5/0001/runs/citus-9600-8-recent-r5.csv": "9ab79a0a33e86dad6c43f0f905085c198fcc4a2f9d3ef5c5c17aa5026acc1168",
+        "attempts/measured/citus-9600-8-recent-r5/0001/warmups/citus-9600-8-recent-r5.json": "da7d2da0aa20bc946a61b3f14eabe72b050fa1ac947a571d738e548da5808f09"
+      },
+      "intent_utc": "2026-10-22T23:47:31.753781+00:00",
+      "recorded_utc": "2026-10-22T23:47:44.718076+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-9600-8-aggregate-r1",
+      "job": {
+        "backend": "postgres",
+        "orders": 9600,
+        "clients": 8,
+        "workload": "aggregate",
+        "repeat": 1
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-9600-8-aggregate-r1/0001/runs/postgres-9600-8-aggregate-r1.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-9600-8-aggregate-r1/0001/runs/postgres-9600-8-aggregate-r1.json": "92a340ea9b9c2503c59cb49e2f82bbc0ee9cd1fb6b181cf0e1ad47af26fe1e13",
+        "attempts/measured/postgres-9600-8-aggregate-r1/0001/runs/postgres-9600-8-aggregate-r1.csv": "3fb5548794eb66d3f85feaf72e4df10e58f29ec67b1e72b90b2905d0859c2832",
+        "attempts/measured/postgres-9600-8-aggregate-r1/0001/warmups/postgres-9600-8-aggregate-r1.json": "5ebbffd539712f6770d3576a611b9ab535bb13f36d992ed9a056b719473c1756"
+      },
+      "intent_utc": "2026-10-22T23:47:54.013328+00:00",
+      "recorded_utc": "2026-10-22T23:48:05.071150+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-9600-8-aggregate-r1",
+      "job": {
+        "backend": "citus",
+        "orders": 9600,
+        "clients": 8,
+        "workload": "aggregate",
+        "repeat": 1
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-9600-8-aggregate-r1/0001/runs/citus-9600-8-aggregate-r1.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-9600-8-aggregate-r1/0001/runs/citus-9600-8-aggregate-r1.json": "5b0b5d2fbf74e62955bea2d94acf89bd15336b54718fc8aed96b1e2d7f04ef76",
+        "attempts/measured/citus-9600-8-aggregate-r1/0001/runs/citus-9600-8-aggregate-r1.csv": "9e0aa0b9a658384bb7d5b032d610169d3854be2d2d8eb7d6d0b03d9da85d3ad4",
+        "attempts/measured/citus-9600-8-aggregate-r1/0001/warmups/citus-9600-8-aggregate-r1.json": "38abed360e5bdef6a78e23c2cda8fdd66580deafb37793ac64a0b54f006d6976"
+      },
+      "intent_utc": "2026-10-22T23:48:15.353206+00:00",
+      "recorded_utc": "2026-10-22T23:48:58.640234+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-9600-8-aggregate-r2",
+      "job": {
+        "backend": "citus",
+        "orders": 9600,
+        "clients": 8,
+        "workload": "aggregate",
+        "repeat": 2
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-9600-8-aggregate-r2/0001/runs/citus-9600-8-aggregate-r2.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-9600-8-aggregate-r2/0001/runs/citus-9600-8-aggregate-r2.json": "49906325a2103fc241f25fcc9db7fff3ab0cb7cbb13a728e36b8f59f660683f4",
+        "attempts/measured/citus-9600-8-aggregate-r2/0001/runs/citus-9600-8-aggregate-r2.csv": "3fa235222954fc1392f7c23ab447fed471347ce5ca4e887aa5a7331757e8eb2e",
+        "attempts/measured/citus-9600-8-aggregate-r2/0001/warmups/citus-9600-8-aggregate-r2.json": "d7e767111a524bdc9831d80afc1d96680f4ed181e796c30f1bd70c3bef68986e"
+      },
+      "intent_utc": "2026-10-22T23:49:03.544807+00:00",
+      "recorded_utc": "2026-10-22T23:49:47.173425+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-9600-8-aggregate-r2",
+      "job": {
+        "backend": "postgres",
+        "orders": 9600,
+        "clients": 8,
+        "workload": "aggregate",
+        "repeat": 2
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-9600-8-aggregate-r2/0001/runs/postgres-9600-8-aggregate-r2.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-9600-8-aggregate-r2/0001/runs/postgres-9600-8-aggregate-r2.json": "7d2c468d70c208ea37b1f3e750b3405de21a1a5818657853c9146362a0917e3e",
+        "attempts/measured/postgres-9600-8-aggregate-r2/0001/runs/postgres-9600-8-aggregate-r2.csv": "d9776a684c4ee2e04ad83e7633eeeea6b0a71a1039203645d8f7d1fc64bd0e5b",
+        "attempts/measured/postgres-9600-8-aggregate-r2/0001/warmups/postgres-9600-8-aggregate-r2.json": "a48e3fe497d79a552a101812afb2f1f8bf043785e4b85b4d2ddc13e32f36e9f0"
+      },
+      "intent_utc": "2026-10-22T23:49:56.541463+00:00",
+      "recorded_utc": "2026-10-22T23:50:07.524353+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-9600-8-aggregate-r3",
+      "job": {
+        "backend": "postgres",
+        "orders": 9600,
+        "clients": 8,
+        "workload": "aggregate",
+        "repeat": 3
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-9600-8-aggregate-r3/0001/runs/postgres-9600-8-aggregate-r3.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-9600-8-aggregate-r3/0001/runs/postgres-9600-8-aggregate-r3.json": "54ba62032bba2c3447ec268ad5fbdbc39127328ac5c7bf496f1af594fb199256",
+        "attempts/measured/postgres-9600-8-aggregate-r3/0001/runs/postgres-9600-8-aggregate-r3.csv": "4823343771d59bf6323be74ec220246889dcde90b54240d92f9e21bf3bce8d10",
+        "attempts/measured/postgres-9600-8-aggregate-r3/0001/warmups/postgres-9600-8-aggregate-r3.json": "0f8b1dd7709e861fdf7366dd319192dde435e456c39dc10be0ddc64385785e36"
+      },
+      "intent_utc": "2026-10-22T23:50:11.396662+00:00",
+      "recorded_utc": "2026-10-22T23:50:22.163828+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-9600-8-aggregate-r3",
+      "job": {
+        "backend": "citus",
+        "orders": 9600,
+        "clients": 8,
+        "workload": "aggregate",
+        "repeat": 3
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-9600-8-aggregate-r3/0001/runs/citus-9600-8-aggregate-r3.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-9600-8-aggregate-r3/0001/runs/citus-9600-8-aggregate-r3.json": "23a4eff221d4a0ad0303107deabd7470b3b328d3f3cc46bb86c9b7805a50feab",
+        "attempts/measured/citus-9600-8-aggregate-r3/0001/runs/citus-9600-8-aggregate-r3.csv": "5afe8a57d0b2e615da4c5dad96d7d2cd0f385c3a7620afbd7433d9542764e9fb",
+        "attempts/measured/citus-9600-8-aggregate-r3/0001/warmups/citus-9600-8-aggregate-r3.json": "6117552bb872c1fe9d54e9ac5c393499c316692b80418a15d2a56c94b5e16fee"
+      },
+      "intent_utc": "2026-10-22T23:50:32.374761+00:00",
+      "recorded_utc": "2026-10-22T23:51:16.367529+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-9600-8-aggregate-r4",
+      "job": {
+        "backend": "citus",
+        "orders": 9600,
+        "clients": 8,
+        "workload": "aggregate",
+        "repeat": 4
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-9600-8-aggregate-r4/0001/runs/citus-9600-8-aggregate-r4.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-9600-8-aggregate-r4/0001/runs/citus-9600-8-aggregate-r4.json": "87a68546121e789d43af76bc0a05cb9624620bb133dae3679a324a84806f07d2",
+        "attempts/measured/citus-9600-8-aggregate-r4/0001/runs/citus-9600-8-aggregate-r4.csv": "16b43a6743df9930718bc8ea2a7e5444786280d9aa4c30a9b347374b5c8ecd8a",
+        "attempts/measured/citus-9600-8-aggregate-r4/0001/warmups/citus-9600-8-aggregate-r4.json": "7929d4ab2ed00853dd4fe639c87f730ce7ea8a729ddf3dd4afe4c00ad9b15494"
+      },
+      "intent_utc": "2026-10-22T23:51:21.261768+00:00",
+      "recorded_utc": "2026-10-22T23:52:04.894036+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-9600-8-aggregate-r4",
+      "job": {
+        "backend": "postgres",
+        "orders": 9600,
+        "clients": 8,
+        "workload": "aggregate",
+        "repeat": 4
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-9600-8-aggregate-r4/0001/runs/postgres-9600-8-aggregate-r4.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-9600-8-aggregate-r4/0001/runs/postgres-9600-8-aggregate-r4.json": "91f4a009bb3fd4fef9416b28d9eacbfd09293fbce3df5ed961cb84f5980fd0bd",
+        "attempts/measured/postgres-9600-8-aggregate-r4/0001/runs/postgres-9600-8-aggregate-r4.csv": "e26be4904dd4b5ff2d7cde1aa857e728fab0f3e792a3c8c28e9e8c85886d84eb",
+        "attempts/measured/postgres-9600-8-aggregate-r4/0001/warmups/postgres-9600-8-aggregate-r4.json": "5a800b50f61ba8c4c75cbce704cefebb67331af276d5ad24a8992cb3aee70e7c"
+      },
+      "intent_utc": "2026-10-22T23:52:14.290190+00:00",
+      "recorded_utc": "2026-10-22T23:52:25.181367+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-9600-8-aggregate-r5",
+      "job": {
+        "backend": "postgres",
+        "orders": 9600,
+        "clients": 8,
+        "workload": "aggregate",
+        "repeat": 5
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-9600-8-aggregate-r5/0001/runs/postgres-9600-8-aggregate-r5.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-9600-8-aggregate-r5/0001/runs/postgres-9600-8-aggregate-r5.json": "d2b8749281046d557e37b9c5a8c3085275d5d38008c89ed3cf7fc46fd3b6d536",
+        "attempts/measured/postgres-9600-8-aggregate-r5/0001/runs/postgres-9600-8-aggregate-r5.csv": "a628178ff0ee2cfb6bb8d4e8813746a992e0795d4118ed1e3359673f3ddae6a6",
+        "attempts/measured/postgres-9600-8-aggregate-r5/0001/warmups/postgres-9600-8-aggregate-r5.json": "b1d73512f347823ab58a233035940a28325fca2cdfe1456b75feb307f9ccac97"
+      },
+      "intent_utc": "2026-10-22T23:52:28.995901+00:00",
+      "recorded_utc": "2026-10-22T23:52:39.901243+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-9600-8-aggregate-r5",
+      "job": {
+        "backend": "citus",
+        "orders": 9600,
+        "clients": 8,
+        "workload": "aggregate",
+        "repeat": 5
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-9600-8-aggregate-r5/0001/runs/citus-9600-8-aggregate-r5.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-9600-8-aggregate-r5/0001/runs/citus-9600-8-aggregate-r5.json": "8a20f7cf70e8c468d14f23e3bba2449677d5a773bb0e542b5ef9fe1663ac7985",
+        "attempts/measured/citus-9600-8-aggregate-r5/0001/runs/citus-9600-8-aggregate-r5.csv": "58b7cd98eb138d4a549e749418406f411c1d6f100bcea814201e4e8ede831c09",
+        "attempts/measured/citus-9600-8-aggregate-r5/0001/warmups/citus-9600-8-aggregate-r5.json": "709e5437af5fa482823ea20d21cff250c0c84e8834f6397885c1beee6775afd4"
+      },
+      "intent_utc": "2026-10-22T23:52:50.098320+00:00",
+      "recorded_utc": "2026-10-22T23:53:37.066348+00:00"
+    },
+    {
+      "kind": "calibration",
+      "slot": "postgres-96000-1-insert-r1",
+      "job": {
+        "backend": "postgres",
+        "orders": 96000,
+        "clients": 1,
+        "workload": "insert",
+        "repeat": 1
+      },
+      "attempt": 1,
+      "path": "attempts/calibration/postgres-96000-1-insert-r1/0001/runs/postgres-96000-1-insert-r1.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/calibration/postgres-96000-1-insert-r1/0001/runs/postgres-96000-1-insert-r1.json": "516dc36571c92c70092f62113b41b898d4fbe4bcf88eb54edcb2bb1c840b8c83",
+        "attempts/calibration/postgres-96000-1-insert-r1/0001/runs/postgres-96000-1-insert-r1.csv": "ac63a6679237f067bf7037da141ff06cf874c5189a36261d388577f4ef5f9cab",
+        "attempts/calibration/postgres-96000-1-insert-r1/0001/warmups/postgres-96000-1-insert-r1.json": "849e603647021096f7913ca47eded625235eb4fd364d162b1128717534d87061"
+      },
+      "intent_utc": "2026-10-22T23:54:30.634384+00:00",
+      "recorded_utc": "2026-10-22T23:56:50.316310+00:00"
+    },
+    {
+      "kind": "calibration",
+      "slot": "citus-96000-1-insert-r1",
+      "job": {
+        "backend": "citus",
+        "orders": 96000,
+        "clients": 1,
+        "workload": "insert",
+        "repeat": 1
+      },
+      "attempt": 1,
+      "path": "attempts/calibration/citus-96000-1-insert-r1/0001/runs/citus-96000-1-insert-r1.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/calibration/citus-96000-1-insert-r1/0001/runs/citus-96000-1-insert-r1.json": "46734521ff0745140a134f3f235f277c1bc3dde30eb6651abcc92d6d6d812681",
+        "attempts/calibration/citus-96000-1-insert-r1/0001/runs/citus-96000-1-insert-r1.csv": "b10dff22de03172b2990bac84ace482b52e7ca6305d2c725d4f7e6c26eaa6307",
+        "attempts/calibration/citus-96000-1-insert-r1/0001/warmups/citus-96000-1-insert-r1.json": "e23e2d8d95dfdd6c348705e3fc6f1b872f2757c1a7269dce2a07dc1d3b7e34c7"
+      },
+      "intent_utc": "2026-10-22T23:57:00.880418+00:00",
+      "recorded_utc": "2026-10-22T23:57:18.283579+00:00"
+    },
+    {
+      "kind": "calibration",
+      "slot": "postgres-96000-1-recent-r1",
+      "job": {
+        "backend": "postgres",
+        "orders": 96000,
+        "clients": 1,
+        "workload": "recent",
+        "repeat": 1
+      },
+      "attempt": 1,
+      "path": "attempts/calibration/postgres-96000-1-recent-r1/0001/runs/postgres-96000-1-recent-r1.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/calibration/postgres-96000-1-recent-r1/0001/runs/postgres-96000-1-recent-r1.json": "bdc468529ed50d5ee6d3551a48128e643b8ce0db9578d53b811b28640ae79ccf",
+        "attempts/calibration/postgres-96000-1-recent-r1/0001/runs/postgres-96000-1-recent-r1.csv": "6faa8285e6078e987f9ef8b41d99ebbaab4868bef7bc21b4e21a463c35eb76ed",
+        "attempts/calibration/postgres-96000-1-recent-r1/0001/warmups/postgres-96000-1-recent-r1.json": "f988d0f164ccec12b44c4c9a83c3d2999ff8a427fdd92b1c0ac02a2be6766b44"
+      },
+      "intent_utc": "2026-10-22T23:57:27.873882+00:00",
+      "recorded_utc": "2026-10-22T23:57:43.354123+00:00"
+    },
+    {
+      "kind": "calibration",
+      "slot": "citus-96000-1-recent-r1",
+      "job": {
+        "backend": "citus",
+        "orders": 96000,
+        "clients": 1,
+        "workload": "recent",
+        "repeat": 1
+      },
+      "attempt": 1,
+      "path": "attempts/calibration/citus-96000-1-recent-r1/0001/runs/citus-96000-1-recent-r1.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/calibration/citus-96000-1-recent-r1/0001/runs/citus-96000-1-recent-r1.json": "0200d4279657ad34f8a7044230f9d139e5f9536c95f0ec7e58b328e67fc959e2",
+        "attempts/calibration/citus-96000-1-recent-r1/0001/runs/citus-96000-1-recent-r1.csv": "e08556801817de8034a1bc52d362292ce0f5af67c70d44833f23de4dba7a87d7",
+        "attempts/calibration/citus-96000-1-recent-r1/0001/warmups/citus-96000-1-recent-r1.json": "f5660caca62099299a18a4fde372c9a477a07be826899a79e2b68f8629e2c561"
+      },
+      "intent_utc": "2026-10-22T23:57:53.809487+00:00",
+      "recorded_utc": "2026-10-22T23:58:11.402674+00:00"
+    },
+    {
+      "kind": "calibration",
+      "slot": "postgres-96000-1-aggregate-r1",
+      "job": {
+        "backend": "postgres",
+        "orders": 96000,
+        "clients": 1,
+        "workload": "aggregate",
+        "repeat": 1
+      },
+      "attempt": 1,
+      "path": "attempts/calibration/postgres-96000-1-aggregate-r1/0001/runs/postgres-96000-1-aggregate-r1.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/calibration/postgres-96000-1-aggregate-r1/0001/runs/postgres-96000-1-aggregate-r1.json": "c911c9c55e6d3af941e210d12ee4dc9185283c0fe25827fd9cc70c51859cff4e",
+        "attempts/calibration/postgres-96000-1-aggregate-r1/0001/runs/postgres-96000-1-aggregate-r1.csv": "8d1d195c56e12fcc7db43880caef394c09c28236ad5ac567fa4c278b3d605869",
+        "attempts/calibration/postgres-96000-1-aggregate-r1/0001/warmups/postgres-96000-1-aggregate-r1.json": "b4b2a409cdd0c1e21aaecaa76831715a208f4a4556d3bcba6a98e0cd8c41da0b"
+      },
+      "intent_utc": "2026-10-22T23:58:20.874457+00:00",
+      "recorded_utc": "2026-10-22T23:58:45.645962+00:00"
+    },
+    {
+      "kind": "calibration",
+      "slot": "citus-96000-1-aggregate-r1",
+      "job": {
+        "backend": "citus",
+        "orders": 96000,
+        "clients": 1,
+        "workload": "aggregate",
+        "repeat": 1
+      },
+      "attempt": 1,
+      "path": "attempts/calibration/citus-96000-1-aggregate-r1/0001/runs/citus-96000-1-aggregate-r1.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/calibration/citus-96000-1-aggregate-r1/0001/runs/citus-96000-1-aggregate-r1.json": "4e08b339aa8247d20880d915ca4ffaddf637069d07ad27de7c3686e75ff585e7",
+        "attempts/calibration/citus-96000-1-aggregate-r1/0001/runs/citus-96000-1-aggregate-r1.csv": "94330fa6c2a3b2c545af7938a07710f8f3039e9b104e32a6da7826f0c5eaf014",
+        "attempts/calibration/citus-96000-1-aggregate-r1/0001/warmups/citus-96000-1-aggregate-r1.json": "1b0a0b548dfa664166dc4c017a6629b3aded13da1d76aa470280036e044e34de"
+      },
+      "intent_utc": "2026-10-23T00:00:00.470944+00:00",
+      "recorded_utc": "2026-10-23T00:00:28.051523+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-96000-1-insert-r1",
+      "job": {
+        "backend": "postgres",
+        "orders": 96000,
+        "clients": 1,
+        "workload": "insert",
+        "repeat": 1
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-96000-1-insert-r1/0001/runs/postgres-96000-1-insert-r1.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-96000-1-insert-r1/0001/runs/postgres-96000-1-insert-r1.json": "b5d2fe62bae05675252b9695d4a7430a06b8490c47c62fdac003d7250ee18302",
+        "attempts/measured/postgres-96000-1-insert-r1/0001/runs/postgres-96000-1-insert-r1.csv": "a1fdd5751305aa80e7ffdd3c8d4136003611be1b858c61d52451f1a8dd5244fe",
+        "attempts/measured/postgres-96000-1-insert-r1/0001/warmups/postgres-96000-1-insert-r1.json": "b4c44eb2554f2be505ca8bddb99f9a2849ed50ae041f8f7e9900fa2837f43b63"
+      },
+      "intent_utc": "2026-10-23T00:00:37.663099+00:00",
+      "recorded_utc": "2026-10-23T00:00:54.912053+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-96000-1-insert-r1",
+      "job": {
+        "backend": "citus",
+        "orders": 96000,
+        "clients": 1,
+        "workload": "insert",
+        "repeat": 1
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-96000-1-insert-r1/0001/runs/citus-96000-1-insert-r1.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-96000-1-insert-r1/0001/runs/citus-96000-1-insert-r1.json": "585c2ed532ac2517cd0f22619dcb2b380c00c08b384b3407e16ae1b214fafc56",
+        "attempts/measured/citus-96000-1-insert-r1/0001/runs/citus-96000-1-insert-r1.csv": "ce0973519e0d230b3c5ba592f389023d82f49459f2e137039552a088396bc887",
+        "attempts/measured/citus-96000-1-insert-r1/0001/warmups/citus-96000-1-insert-r1.json": "e1a4ebf751f7b079db2675912f69d72a4b2130dbd12cb22152a9c681e9c51c3f"
+      },
+      "intent_utc": "2026-10-23T00:01:05.291706+00:00",
+      "recorded_utc": "2026-10-23T00:01:29.436558+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-96000-1-insert-r2",
+      "job": {
+        "backend": "citus",
+        "orders": 96000,
+        "clients": 1,
+        "workload": "insert",
+        "repeat": 2
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-96000-1-insert-r2/0001/runs/citus-96000-1-insert-r2.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-96000-1-insert-r2/0001/runs/citus-96000-1-insert-r2.json": "9c528ae4e1ce5744ea06ec7c8ee6e258e9f271dd1b04dea2156915c976cdf1f1",
+        "attempts/measured/citus-96000-1-insert-r2/0001/runs/citus-96000-1-insert-r2.csv": "f5c4e866143b6ab0cabe7a41626a59732ccf20baab67d7092a3a55bf90abdec5",
+        "attempts/measured/citus-96000-1-insert-r2/0001/warmups/citus-96000-1-insert-r2.json": "5325719b1a5f387451111c2caf3e6b13d8fa71ac11b97ae344cc703ef68ffd4a"
+      },
+      "intent_utc": "2026-10-23T00:01:34.408079+00:00",
+      "recorded_utc": "2026-10-23T00:01:58.881524+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-96000-1-insert-r2",
+      "job": {
+        "backend": "postgres",
+        "orders": 96000,
+        "clients": 1,
+        "workload": "insert",
+        "repeat": 2
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-96000-1-insert-r2/0001/runs/postgres-96000-1-insert-r2.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-96000-1-insert-r2/0001/runs/postgres-96000-1-insert-r2.json": "8cd67a25adaa4dd7badf588410078f07d46424283d39b24796bbf8186e37a479",
+        "attempts/measured/postgres-96000-1-insert-r2/0001/runs/postgres-96000-1-insert-r2.csv": "9871e38ebce2b14ad5d817bd2d5a1565627b67eb7ab86ba4c51ce66c503a5d4b",
+        "attempts/measured/postgres-96000-1-insert-r2/0001/warmups/postgres-96000-1-insert-r2.json": "0a72d2be4021363949c83107ff0fc5a55ebcee42cf931de8e18648f762142286"
+      },
+      "intent_utc": "2026-10-23T00:02:08.341845+00:00",
+      "recorded_utc": "2026-10-23T00:02:25.824468+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-96000-1-insert-r3",
+      "job": {
+        "backend": "postgres",
+        "orders": 96000,
+        "clients": 1,
+        "workload": "insert",
+        "repeat": 3
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-96000-1-insert-r3/0001/runs/postgres-96000-1-insert-r3.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-96000-1-insert-r3/0001/runs/postgres-96000-1-insert-r3.json": "ed98320527a7cc3543aa1bebd365baf740b9d3337c1e1fd23f56db5360414fe1",
+        "attempts/measured/postgres-96000-1-insert-r3/0001/runs/postgres-96000-1-insert-r3.csv": "a1dc6c7ffd1a46c43bb3a91edd20cce077dfaa56176ebf643144746c48e054b6",
+        "attempts/measured/postgres-96000-1-insert-r3/0001/warmups/postgres-96000-1-insert-r3.json": "8e68baff70bd96e8a8bc99bc00dcf099a5f3168952b0bc647f22ea74d80a1bfc"
+      },
+      "intent_utc": "2026-10-23T00:02:29.704600+00:00",
+      "recorded_utc": "2026-10-23T00:02:47.337316+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-96000-1-insert-r3",
+      "job": {
+        "backend": "citus",
+        "orders": 96000,
+        "clients": 1,
+        "workload": "insert",
+        "repeat": 3
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-96000-1-insert-r3/0001/runs/citus-96000-1-insert-r3.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-96000-1-insert-r3/0001/runs/citus-96000-1-insert-r3.json": "d1f38999f6a133fb2830e3d2f5f6ec8b0dda3fe8a241a5961ba836490cde6237",
+        "attempts/measured/citus-96000-1-insert-r3/0001/runs/citus-96000-1-insert-r3.csv": "965f87a00cb0e6858994ba4fc7758adc8718e0f85f054cb7ca0ce5ca4704b5d2",
+        "attempts/measured/citus-96000-1-insert-r3/0001/warmups/citus-96000-1-insert-r3.json": "fce87c2d70c7b2bc238339d1337c400decbd86db843ac807e4e94d411f225aed"
+      },
+      "intent_utc": "2026-10-23T00:02:57.829677+00:00",
+      "recorded_utc": "2026-10-23T00:03:22.490308+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-96000-1-insert-r4",
+      "job": {
+        "backend": "citus",
+        "orders": 96000,
+        "clients": 1,
+        "workload": "insert",
+        "repeat": 4
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-96000-1-insert-r4/0001/runs/citus-96000-1-insert-r4.json",
+      "state": "rejected_environment",
+      "reason": "observed swap/load/background CPU exceeded unchanged thresholds",
+      "files": {
+        "attempts/measured/citus-96000-1-insert-r4/0001/runs/citus-96000-1-insert-r4.json": "587e97dd079becf8f7b4c33d2d44f73dfee8048719c21bfb421566c67600f741",
+        "attempts/measured/citus-96000-1-insert-r4/0001/runs/citus-96000-1-insert-r4.csv": "37f53bba83ddf620f4ed85a50c2971a598193f1de5e3d8a2181ad7a39d606727",
+        "attempts/measured/citus-96000-1-insert-r4/0001/warmups/citus-96000-1-insert-r4.json": "580cafb82be77a675ececd69cce98b0b4df3186e12f10b9af8ca076b8de7d937"
+      },
+      "intent_utc": "2026-10-23T00:03:27.471967+00:00",
+      "recorded_utc": "2026-10-23T00:03:51.840285+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-96000-1-insert-r4",
+      "job": {
+        "backend": "citus",
+        "orders": 96000,
+        "clients": 1,
+        "workload": "insert",
+        "repeat": 4
+      },
+      "attempt": 2,
+      "path": "attempts/measured/citus-96000-1-insert-r4/0002/runs/citus-96000-1-insert-r4.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-96000-1-insert-r4/0002/runs/citus-96000-1-insert-r4.json": "2eb6f4038698aeb717c29c8b7ee2af908b8e4fafb6af84036a8558424b157e6b",
+        "attempts/measured/citus-96000-1-insert-r4/0002/runs/citus-96000-1-insert-r4.csv": "462dbe0f5a72425fc662de5bec9e502605dc451e595f7e87337d240511562932",
+        "attempts/measured/citus-96000-1-insert-r4/0002/warmups/citus-96000-1-insert-r4.json": "3cda2a4de938bf6742d67921336cdb4e9858e33b6055053d832e0bf050e7cfc2"
+      },
+      "intent_utc": "2026-10-23T00:03:56.828904+00:00",
+      "recorded_utc": "2026-10-23T00:04:21.940112+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-96000-1-insert-r4",
+      "job": {
+        "backend": "postgres",
+        "orders": 96000,
+        "clients": 1,
+        "workload": "insert",
+        "repeat": 4
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-96000-1-insert-r4/0001/runs/postgres-96000-1-insert-r4.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-96000-1-insert-r4/0001/runs/postgres-96000-1-insert-r4.json": "5a03ed3ef35cb23474ca0a494ba9873401fa85e59a8ac040722fd16da6462495",
+        "attempts/measured/postgres-96000-1-insert-r4/0001/runs/postgres-96000-1-insert-r4.csv": "449df045f748b802c423a1ea7daa6d4260f468f451e315317d790d26cc741e79",
+        "attempts/measured/postgres-96000-1-insert-r4/0001/warmups/postgres-96000-1-insert-r4.json": "4cf8941c2e08aee0fc624e03514a8d57c4710ffaab916e2ed7463e129aadd244"
+      },
+      "intent_utc": "2026-10-23T00:04:31.805974+00:00",
+      "recorded_utc": "2026-10-23T00:04:49.726958+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-96000-1-insert-r5",
+      "job": {
+        "backend": "postgres",
+        "orders": 96000,
+        "clients": 1,
+        "workload": "insert",
+        "repeat": 5
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-96000-1-insert-r5/0001/runs/postgres-96000-1-insert-r5.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-96000-1-insert-r5/0001/runs/postgres-96000-1-insert-r5.json": "0a76692c90cb02c6ebb95922e20780849bbc6934c40c30f11e96741b3139b123",
+        "attempts/measured/postgres-96000-1-insert-r5/0001/runs/postgres-96000-1-insert-r5.csv": "48c85764257503cc5fbfe4189ea1f13961f90456e490e620b9af3704bc6b155d",
+        "attempts/measured/postgres-96000-1-insert-r5/0001/warmups/postgres-96000-1-insert-r5.json": "2c787ee9dde2e41ce0d214320415aab0d5a6ae9394c5f0659f3dd98c493b6401"
+      },
+      "intent_utc": "2026-10-23T00:04:53.587397+00:00",
+      "recorded_utc": "2026-10-23T00:05:11.904428+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-96000-1-insert-r5",
+      "job": {
+        "backend": "citus",
+        "orders": 96000,
+        "clients": 1,
+        "workload": "insert",
+        "repeat": 5
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-96000-1-insert-r5/0001/runs/citus-96000-1-insert-r5.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-96000-1-insert-r5/0001/runs/citus-96000-1-insert-r5.json": "cadbba0180c1a49a3b4a00ba02c249d9996774e21b015550ee03ec6ecb1c2681",
+        "attempts/measured/citus-96000-1-insert-r5/0001/runs/citus-96000-1-insert-r5.csv": "57e972f6021f8b1657ecdaae9dda3346e97b0a87c184ae94a9e4b2068f286893",
+        "attempts/measured/citus-96000-1-insert-r5/0001/warmups/citus-96000-1-insert-r5.json": "9a94fbbdcf3f9baaf315d2474341474902a631bbd61a7a2c2f287a2abdd2fb31"
+      },
+      "intent_utc": "2026-10-23T00:05:22.422684+00:00",
+      "recorded_utc": "2026-10-23T00:05:47.165819+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-96000-1-recent-r1",
+      "job": {
+        "backend": "postgres",
+        "orders": 96000,
+        "clients": 1,
+        "workload": "recent",
+        "repeat": 1
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-96000-1-recent-r1/0001/runs/postgres-96000-1-recent-r1.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-96000-1-recent-r1/0001/runs/postgres-96000-1-recent-r1.json": "96b7844d6c0e7aab3f9546bb7706b663b1535995d141efaa48592da8cc4e0525",
+        "attempts/measured/postgres-96000-1-recent-r1/0001/runs/postgres-96000-1-recent-r1.csv": "87b2ed88e2965e1a91ad15cd048f1bafbd93766b5af23de60022d2ee88b2c2a6",
+        "attempts/measured/postgres-96000-1-recent-r1/0001/warmups/postgres-96000-1-recent-r1.json": "2f7b193bef4c74cd9cbbe82852f8aeadc715ee237070f2e40b41635287d90cfc"
+      },
+      "intent_utc": "2026-10-23T00:05:56.861349+00:00",
+      "recorded_utc": "2026-10-23T00:06:18.912641+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-96000-1-recent-r1",
+      "job": {
+        "backend": "citus",
+        "orders": 96000,
+        "clients": 1,
+        "workload": "recent",
+        "repeat": 1
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-96000-1-recent-r1/0001/runs/citus-96000-1-recent-r1.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-96000-1-recent-r1/0001/runs/citus-96000-1-recent-r1.json": "2a6fcb8bb3b3b841ceb86125a09de3631135a9134134bf8aea2a5a80b3c3c290",
+        "attempts/measured/citus-96000-1-recent-r1/0001/runs/citus-96000-1-recent-r1.csv": "5665e1cbd2eb89ec19b9bebeaddbeed866f1fc590e80f14da0e081dfd100dee9",
+        "attempts/measured/citus-96000-1-recent-r1/0001/warmups/citus-96000-1-recent-r1.json": "98d9910a9516ae5e9de5f7d9a24755a52d211269d49be88ca3f67a98c5a05907"
+      },
+      "intent_utc": "2026-10-23T00:06:29.383174+00:00",
+      "recorded_utc": "2026-10-23T00:06:54.190424+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-96000-1-recent-r2",
+      "job": {
+        "backend": "citus",
+        "orders": 96000,
+        "clients": 1,
+        "workload": "recent",
+        "repeat": 2
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-96000-1-recent-r2/0001/runs/citus-96000-1-recent-r2.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-96000-1-recent-r2/0001/runs/citus-96000-1-recent-r2.json": "ec0629b56498533c5d2bed066e09b2a0e9478bbff33ccb7a17038deef489f185",
+        "attempts/measured/citus-96000-1-recent-r2/0001/runs/citus-96000-1-recent-r2.csv": "a309dbf0da26def6948f62972e223aefe62adb28943e9471daab4b4010637d7e",
+        "attempts/measured/citus-96000-1-recent-r2/0001/warmups/citus-96000-1-recent-r2.json": "db11ad4d9140327123b1aa6b3d2081651a5163dae4285fd09be3a5d6e77e5b0d"
+      },
+      "intent_utc": "2026-10-23T00:06:59.142214+00:00",
+      "recorded_utc": "2026-10-23T00:07:24.125868+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-96000-1-recent-r2",
+      "job": {
+        "backend": "postgres",
+        "orders": 96000,
+        "clients": 1,
+        "workload": "recent",
+        "repeat": 2
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-96000-1-recent-r2/0001/runs/postgres-96000-1-recent-r2.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-96000-1-recent-r2/0001/runs/postgres-96000-1-recent-r2.json": "6534b0a1f2aafa50b3a6751b6c622b72a8be50f2959e43a27eeb7cf87f0e4742",
+        "attempts/measured/postgres-96000-1-recent-r2/0001/runs/postgres-96000-1-recent-r2.csv": "a582bbad362ae9e967d25c1818e9cea9b98ebff6d84dfa2e29580f06c8565f0e",
+        "attempts/measured/postgres-96000-1-recent-r2/0001/warmups/postgres-96000-1-recent-r2.json": "1f4d84afed3cd5aee916a22ef68bffaa8b6554d383664a6f63a1e3c308db3721"
+      },
+      "intent_utc": "2026-10-23T00:07:33.648399+00:00",
+      "recorded_utc": "2026-10-23T00:07:53.140649+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-96000-1-recent-r3",
+      "job": {
+        "backend": "postgres",
+        "orders": 96000,
+        "clients": 1,
+        "workload": "recent",
+        "repeat": 3
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-96000-1-recent-r3/0001/runs/postgres-96000-1-recent-r3.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-96000-1-recent-r3/0001/runs/postgres-96000-1-recent-r3.json": "ab1864092b874365cc0bf0a8ea94bce7cf247f9337c1cb8925fa0fd7f6240d34",
+        "attempts/measured/postgres-96000-1-recent-r3/0001/runs/postgres-96000-1-recent-r3.csv": "425957d244cb394e28b58310f2be5ff6edbe8ea2353bccc570da33493acbd1e5",
+        "attempts/measured/postgres-96000-1-recent-r3/0001/warmups/postgres-96000-1-recent-r3.json": "fc82b91f4fcb9756d42120dc9287e8c6ee8ed115a3a04f0698427172d9e62e70"
+      },
+      "intent_utc": "2026-10-23T00:07:57.057820+00:00",
+      "recorded_utc": "2026-10-23T00:08:16.363108+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-96000-1-recent-r3",
+      "job": {
+        "backend": "citus",
+        "orders": 96000,
+        "clients": 1,
+        "workload": "recent",
+        "repeat": 3
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-96000-1-recent-r3/0001/runs/citus-96000-1-recent-r3.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-96000-1-recent-r3/0001/runs/citus-96000-1-recent-r3.json": "ed1538c29eef8eb94dba182dc927438572724967d819c22ccd434052b028ca32",
+        "attempts/measured/citus-96000-1-recent-r3/0001/runs/citus-96000-1-recent-r3.csv": "e4f0986aa4a21cc9fa96d9a1386d2500eedc2a26333b944493ad61e1dfed3a38",
+        "attempts/measured/citus-96000-1-recent-r3/0001/warmups/citus-96000-1-recent-r3.json": "4c2aa0b4d6b6a32bc86b769e5785a522a8f387dd53bb0804c0d2f9be4bee3c96"
+      },
+      "intent_utc": "2026-10-23T00:08:26.943967+00:00",
+      "recorded_utc": "2026-10-23T00:08:51.733355+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-96000-1-recent-r4",
+      "job": {
+        "backend": "citus",
+        "orders": 96000,
+        "clients": 1,
+        "workload": "recent",
+        "repeat": 4
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-96000-1-recent-r4/0001/runs/citus-96000-1-recent-r4.json",
+      "state": "rejected_environment",
+      "reason": "observed swap/load/background CPU exceeded unchanged thresholds",
+      "files": {
+        "attempts/measured/citus-96000-1-recent-r4/0001/runs/citus-96000-1-recent-r4.json": "6a3c54afc415faffefbacb589fca99011c5047ed45de5c338d89e9c1c43a25ff",
+        "attempts/measured/citus-96000-1-recent-r4/0001/runs/citus-96000-1-recent-r4.csv": "1b57a1b7c3805b9ad0e542e1d7d4f374a056cdc6a1319740373759f8ed4c16b8",
+        "attempts/measured/citus-96000-1-recent-r4/0001/warmups/citus-96000-1-recent-r4.json": "160487a05a0448546b3225b7e71edddd4768e162c2753fe7e821a8b263d9aee3"
+      },
+      "intent_utc": "2026-10-23T00:08:56.688973+00:00",
+      "recorded_utc": "2026-10-23T00:09:22.359769+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-96000-1-recent-r4",
+      "job": {
+        "backend": "citus",
+        "orders": 96000,
+        "clients": 1,
+        "workload": "recent",
+        "repeat": 4
+      },
+      "attempt": 2,
+      "path": "attempts/measured/citus-96000-1-recent-r4/0002/runs/citus-96000-1-recent-r4.json",
+      "state": "rejected_environment",
+      "reason": "observed swap/load/background CPU exceeded unchanged thresholds",
+      "files": {
+        "attempts/measured/citus-96000-1-recent-r4/0002/runs/citus-96000-1-recent-r4.json": "eef30458176ec3b77c16e7909f5611017cb692889e803d0d2fcd3c2ceec50b98",
+        "attempts/measured/citus-96000-1-recent-r4/0002/runs/citus-96000-1-recent-r4.csv": "dd8fd22d233a2662bf5bdda2360b2579461de7a11bb6e3c9690cd3eb70027c2f",
+        "attempts/measured/citus-96000-1-recent-r4/0002/warmups/citus-96000-1-recent-r4.json": "19cf8117363e41d4104ea4bbed97fb34f17863428a8b259f7b0e54895adc92c3"
+      },
+      "intent_utc": "2026-10-23T00:09:27.358034+00:00",
+      "recorded_utc": "2026-10-23T00:19:34.949903+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-96000-1-recent-r4",
+      "job": {
+        "backend": "citus",
+        "orders": 96000,
+        "clients": 1,
+        "workload": "recent",
+        "repeat": 4
+      },
+      "attempt": 3,
+      "path": "attempts/measured/citus-96000-1-recent-r4/0003/runs/citus-96000-1-recent-r4.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-96000-1-recent-r4/0003/runs/citus-96000-1-recent-r4.json": "5a9ddc6c6fc8634b0790a7b801faec1e9cc00562e429d35682cc89bbc47dc5ff",
+        "attempts/measured/citus-96000-1-recent-r4/0003/runs/citus-96000-1-recent-r4.csv": "85be246d3b7700558e7c1d898aa51facebb5fc9867cd782871685b685e089c6e",
+        "attempts/measured/citus-96000-1-recent-r4/0003/warmups/citus-96000-1-recent-r4.json": "45816f28212a5b65c2bf55a39c89620f166cff5027361cb28b4bff453843deab"
+      },
+      "intent_utc": "2026-10-23T00:19:39.881752+00:00",
+      "recorded_utc": "2026-10-23T08:46:51.627125+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-96000-1-recent-r4",
+      "job": {
+        "backend": "postgres",
+        "orders": 96000,
+        "clients": 1,
+        "workload": "recent",
+        "repeat": 4
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-96000-1-recent-r4/0001/runs/postgres-96000-1-recent-r4.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-96000-1-recent-r4/0001/runs/postgres-96000-1-recent-r4.json": "6b962dfcaf678ebfaba53b6a16c24c330327e488d7048ede7caa442b2cfbce7c",
+        "attempts/measured/postgres-96000-1-recent-r4/0001/runs/postgres-96000-1-recent-r4.csv": "ac8a6b13dab3e22a88b602fc12f3609afdd8124ee1724581870e2866480ae58e",
+        "attempts/measured/postgres-96000-1-recent-r4/0001/warmups/postgres-96000-1-recent-r4.json": "c6dad75b85ce8b35cb713efaa51cd56f684cdbe10d6495a56ed06737a45ba47e"
+      },
+      "intent_utc": "2026-10-23T08:47:01.108319+00:00",
+      "recorded_utc": "2026-10-23T08:47:20.256428+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-96000-1-recent-r5",
+      "job": {
+        "backend": "postgres",
+        "orders": 96000,
+        "clients": 1,
+        "workload": "recent",
+        "repeat": 5
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-96000-1-recent-r5/0001/runs/postgres-96000-1-recent-r5.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-96000-1-recent-r5/0001/runs/postgres-96000-1-recent-r5.json": "6352464bd0fce0994293570e509e25e3e663e771eff26e5c40e7eefde0e8ba15",
+        "attempts/measured/postgres-96000-1-recent-r5/0001/runs/postgres-96000-1-recent-r5.csv": "1c152986a4aa6e3bb5b1d47045c3f50b70bb797bcbe4e2bf113d37effee70d88",
+        "attempts/measured/postgres-96000-1-recent-r5/0001/warmups/postgres-96000-1-recent-r5.json": "adc8cc147cdfdffe55156647ffe28945b58b577182c55ae73123f999ff695436"
+      },
+      "intent_utc": "2026-10-23T08:47:24.132546+00:00",
+      "recorded_utc": "2026-10-23T08:47:43.275665+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-96000-1-recent-r5",
+      "job": {
+        "backend": "citus",
+        "orders": 96000,
+        "clients": 1,
+        "workload": "recent",
+        "repeat": 5
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-96000-1-recent-r5/0001/runs/citus-96000-1-recent-r5.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-96000-1-recent-r5/0001/runs/citus-96000-1-recent-r5.json": "2128de746ef353d725c64199b2365cb132a51f72202378ba099c90bbc72bfb93",
+        "attempts/measured/citus-96000-1-recent-r5/0001/runs/citus-96000-1-recent-r5.csv": "cec247cd1400698b60ea1cf24ff329f5c5e9a6ed9acb00355cd6ffdbb6c819f4",
+        "attempts/measured/citus-96000-1-recent-r5/0001/warmups/citus-96000-1-recent-r5.json": "3aa83870211a8dcbb9b43e6cb4f6a84deaf1ad1d70b246f02273a8e798b62a1b"
+      },
+      "intent_utc": "2026-10-23T08:48:58.102757+00:00",
+      "recorded_utc": "2026-10-23T08:49:23.125633+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-96000-1-aggregate-r1",
+      "job": {
+        "backend": "postgres",
+        "orders": 96000,
+        "clients": 1,
+        "workload": "aggregate",
+        "repeat": 1
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-96000-1-aggregate-r1/0001/runs/postgres-96000-1-aggregate-r1.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-96000-1-aggregate-r1/0001/runs/postgres-96000-1-aggregate-r1.json": "fcbb1248547f73a6d872ab6bddcc1512e59686fe851100986ca3efdf7e8b39d9",
+        "attempts/measured/postgres-96000-1-aggregate-r1/0001/runs/postgres-96000-1-aggregate-r1.csv": "e010d2f163a125a60e4d46386a039486f7ef4b6577761b4db6bb423d8626d7c8",
+        "attempts/measured/postgres-96000-1-aggregate-r1/0001/warmups/postgres-96000-1-aggregate-r1.json": "9be0c16da5a41859a030abc490959044bff855c5ea519dc5990ba29c69204949"
+      },
+      "intent_utc": "2026-10-23T08:49:32.708093+00:00",
+      "recorded_utc": "2026-10-23T08:49:56.864528+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-96000-1-aggregate-r1",
+      "job": {
+        "backend": "citus",
+        "orders": 96000,
+        "clients": 1,
+        "workload": "aggregate",
+        "repeat": 1
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-96000-1-aggregate-r1/0001/runs/citus-96000-1-aggregate-r1.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-96000-1-aggregate-r1/0001/runs/citus-96000-1-aggregate-r1.json": "5eec6dddd622218e45a7a24b78ae94ac95316bcf15af94f874c6563ccbef67c5",
+        "attempts/measured/citus-96000-1-aggregate-r1/0001/runs/citus-96000-1-aggregate-r1.csv": "a5dcc6c834ae89e0fa3056cd16ca8bd0e70baed129270f452ce24faff8267381",
+        "attempts/measured/citus-96000-1-aggregate-r1/0001/warmups/citus-96000-1-aggregate-r1.json": "d051baf1bbef5e83723ee77114e560a1509951a7d3c5c8224847ddb41ecedf1b"
+      },
+      "intent_utc": "2026-10-23T08:50:07.194810+00:00",
+      "recorded_utc": "2026-10-23T08:50:34.578382+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-96000-1-aggregate-r2",
+      "job": {
+        "backend": "citus",
+        "orders": 96000,
+        "clients": 1,
+        "workload": "aggregate",
+        "repeat": 2
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-96000-1-aggregate-r2/0001/runs/citus-96000-1-aggregate-r2.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-96000-1-aggregate-r2/0001/runs/citus-96000-1-aggregate-r2.json": "bb6ec93320bb7eb41218344a9bac82cef0ed10cb61ed7a6d20bf3c0c126d3871",
+        "attempts/measured/citus-96000-1-aggregate-r2/0001/runs/citus-96000-1-aggregate-r2.csv": "393f896341bb5bcb6f68f000aa4dc08d0906365aacda7ee7e1aeb5c1fbaf8fd6",
+        "attempts/measured/citus-96000-1-aggregate-r2/0001/warmups/citus-96000-1-aggregate-r2.json": "645b66bb90816b55275d66e2eb6c55fdfc00d058420c0d666868b8e988a052de"
+      },
+      "intent_utc": "2026-10-23T08:50:39.498965+00:00",
+      "recorded_utc": "2026-10-23T08:51:06.873300+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-96000-1-aggregate-r2",
+      "job": {
+        "backend": "postgres",
+        "orders": 96000,
+        "clients": 1,
+        "workload": "aggregate",
+        "repeat": 2
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-96000-1-aggregate-r2/0001/runs/postgres-96000-1-aggregate-r2.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-96000-1-aggregate-r2/0001/runs/postgres-96000-1-aggregate-r2.json": "6d2964738484648f253c9d0c696b196a588d4247b7a70cf93ae9b95c26cf8756",
+        "attempts/measured/postgres-96000-1-aggregate-r2/0001/runs/postgres-96000-1-aggregate-r2.csv": "73227a2f62ae3c98f3d94c3396d34cd6c72828580e40d0a48787ddc1c5e7ab1c",
+        "attempts/measured/postgres-96000-1-aggregate-r2/0001/warmups/postgres-96000-1-aggregate-r2.json": "1d032ed5f60ff2822c861a990f952892aedc61464e53c523aa67d7bc91666606"
+      },
+      "intent_utc": "2026-10-23T08:51:16.820351+00:00",
+      "recorded_utc": "2026-10-23T08:51:56.136558+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-96000-1-aggregate-r3",
+      "job": {
+        "backend": "postgres",
+        "orders": 96000,
+        "clients": 1,
+        "workload": "aggregate",
+        "repeat": 3
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-96000-1-aggregate-r3/0001/runs/postgres-96000-1-aggregate-r3.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-96000-1-aggregate-r3/0001/runs/postgres-96000-1-aggregate-r3.json": "0502a340dba234ad50e90c32f3f46bd877553d66af142c7f383654f533e3c31b",
+        "attempts/measured/postgres-96000-1-aggregate-r3/0001/runs/postgres-96000-1-aggregate-r3.csv": "5d8ae7df1473dc7003220319da41560f1e29c6201a34b26fbdb8107986f96cd6",
+        "attempts/measured/postgres-96000-1-aggregate-r3/0001/warmups/postgres-96000-1-aggregate-r3.json": "f1b84d08b8a0ba22debab12ffca525dff6dc939e1ae6dc82c617002c740a07df"
+      },
+      "intent_utc": "2026-10-23T08:52:00.233233+00:00",
+      "recorded_utc": "2026-10-23T08:52:38.640552+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-96000-1-aggregate-r3",
+      "job": {
+        "backend": "citus",
+        "orders": 96000,
+        "clients": 1,
+        "workload": "aggregate",
+        "repeat": 3
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-96000-1-aggregate-r3/0001/runs/citus-96000-1-aggregate-r3.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-96000-1-aggregate-r3/0001/runs/citus-96000-1-aggregate-r3.json": "e10bd3f6d005d673415b9f856fd08ee6d699935fd2f709e0bb6256695c860b87",
+        "attempts/measured/citus-96000-1-aggregate-r3/0001/runs/citus-96000-1-aggregate-r3.csv": "d0d4c392532fb501da40f9e232a4503d7026f53834b28a0cb459eeff835318d9",
+        "attempts/measured/citus-96000-1-aggregate-r3/0001/warmups/citus-96000-1-aggregate-r3.json": "dc293bcde2083c93016cdb625c0e2bc81ed77c707cb338f26b5bfb0f31c8f5d2"
+      },
+      "intent_utc": "2026-10-23T08:52:49.423427+00:00",
+      "recorded_utc": "2026-10-23T08:53:30.550633+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-96000-1-aggregate-r4",
+      "job": {
+        "backend": "citus",
+        "orders": 96000,
+        "clients": 1,
+        "workload": "aggregate",
+        "repeat": 4
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-96000-1-aggregate-r4/0001/runs/citus-96000-1-aggregate-r4.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-96000-1-aggregate-r4/0001/runs/citus-96000-1-aggregate-r4.json": "315201a5d51bc8b5e7f8d8731d343dbd965e5c392d1aa2a30dc6f7f835c69600",
+        "attempts/measured/citus-96000-1-aggregate-r4/0001/runs/citus-96000-1-aggregate-r4.csv": "56a7ba2a720017aee81cc027be4d13eae4e9621def2ae989cb40c259ae8f2da8",
+        "attempts/measured/citus-96000-1-aggregate-r4/0001/warmups/citus-96000-1-aggregate-r4.json": "2f85ce3ebf4fc49e2d8364bd174ef82e823aeca5156ccd60d1420ad269d1f348"
+      },
+      "intent_utc": "2026-10-23T08:53:35.740603+00:00",
+      "recorded_utc": "2026-10-23T08:54:17.458259+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-96000-1-aggregate-r4",
+      "job": {
+        "backend": "postgres",
+        "orders": 96000,
+        "clients": 1,
+        "workload": "aggregate",
+        "repeat": 4
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-96000-1-aggregate-r4/0001/runs/postgres-96000-1-aggregate-r4.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-96000-1-aggregate-r4/0001/runs/postgres-96000-1-aggregate-r4.json": "3e7460953dbe77841ee0c51ddcdae75456e44dddc53ad85835daf222987296b4",
+        "attempts/measured/postgres-96000-1-aggregate-r4/0001/runs/postgres-96000-1-aggregate-r4.csv": "a508129167839b544052461d3d16d91950465b35894df1c772502a673bb5b749",
+        "attempts/measured/postgres-96000-1-aggregate-r4/0001/warmups/postgres-96000-1-aggregate-r4.json": "81ec54f8d697104cefff765909d17698fd4a3c9e2da7e40f7157746f39c19a8b"
+      },
+      "intent_utc": "2026-10-23T08:54:27.396224+00:00",
+      "recorded_utc": "2026-10-23T08:55:05.944629+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-96000-1-aggregate-r5",
+      "job": {
+        "backend": "postgres",
+        "orders": 96000,
+        "clients": 1,
+        "workload": "aggregate",
+        "repeat": 5
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-96000-1-aggregate-r5/0001/runs/postgres-96000-1-aggregate-r5.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-96000-1-aggregate-r5/0001/runs/postgres-96000-1-aggregate-r5.json": "32bb7cc1bf4e78a59c7d9396a90ba25925ea0d7cb86ac1f317b7a763899dbb46",
+        "attempts/measured/postgres-96000-1-aggregate-r5/0001/runs/postgres-96000-1-aggregate-r5.csv": "fb7920389afd9b65425b25b5a9386d9ae74a38f6bfa20264419cf8f00346040b",
+        "attempts/measured/postgres-96000-1-aggregate-r5/0001/warmups/postgres-96000-1-aggregate-r5.json": "704bed76999e20f315b15821ce6f0e0c826176cfaa9d37f6c993bd56571c67fb"
+      },
+      "intent_utc": "2026-10-23T08:55:10.082923+00:00",
+      "recorded_utc": "2026-10-23T08:55:51.115127+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-96000-1-aggregate-r5",
+      "job": {
+        "backend": "citus",
+        "orders": 96000,
+        "clients": 1,
+        "workload": "aggregate",
+        "repeat": 5
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-96000-1-aggregate-r5/0001/runs/citus-96000-1-aggregate-r5.json",
+      "state": "rejected_environment",
+      "reason": "observed swap/load/background CPU exceeded unchanged thresholds",
+      "files": {
+        "attempts/measured/citus-96000-1-aggregate-r5/0001/runs/citus-96000-1-aggregate-r5.json": "8469300ed6466e2839e052b5611ba9a757139354634948755fe940eff06cc9e7",
+        "attempts/measured/citus-96000-1-aggregate-r5/0001/runs/citus-96000-1-aggregate-r5.csv": "aaac76f8e2a3678e70ad1b64a88b671fea250a8693a9549b931ae6db7964d6b6",
+        "attempts/measured/citus-96000-1-aggregate-r5/0001/warmups/citus-96000-1-aggregate-r5.json": "cdf88db4863d795cf7d8c356924e30fa7dc9309a74e3d6847d9396e9b76149e9"
+      },
+      "intent_utc": "2026-10-23T08:56:02.039044+00:00",
+      "recorded_utc": "2026-10-23T08:58:27.663183+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-96000-1-aggregate-r5",
+      "job": {
+        "backend": "citus",
+        "orders": 96000,
+        "clients": 1,
+        "workload": "aggregate",
+        "repeat": 5
+      },
+      "attempt": 2,
+      "path": "attempts/measured/citus-96000-1-aggregate-r5/0002/runs/citus-96000-1-aggregate-r5.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-96000-1-aggregate-r5/0002/runs/citus-96000-1-aggregate-r5.json": "7c50c7fef1f6978f6fd2a7ac5ea1df33412540a92549fe4e70bd0abf00885153",
+        "attempts/measured/citus-96000-1-aggregate-r5/0002/runs/citus-96000-1-aggregate-r5.csv": "932202b548ef57812dbbfabbc6cdd5d2bca7d2bce84b9e957f8578d69b29b1cb",
+        "attempts/measured/citus-96000-1-aggregate-r5/0002/warmups/citus-96000-1-aggregate-r5.json": "5d76e8bc9de3a94d64fd5eeea2bc6a695af5dd1360423fb086e0f1150a1eb656"
+      },
+      "intent_utc": "2026-10-23T08:58:32.915395+00:00",
+      "recorded_utc": "2026-10-23T08:59:20.276285+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-96000-8-insert-r1",
+      "job": {
+        "backend": "postgres",
+        "orders": 96000,
+        "clients": 8,
+        "workload": "insert",
+        "repeat": 1
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-96000-8-insert-r1/0001/runs/postgres-96000-8-insert-r1.json",
+      "state": "rejected_environment",
+      "reason": "observed swap/load/background CPU exceeded unchanged thresholds",
+      "files": {
+        "attempts/measured/postgres-96000-8-insert-r1/0001/runs/postgres-96000-8-insert-r1.json": "fb942b15f6a5674f01cc4da3bddb16fc5ebd60c1c9f0c4e53b50899dcc70acd0",
+        "attempts/measured/postgres-96000-8-insert-r1/0001/runs/postgres-96000-8-insert-r1.csv": "1c0ae800b33dace55b8a6933a0f3abe637f5ab57f632703f1e41ff70561aad07",
+        "attempts/measured/postgres-96000-8-insert-r1/0001/warmups/postgres-96000-8-insert-r1.json": "e0b9aed43cfd454c01d8862e717ad3789fd8fb77ec876032ce640bc4fa3d0edf"
+      },
+      "intent_utc": "2026-10-23T08:59:30.611497+00:00",
+      "recorded_utc": "2026-10-23T09:00:04.154299+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-96000-8-insert-r1",
+      "job": {
+        "backend": "postgres",
+        "orders": 96000,
+        "clients": 8,
+        "workload": "insert",
+        "repeat": 1
+      },
+      "attempt": 2,
+      "path": "attempts/measured/postgres-96000-8-insert-r1/0002/runs/postgres-96000-8-insert-r1.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-96000-8-insert-r1/0002/runs/postgres-96000-8-insert-r1.json": "aa01986623c32cceab7464a11e5c9e6b9da63f66b6a92f2c22773b7dbfb4ce66",
+        "attempts/measured/postgres-96000-8-insert-r1/0002/runs/postgres-96000-8-insert-r1.csv": "c63955b6c75f8091ebf8412785ad30f48a0046e524ff9eef08e4ce75f1c50e58",
+        "attempts/measured/postgres-96000-8-insert-r1/0002/warmups/postgres-96000-8-insert-r1.json": "467947fefb26c7d0f93c8c5d4355602b4b3e220645c73eb091e5f8a4a75e701a"
+      },
+      "intent_utc": "2026-10-23T09:01:10.530331+00:00",
+      "recorded_utc": "2026-10-23T09:01:35.496421+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-96000-8-insert-r1",
+      "job": {
+        "backend": "citus",
+        "orders": 96000,
+        "clients": 8,
+        "workload": "insert",
+        "repeat": 1
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-96000-8-insert-r1/0001/runs/citus-96000-8-insert-r1.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-96000-8-insert-r1/0001/runs/citus-96000-8-insert-r1.json": "a50273bbec1c30218ebb39a6a88fbade0a112034917540f627e82aabe53a9316",
+        "attempts/measured/citus-96000-8-insert-r1/0001/runs/citus-96000-8-insert-r1.csv": "c8c9bc2c72e2cdc1b2cf98f526e0ce596ce4c951e87a0613a7847c836d3d63b8",
+        "attempts/measured/citus-96000-8-insert-r1/0001/warmups/citus-96000-8-insert-r1.json": "93ed445c1a0110236c48641362e128b5ea925fea4272ab4b8c5efcf28ef13233"
+      },
+      "intent_utc": "2026-10-23T09:01:46.735172+00:00",
+      "recorded_utc": "2026-10-23T09:02:18.814162+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-96000-8-insert-r2",
+      "job": {
+        "backend": "citus",
+        "orders": 96000,
+        "clients": 8,
+        "workload": "insert",
+        "repeat": 2
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-96000-8-insert-r2/0001/runs/citus-96000-8-insert-r2.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-96000-8-insert-r2/0001/runs/citus-96000-8-insert-r2.json": "c667c362ee7b70008fa19cf348d36dfe2664766bd15570361feb6f338ef35fc8",
+        "attempts/measured/citus-96000-8-insert-r2/0001/runs/citus-96000-8-insert-r2.csv": "1e6cc17cbff262831639a92fee81a9d14c111f6056faf7dbcf0086383ad91102",
+        "attempts/measured/citus-96000-8-insert-r2/0001/warmups/citus-96000-8-insert-r2.json": "50885507ce1474bf19fc5f20245d714155cc642bd2c342c04a4bf87bd42a09d1"
+      },
+      "intent_utc": "2026-10-23T09:02:24.042368+00:00",
+      "recorded_utc": "2026-10-23T09:02:53.542561+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-96000-8-insert-r2",
+      "job": {
+        "backend": "postgres",
+        "orders": 96000,
+        "clients": 8,
+        "workload": "insert",
+        "repeat": 2
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-96000-8-insert-r2/0001/runs/postgres-96000-8-insert-r2.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-96000-8-insert-r2/0001/runs/postgres-96000-8-insert-r2.json": "22050a197762323bd5e5be65938bc48ac229dd9e343ea80e5965b4ffedb76b24",
+        "attempts/measured/postgres-96000-8-insert-r2/0001/runs/postgres-96000-8-insert-r2.csv": "ac55eb2066f6ade8b7ad5472f923a836403fe57badd3702cde3a9a01dee62640",
+        "attempts/measured/postgres-96000-8-insert-r2/0001/warmups/postgres-96000-8-insert-r2.json": "e7718bf21a058cacccb731d660c8a2c7c588741ae7edcf6fa1233e39f3451480"
+      },
+      "intent_utc": "2026-10-23T09:03:03.745833+00:00",
+      "recorded_utc": "2026-10-23T09:03:27.890734+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-96000-8-insert-r3",
+      "job": {
+        "backend": "postgres",
+        "orders": 96000,
+        "clients": 8,
+        "workload": "insert",
+        "repeat": 3
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-96000-8-insert-r3/0001/runs/postgres-96000-8-insert-r3.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-96000-8-insert-r3/0001/runs/postgres-96000-8-insert-r3.json": "a8a2ec209dd9fa297fd7351dd31371439ea296d2c97ed42d66ce1f5decf9fedb",
+        "attempts/measured/postgres-96000-8-insert-r3/0001/runs/postgres-96000-8-insert-r3.csv": "3d55786fddc5f4281f16fcee25c0739bd3630ff05c37cd226e77424402f3f56a",
+        "attempts/measured/postgres-96000-8-insert-r3/0001/warmups/postgres-96000-8-insert-r3.json": "100b8dc433a05f1cf31075925bf158853bddfb0fc94e7d474372b7ac6e05e3f2"
+      },
+      "intent_utc": "2026-10-23T09:03:31.999235+00:00",
+      "recorded_utc": "2026-10-23T09:03:55.821072+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-96000-8-insert-r3",
+      "job": {
+        "backend": "citus",
+        "orders": 96000,
+        "clients": 8,
+        "workload": "insert",
+        "repeat": 3
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-96000-8-insert-r3/0001/runs/citus-96000-8-insert-r3.json",
+      "state": "rejected_environment",
+      "reason": "observed swap/load/background CPU exceeded unchanged thresholds",
+      "files": {
+        "attempts/measured/citus-96000-8-insert-r3/0001/runs/citus-96000-8-insert-r3.json": "9eff99a231b08beee8682b62224af9f7df7ec6517cf69c2d699055b65f45aa2a",
+        "attempts/measured/citus-96000-8-insert-r3/0001/runs/citus-96000-8-insert-r3.csv": "88bca72562ccd318395653e9be330c259bf7c841bb52b93d639d97f5c3b0e740",
+        "attempts/measured/citus-96000-8-insert-r3/0001/warmups/citus-96000-8-insert-r3.json": "1fc4faee77a99158d7cc923b0bdf5fc6430eca90ee08ba373f4512d06f309246"
+      },
+      "intent_utc": "2026-10-23T09:04:06.863720+00:00",
+      "recorded_utc": "2026-10-23T09:04:43.195392+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-96000-8-insert-r3",
+      "job": {
+        "backend": "citus",
+        "orders": 96000,
+        "clients": 8,
+        "workload": "insert",
+        "repeat": 3
+      },
+      "attempt": 2,
+      "path": "attempts/measured/citus-96000-8-insert-r3/0002/runs/citus-96000-8-insert-r3.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-96000-8-insert-r3/0002/runs/citus-96000-8-insert-r3.json": "2d5d6d256ef3d3f316c799bbc0ca873265896d2d9706072e140f12011c30e265",
+        "attempts/measured/citus-96000-8-insert-r3/0002/runs/citus-96000-8-insert-r3.csv": "afd594ca90c48c80ff74f41f259c3e6f5339df00d1c50e83e3af86ce724edf55",
+        "attempts/measured/citus-96000-8-insert-r3/0002/warmups/citus-96000-8-insert-r3.json": "7c51bbe7402fb40863050f5f377107e763d8ca769e097f96a9ea37613f94b743"
+      },
+      "intent_utc": "2026-10-23T09:04:48.347885+00:00",
+      "recorded_utc": "2026-10-23T09:05:19.232616+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-96000-8-insert-r4",
+      "job": {
+        "backend": "citus",
+        "orders": 96000,
+        "clients": 8,
+        "workload": "insert",
+        "repeat": 4
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-96000-8-insert-r4/0001/runs/citus-96000-8-insert-r4.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-96000-8-insert-r4/0001/runs/citus-96000-8-insert-r4.json": "7057eb08f0b6c026120e0919e8832477eb5808d12281f9fa15158220f6e10141",
+        "attempts/measured/citus-96000-8-insert-r4/0001/runs/citus-96000-8-insert-r4.csv": "f171171123953f37ee5e34ecd4011c54277fa7eb5b118fa630d11dec79a2520d",
+        "attempts/measured/citus-96000-8-insert-r4/0001/warmups/citus-96000-8-insert-r4.json": "a6d4a10f5b4d85b416b41e3850c41cec5b972e194843e3835e783c576eff7f32"
+      },
+      "intent_utc": "2026-10-23T09:05:24.419937+00:00",
+      "recorded_utc": "2026-10-23T09:05:57.270709+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-96000-8-insert-r4",
+      "job": {
+        "backend": "postgres",
+        "orders": 96000,
+        "clients": 8,
+        "workload": "insert",
+        "repeat": 4
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-96000-8-insert-r4/0001/runs/postgres-96000-8-insert-r4.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-96000-8-insert-r4/0001/runs/postgres-96000-8-insert-r4.json": "da42ce2cfde65fe4b4707e00942213ddbcb43154425b951ba8f1d4c42376c68f",
+        "attempts/measured/postgres-96000-8-insert-r4/0001/runs/postgres-96000-8-insert-r4.csv": "bde611072d2de63216ce2761bdb4f43d6433fa218cde4aba042a22ec714c0320",
+        "attempts/measured/postgres-96000-8-insert-r4/0001/warmups/postgres-96000-8-insert-r4.json": "1308d1d9e1bef2d6d91c8c33f91397b3c4563a516f5a70188511cc1d4fb5de02"
+      },
+      "intent_utc": "2026-10-23T09:06:07.527683+00:00",
+      "recorded_utc": "2026-10-23T09:06:31.926479+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-96000-8-insert-r5",
+      "job": {
+        "backend": "postgres",
+        "orders": 96000,
+        "clients": 8,
+        "workload": "insert",
+        "repeat": 5
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-96000-8-insert-r5/0001/runs/postgres-96000-8-insert-r5.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-96000-8-insert-r5/0001/runs/postgres-96000-8-insert-r5.json": "e3eda00afa6baf462b8e135323334f8440b6992bdc717c8d3ebd81599adece23",
+        "attempts/measured/postgres-96000-8-insert-r5/0001/runs/postgres-96000-8-insert-r5.csv": "4c54070d168b8be497df11cd4153125cf069c5b28dc5711bd41a4477d6a0730d",
+        "attempts/measured/postgres-96000-8-insert-r5/0001/warmups/postgres-96000-8-insert-r5.json": "1ae779e9553405599e6ec2f47823c6c741a123238de0dad59ad1c2342e8fbb25"
+      },
+      "intent_utc": "2026-10-23T09:06:36.094215+00:00",
+      "recorded_utc": "2026-10-23T09:07:00.624894+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-96000-8-insert-r5",
+      "job": {
+        "backend": "citus",
+        "orders": 96000,
+        "clients": 8,
+        "workload": "insert",
+        "repeat": 5
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-96000-8-insert-r5/0001/runs/citus-96000-8-insert-r5.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-96000-8-insert-r5/0001/runs/citus-96000-8-insert-r5.json": "2536cc2a5561221319ef000e730c1fc440fca6a112d57df2056d88e9bbb41873",
+        "attempts/measured/citus-96000-8-insert-r5/0001/runs/citus-96000-8-insert-r5.csv": "72e4066adf80ed9234c2c1609e8ac80b7989c6f6a8ea3054ab96f9e4230c3d7c",
+        "attempts/measured/citus-96000-8-insert-r5/0001/warmups/citus-96000-8-insert-r5.json": "94bd9de522540b66173e6fedd149d8ef8ac531890f3d17e979ae33eb10798404"
+      },
+      "intent_utc": "2026-10-23T09:07:11.885264+00:00",
+      "recorded_utc": "2026-10-23T09:07:42.435977+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-96000-8-recent-r1",
+      "job": {
+        "backend": "postgres",
+        "orders": 96000,
+        "clients": 8,
+        "workload": "recent",
+        "repeat": 1
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-96000-8-recent-r1/0001/runs/postgres-96000-8-recent-r1.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-96000-8-recent-r1/0001/runs/postgres-96000-8-recent-r1.json": "47899ef9a542bd41c56fca323b6040e3dd372d4f40c32fba8aa5e38d8db07407",
+        "attempts/measured/postgres-96000-8-recent-r1/0001/runs/postgres-96000-8-recent-r1.csv": "6dd21eee29e7110a6b1eb1298af988c9ae680079457eeb724db5657abcb77715",
+        "attempts/measured/postgres-96000-8-recent-r1/0001/warmups/postgres-96000-8-recent-r1.json": "f5b943521ff72723ce977ec5a0c5927ba40adf6a3493b0f9ec569d7179e5680f"
+      },
+      "intent_utc": "2026-10-23T09:07:52.539656+00:00",
+      "recorded_utc": "2026-10-23T09:08:19.760933+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-96000-8-recent-r1",
+      "job": {
+        "backend": "citus",
+        "orders": 96000,
+        "clients": 8,
+        "workload": "recent",
+        "repeat": 1
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-96000-8-recent-r1/0001/runs/citus-96000-8-recent-r1.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-96000-8-recent-r1/0001/runs/citus-96000-8-recent-r1.json": "0dc5fd62e1ccaf5701e98c97afe00a644a6ffa087ff1e49dc75a2191ae357359",
+        "attempts/measured/citus-96000-8-recent-r1/0001/runs/citus-96000-8-recent-r1.csv": "c23338f3ebfa15210ea14dd6e403994e949d1b12e9d933500f81d6912f8c73d6",
+        "attempts/measured/citus-96000-8-recent-r1/0001/warmups/citus-96000-8-recent-r1.json": "2f0257e1037561f17fe033e1f52e73b4e4fef628ae41ca2727b503144479beca"
+      },
+      "intent_utc": "2026-10-23T09:08:30.739711+00:00",
+      "recorded_utc": "2026-10-23T09:09:04.453560+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-96000-8-recent-r2",
+      "job": {
+        "backend": "citus",
+        "orders": 96000,
+        "clients": 8,
+        "workload": "recent",
+        "repeat": 2
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-96000-8-recent-r2/0001/runs/citus-96000-8-recent-r2.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-96000-8-recent-r2/0001/runs/citus-96000-8-recent-r2.json": "3aefac54c9d27067ad5ae5246ce2c066a3e71f659b4e898c543c070de0100c02",
+        "attempts/measured/citus-96000-8-recent-r2/0001/runs/citus-96000-8-recent-r2.csv": "12f6d08c2bce1c918daf189fefaee457301c1ba2ef4bfe100b15e0f19b1e7c2d",
+        "attempts/measured/citus-96000-8-recent-r2/0001/warmups/citus-96000-8-recent-r2.json": "6a00d20b96abe039ec77479577522cacbeb21daf17c8aa7e875f806df8179474"
+      },
+      "intent_utc": "2026-10-23T09:09:09.598544+00:00",
+      "recorded_utc": "2026-10-23T09:09:44.231113+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-96000-8-recent-r2",
+      "job": {
+        "backend": "postgres",
+        "orders": 96000,
+        "clients": 8,
+        "workload": "recent",
+        "repeat": 2
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-96000-8-recent-r2/0001/runs/postgres-96000-8-recent-r2.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-96000-8-recent-r2/0001/runs/postgres-96000-8-recent-r2.json": "d939633316020a30f8a2552a0128e8aba4e0214647de634f6451d4120d224bf1",
+        "attempts/measured/postgres-96000-8-recent-r2/0001/runs/postgres-96000-8-recent-r2.csv": "a8b28b174c47d108f470343de7ed7443b7c60da8bd234546bda7d1dd3ae6f74a",
+        "attempts/measured/postgres-96000-8-recent-r2/0001/warmups/postgres-96000-8-recent-r2.json": "bcb69494586c889f18469a996ecf05003f4527f4854b3dc3292fa8d6500022f2"
+      },
+      "intent_utc": "2026-10-23T09:09:54.376525+00:00",
+      "recorded_utc": "2026-10-23T09:10:21.810631+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-96000-8-recent-r3",
+      "job": {
+        "backend": "postgres",
+        "orders": 96000,
+        "clients": 8,
+        "workload": "recent",
+        "repeat": 3
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-96000-8-recent-r3/0001/runs/postgres-96000-8-recent-r3.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-96000-8-recent-r3/0001/runs/postgres-96000-8-recent-r3.json": "a609cbace55de3716c1ab2b6e8fa4c6c7b6b9aca28a8f1959d80b0d80b7d2977",
+        "attempts/measured/postgres-96000-8-recent-r3/0001/runs/postgres-96000-8-recent-r3.csv": "2569bab81081fc5772f2fd8db68a2b7d4c045d6d988c52a2302169d23b2ed2e1",
+        "attempts/measured/postgres-96000-8-recent-r3/0001/warmups/postgres-96000-8-recent-r3.json": "5928bfc68baab265312b653110e3a895deefe86e03660c3b02118d66f7ef50ae"
+      },
+      "intent_utc": "2026-10-23T09:10:25.954456+00:00",
+      "recorded_utc": "2026-10-23T09:10:52.626461+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-96000-8-recent-r3",
+      "job": {
+        "backend": "citus",
+        "orders": 96000,
+        "clients": 8,
+        "workload": "recent",
+        "repeat": 3
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-96000-8-recent-r3/0001/runs/citus-96000-8-recent-r3.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-96000-8-recent-r3/0001/runs/citus-96000-8-recent-r3.json": "187a1fedabc7030b09fffd618c06f5f0548a1238779e2e16115b3b0cd6bac04a",
+        "attempts/measured/citus-96000-8-recent-r3/0001/runs/citus-96000-8-recent-r3.csv": "5805bcc689f4867b048b255ef382cab3680d94f94ff242cbce201e2128fdf41d",
+        "attempts/measured/citus-96000-8-recent-r3/0001/warmups/citus-96000-8-recent-r3.json": "3721d342e99777a6eb41a14568170351437c6703f78f859d3495efda8d942818"
+      },
+      "intent_utc": "2026-10-23T09:11:03.689369+00:00",
+      "recorded_utc": "2026-10-23T09:11:38.077713+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-96000-8-recent-r4",
+      "job": {
+        "backend": "citus",
+        "orders": 96000,
+        "clients": 8,
+        "workload": "recent",
+        "repeat": 4
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-96000-8-recent-r4/0001/runs/citus-96000-8-recent-r4.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-96000-8-recent-r4/0001/runs/citus-96000-8-recent-r4.json": "a4dafe965dad42718b94f8ba6adf8801dc976e3ca3cfe2161505fa21b71e1cf6",
+        "attempts/measured/citus-96000-8-recent-r4/0001/runs/citus-96000-8-recent-r4.csv": "c3deb8c36bc192d276899d6853b68c49875147137c3da5465897dd52acc0864e",
+        "attempts/measured/citus-96000-8-recent-r4/0001/warmups/citus-96000-8-recent-r4.json": "5e5e0235ca919ae5253db995dbfe45caf13e7658ac87dd80394ca870b6cf8a1b"
+      },
+      "intent_utc": "2026-10-23T09:11:43.363875+00:00",
+      "recorded_utc": "2026-10-23T09:13:21.625194+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-96000-8-recent-r4",
+      "job": {
+        "backend": "postgres",
+        "orders": 96000,
+        "clients": 8,
+        "workload": "recent",
+        "repeat": 4
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-96000-8-recent-r4/0001/runs/postgres-96000-8-recent-r4.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-96000-8-recent-r4/0001/runs/postgres-96000-8-recent-r4.json": "7c7ee6eb0fd72ecb8708539cde578beb553276ce78598c39494819fd4f692978",
+        "attempts/measured/postgres-96000-8-recent-r4/0001/runs/postgres-96000-8-recent-r4.csv": "6d5f378875f77f0d4fed3ccacccb467f58c23c781b7df64960873079b7082227",
+        "attempts/measured/postgres-96000-8-recent-r4/0001/warmups/postgres-96000-8-recent-r4.json": "e78629dc3843aeff10706db18061ea657016608cb990f23da44684b525db6fcc"
+      },
+      "intent_utc": "2026-10-23T09:13:31.615254+00:00",
+      "recorded_utc": "2026-10-23T09:13:56.998742+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-96000-8-recent-r5",
+      "job": {
+        "backend": "postgres",
+        "orders": 96000,
+        "clients": 8,
+        "workload": "recent",
+        "repeat": 5
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-96000-8-recent-r5/0001/runs/postgres-96000-8-recent-r5.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-96000-8-recent-r5/0001/runs/postgres-96000-8-recent-r5.json": "cbbd29520dbc7622b6d5994d0f964175b1b79c9cc64e9de9574023acff0fa5a0",
+        "attempts/measured/postgres-96000-8-recent-r5/0001/runs/postgres-96000-8-recent-r5.csv": "e7017522797d05644b104b86096e806b7765cc4c3f48cf1e1176164fa27df135",
+        "attempts/measured/postgres-96000-8-recent-r5/0001/warmups/postgres-96000-8-recent-r5.json": "4f5d6e7952f8f9456caf64d6d3f076a7f454dc795842ce5e94d289496d48d8d6"
+      },
+      "intent_utc": "2026-10-23T09:14:01.068256+00:00",
+      "recorded_utc": "2026-10-23T09:14:27.058723+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-96000-8-recent-r5",
+      "job": {
+        "backend": "citus",
+        "orders": 96000,
+        "clients": 8,
+        "workload": "recent",
+        "repeat": 5
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-96000-8-recent-r5/0001/runs/citus-96000-8-recent-r5.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-96000-8-recent-r5/0001/runs/citus-96000-8-recent-r5.json": "121c1946838a758cf4e92735e89696a1f95ef32503c27ed4432059ca9445f0e0",
+        "attempts/measured/citus-96000-8-recent-r5/0001/runs/citus-96000-8-recent-r5.csv": "8fcd521ad9b553af5a5ea0f891c3edbc823f59df2541b8b297bca91eadcafb59",
+        "attempts/measured/citus-96000-8-recent-r5/0001/warmups/citus-96000-8-recent-r5.json": "43911e5e194d7e583b6489ca2ba7b1e94a8fa418f61b4b0fe199403eba3ce243"
+      },
+      "intent_utc": "2026-10-23T09:14:38.114673+00:00",
+      "recorded_utc": "2026-10-23T09:15:13.293691+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-96000-8-aggregate-r1",
+      "job": {
+        "backend": "postgres",
+        "orders": 96000,
+        "clients": 8,
+        "workload": "aggregate",
+        "repeat": 1
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-96000-8-aggregate-r1/0001/runs/postgres-96000-8-aggregate-r1.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-96000-8-aggregate-r1/0001/runs/postgres-96000-8-aggregate-r1.json": "c299d6cc1bcc12f28212bad1151b410a341598bf629380aaf20e2d5b5c9c0e40",
+        "attempts/measured/postgres-96000-8-aggregate-r1/0001/runs/postgres-96000-8-aggregate-r1.csv": "5b2b269c90bdceb5e9269556b2682254fc16091b431eddd198aa1667f441cc23",
+        "attempts/measured/postgres-96000-8-aggregate-r1/0001/warmups/postgres-96000-8-aggregate-r1.json": "52f56d2a2a6109c1641b01eb86c451f311d52a432e84d69480c6ebbcbbd43669"
+      },
+      "intent_utc": "2026-10-23T09:15:23.178426+00:00",
+      "recorded_utc": "2026-10-23T09:15:51.394426+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-96000-8-aggregate-r1",
+      "job": {
+        "backend": "citus",
+        "orders": 96000,
+        "clients": 8,
+        "workload": "aggregate",
+        "repeat": 1
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-96000-8-aggregate-r1/0001/runs/citus-96000-8-aggregate-r1.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-96000-8-aggregate-r1/0001/runs/citus-96000-8-aggregate-r1.json": "99c1838b3209c31211bffdedbc48b5a7d4372edb4fc934739a0b79683d51f5a5",
+        "attempts/measured/citus-96000-8-aggregate-r1/0001/runs/citus-96000-8-aggregate-r1.csv": "9cb8ea5b5ccaedffaef9f19d7c8479f009d165ba2fb41ad7acb3234c4d77782b",
+        "attempts/measured/citus-96000-8-aggregate-r1/0001/warmups/citus-96000-8-aggregate-r1.json": "b5a65394f3a4c8e9811260a70193b1df9c1803b827968cf55b9fb0cac7b073dc"
+      },
+      "intent_utc": "2026-10-23T09:16:02.176826+00:00",
+      "recorded_utc": "2026-10-23T09:16:49.258616+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-96000-8-aggregate-r2",
+      "job": {
+        "backend": "citus",
+        "orders": 96000,
+        "clients": 8,
+        "workload": "aggregate",
+        "repeat": 2
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-96000-8-aggregate-r2/0001/runs/citus-96000-8-aggregate-r2.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-96000-8-aggregate-r2/0001/runs/citus-96000-8-aggregate-r2.json": "bc90f4962eee60d5f36cdd3561eab84e8254fdce9fca3f8e13e68b8126779dbd",
+        "attempts/measured/citus-96000-8-aggregate-r2/0001/runs/citus-96000-8-aggregate-r2.csv": "f6f0fd751ff1a8d6a22be8d9c190b3c18a566524f8d824a68f905d4bb51a1879",
+        "attempts/measured/citus-96000-8-aggregate-r2/0001/warmups/citus-96000-8-aggregate-r2.json": "9417e79a2be1c53aee371ec40f1c7d9e7fa577ad92dced06752cb14545616218"
+      },
+      "intent_utc": "2026-10-23T09:16:54.347480+00:00",
+      "recorded_utc": "2026-10-23T09:17:41.659303+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-96000-8-aggregate-r2",
+      "job": {
+        "backend": "postgres",
+        "orders": 96000,
+        "clients": 8,
+        "workload": "aggregate",
+        "repeat": 2
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-96000-8-aggregate-r2/0001/runs/postgres-96000-8-aggregate-r2.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-96000-8-aggregate-r2/0001/runs/postgres-96000-8-aggregate-r2.json": "5a6a5fabf1bc26e29a90e9aed2934f19ddf58f60f55301124e29690dd9767b76",
+        "attempts/measured/postgres-96000-8-aggregate-r2/0001/runs/postgres-96000-8-aggregate-r2.csv": "86ab22dcb9499d8e369fb9d6f3a1e01030067952b23b6067ef03485331e6a11e",
+        "attempts/measured/postgres-96000-8-aggregate-r2/0001/warmups/postgres-96000-8-aggregate-r2.json": "5c6c958883e3bc3e2f043389938e05f9ff05a493283185f4f68b5531585a0ad9"
+      },
+      "intent_utc": "2026-10-23T09:17:51.544332+00:00",
+      "recorded_utc": "2026-10-23T09:18:19.863559+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-96000-8-aggregate-r3",
+      "job": {
+        "backend": "postgres",
+        "orders": 96000,
+        "clients": 8,
+        "workload": "aggregate",
+        "repeat": 3
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-96000-8-aggregate-r3/0001/runs/postgres-96000-8-aggregate-r3.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-96000-8-aggregate-r3/0001/runs/postgres-96000-8-aggregate-r3.json": "c36d61c99ea6380ade415b45006ab0784f4f72001ecfea004fcd1bb36555bd5f",
+        "attempts/measured/postgres-96000-8-aggregate-r3/0001/runs/postgres-96000-8-aggregate-r3.csv": "c130f9a57680b45c803ef7a61bbb67f58beb43132389a296f48659a2fbcca68f",
+        "attempts/measured/postgres-96000-8-aggregate-r3/0001/warmups/postgres-96000-8-aggregate-r3.json": "f68b8a29360666c601f1285ea34b9fe8d434c41a26f8cade4b424c88d78dcbd3"
+      },
+      "intent_utc": "2026-10-23T09:18:23.947120+00:00",
+      "recorded_utc": "2026-10-23T09:18:51.798388+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-96000-8-aggregate-r3",
+      "job": {
+        "backend": "citus",
+        "orders": 96000,
+        "clients": 8,
+        "workload": "aggregate",
+        "repeat": 3
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-96000-8-aggregate-r3/0001/runs/citus-96000-8-aggregate-r3.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-96000-8-aggregate-r3/0001/runs/citus-96000-8-aggregate-r3.json": "fde968ae15a7d4ee2d211c659967fce220e5dcabf3eca61fe13164e7860a6426",
+        "attempts/measured/citus-96000-8-aggregate-r3/0001/runs/citus-96000-8-aggregate-r3.csv": "4c666926b4ec9c82fc1302242a6285d4ce18f02db1f48546ca0213d8a4563f13",
+        "attempts/measured/citus-96000-8-aggregate-r3/0001/warmups/citus-96000-8-aggregate-r3.json": "e65f540c0d78e546e1ee037bbf16badc45c23e0b863560f1bb142b31c0e7349e"
+      },
+      "intent_utc": "2026-10-23T09:19:02.639648+00:00",
+      "recorded_utc": "2026-10-23T09:19:49.778235+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-96000-8-aggregate-r4",
+      "job": {
+        "backend": "citus",
+        "orders": 96000,
+        "clients": 8,
+        "workload": "aggregate",
+        "repeat": 4
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-96000-8-aggregate-r4/0001/runs/citus-96000-8-aggregate-r4.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-96000-8-aggregate-r4/0001/runs/citus-96000-8-aggregate-r4.json": "e568fbf85f93bd092885015f5f1e0e49851682ff05557be3a58c5d3c75cabfc2",
+        "attempts/measured/citus-96000-8-aggregate-r4/0001/runs/citus-96000-8-aggregate-r4.csv": "bc9d153155d49dbac6e2ef8e7ade771a0e34a22f62c705eb1b17cf5f4c19c9a2",
+        "attempts/measured/citus-96000-8-aggregate-r4/0001/warmups/citus-96000-8-aggregate-r4.json": "01b45e56c78ef6562c72cd46b9df9450ca092fd8b4a88954b2f91eec965fe543"
+      },
+      "intent_utc": "2026-10-23T09:19:54.868969+00:00",
+      "recorded_utc": "2026-10-23T09:20:42.757641+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-96000-8-aggregate-r4",
+      "job": {
+        "backend": "postgres",
+        "orders": 96000,
+        "clients": 8,
+        "workload": "aggregate",
+        "repeat": 4
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-96000-8-aggregate-r4/0001/runs/postgres-96000-8-aggregate-r4.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-96000-8-aggregate-r4/0001/runs/postgres-96000-8-aggregate-r4.json": "b923bb6f432adf325e9298aabac9a1c3ead098e8778da3a2f892824f1dec973b",
+        "attempts/measured/postgres-96000-8-aggregate-r4/0001/runs/postgres-96000-8-aggregate-r4.csv": "706aae34dca344f3e02ee847889712ef6110463fcff4648c810f46416fa5a518",
+        "attempts/measured/postgres-96000-8-aggregate-r4/0001/warmups/postgres-96000-8-aggregate-r4.json": "a5bf5209326797ea3ef89806ffa9386bc1a790679d2ba768dfc078b1fce201b4"
+      },
+      "intent_utc": "2026-10-23T09:20:52.709119+00:00",
+      "recorded_utc": "2026-10-23T09:21:20.677466+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "postgres-96000-8-aggregate-r5",
+      "job": {
+        "backend": "postgres",
+        "orders": 96000,
+        "clients": 8,
+        "workload": "aggregate",
+        "repeat": 5
+      },
+      "attempt": 1,
+      "path": "attempts/measured/postgres-96000-8-aggregate-r5/0001/runs/postgres-96000-8-aggregate-r5.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/postgres-96000-8-aggregate-r5/0001/runs/postgres-96000-8-aggregate-r5.json": "088d70559d23ae75a28b2ac228ab2fdfadc8ebcf3a6ee3bd1fac4b046e3e3a77",
+        "attempts/measured/postgres-96000-8-aggregate-r5/0001/runs/postgres-96000-8-aggregate-r5.csv": "a78a53116eb02d667cccecd44ad3d137f9735a9394499ee6a39ccd98044d47e7",
+        "attempts/measured/postgres-96000-8-aggregate-r5/0001/warmups/postgres-96000-8-aggregate-r5.json": "1ad5ee8ce5a50eda2c050c2c53775e69baa84547897d992e55ad0b1336258f7e"
+      },
+      "intent_utc": "2026-10-23T09:21:24.814079+00:00",
+      "recorded_utc": "2026-10-23T09:21:53.025116+00:00"
+    },
+    {
+      "kind": "measured",
+      "slot": "citus-96000-8-aggregate-r5",
+      "job": {
+        "backend": "citus",
+        "orders": 96000,
+        "clients": 8,
+        "workload": "aggregate",
+        "repeat": 5
+      },
+      "attempt": 1,
+      "path": "attempts/measured/citus-96000-8-aggregate-r5/0001/runs/citus-96000-8-aggregate-r5.json",
+      "state": "accepted",
+      "reason": "first admissible attempt; no performance-based selection",
+      "files": {
+        "attempts/measured/citus-96000-8-aggregate-r5/0001/runs/citus-96000-8-aggregate-r5.json": "279bf5a5347ef24072741f8c08b8f6e90b7dc57fa02a9fdab974a5ee3e2f3720",
+        "attempts/measured/citus-96000-8-aggregate-r5/0001/runs/citus-96000-8-aggregate-r5.csv": "be2c6b49a670420299139602ad73f59afaa77324c2d2d2f4aaf42559fd2ceaf7",
+        "attempts/measured/citus-96000-8-aggregate-r5/0001/warmups/citus-96000-8-aggregate-r5.json": "b33aba535db15ca92f77a9deb32e973db47b807a7528b5f075177af25258d413"
+      },
+      "intent_utc": "2026-10-23T09:22:03.906331+00:00",
+      "recorded_utc": "2026-10-23T09:22:51.909847+00:00"
+    }
+  ],
+  "executions": [
+    {
+      "utc": "2026-10-22T23:22:14.071102+00:00",
+      "pid": 45471,
+      "policy": "first-valid-environment-only/v1",
+      "source_sha256": {
+        "resume.py": "0afee1bdc30c0599f2809a55c4b9a7e9239c57bbf09909c55eebfba138a82b30",
+        "resume_evidence.py": "ce950724f325bde077d9ce6568779557d7f0da8cee8a0a0155121b88b1608af2",
+        "generator_evidence.py": "438e5b1566ee989b890e4b914614fa1d96febbe0fa922a935813614c602117f2"
+      },
+      "max_environment_retries_per_slot": 10
+    }
+  ],
+  "completion": {
+    "complete": true,
+    "series": 120,
+    "finished_utc": "2026-10-23T09:22:51.925353+00:00",
+    "continuation_policy": "first-valid-environment-only/v1",
+    "rejected_attempts": 9
+  }
+}

@@ -1,0 +1,68 @@
+PASS functional stage completed
+PASS isolated coordinator
+PASS accepted intent c9a83c3d-2a62-4ac2-a88e-430a27dbfe5a
+PASS durable fingerprint and outcome c9a83c3d-2a62-4ac2-a88e-430a27dbfe5a
+PASS accepted snapshot equals final order c9a83c3d-2a62-4ac2-a88e-430a27dbfe5a
+PASS queue timestamps preserve their meanings c9a83c3d-2a62-4ac2-a88e-430a27dbfe5a
+PASS accepted intent 71b8738b-bc4e-4358-a969-28b4d8232e53
+PASS durable fingerprint and outcome 71b8738b-bc4e-4358-a969-28b4d8232e53
+PASS accepted snapshot equals final order 71b8738b-bc4e-4358-a969-28b4d8232e53
+PASS queue timestamps preserve their meanings 71b8738b-bc4e-4358-a969-28b4d8232e53
+PASS accepted intent 736fae90-e99e-46db-97f7-3a5a50c1c947
+PASS durable fingerprint and outcome 736fae90-e99e-46db-97f7-3a5a50c1c947
+PASS accepted snapshot equals final order 736fae90-e99e-46db-97f7-3a5a50c1c947
+PASS queue timestamps preserve their meanings 736fae90-e99e-46db-97f7-3a5a50c1c947
+PASS accepted intent 9a19b05f-bee7-43c5-829d-127386426ec9
+PASS durable fingerprint and outcome 9a19b05f-bee7-43c5-829d-127386426ec9
+PASS accepted snapshot equals final order 9a19b05f-bee7-43c5-829d-127386426ec9
+PASS queue timestamps preserve their meanings 9a19b05f-bee7-43c5-829d-127386426ec9
+PASS accepted intent a83125f6-a594-40fd-9e32-b9f48f4692ef
+PASS durable fingerprint and outcome a83125f6-a594-40fd-9e32-b9f48f4692ef
+PASS accepted snapshot equals final order a83125f6-a594-40fd-9e32-b9f48f4692ef
+PASS queue timestamps preserve their meanings a83125f6-a594-40fd-9e32-b9f48f4692ef
+PASS accepted intent dcb12094-4296-40ac-b808-955999e73a74
+PASS durable fingerprint and outcome dcb12094-4296-40ac-b808-955999e73a74
+PASS accepted snapshot equals final order dcb12094-4296-40ac-b808-955999e73a74
+PASS queue timestamps preserve their meanings dcb12094-4296-40ac-b808-955999e73a74
+PASS accepted intent d9f163de-d155-4e3e-ad28-fdbff26c72a5
+PASS durable fingerprint and outcome d9f163de-d155-4e3e-ad28-fdbff26c72a5
+PASS accepted snapshot equals final order d9f163de-d155-4e3e-ad28-fdbff26c72a5
+PASS queue timestamps preserve their meanings d9f163de-d155-4e3e-ad28-fdbff26c72a5
+PASS accepted intent af899f29-8ce7-4fed-80bf-d284e05e4b73
+PASS durable fingerprint and outcome af899f29-8ce7-4fed-80bf-d284e05e4b73
+PASS negative final outcome cannot create order af899f29-8ce7-4fed-80bf-d284e05e4b73
+PASS accepted intent 48f09b1c-b5ed-478a-8506-5a5eb6935884
+PASS durable fingerprint and outcome 48f09b1c-b5ed-478a-8506-5a5eb6935884
+PASS negative final outcome cannot create order 48f09b1c-b5ed-478a-8506-5a5eb6935884
+PASS accepted intent 29ce9853-e37d-4b84-ab61-3acb2ee28e43
+PASS durable fingerprint and outcome 29ce9853-e37d-4b84-ab61-3acb2ee28e43
+PASS negative final outcome cannot create order 29ce9853-e37d-4b84-ab61-3acb2ee28e43
+PASS accepted intent 0c1790dc-555b-4818-b3e4-4d0690d7e240
+PASS durable fingerprint and outcome 0c1790dc-555b-4818-b3e4-4d0690d7e240
+PASS negative final outcome cannot create order 0c1790dc-555b-4818-b3e4-4d0690d7e240
+PASS accepted intent 999821cc-ea01-4dbe-a36e-0a2efd2d898a
+PASS durable fingerprint and outcome 999821cc-ea01-4dbe-a36e-0a2efd2d898a
+PASS negative final outcome cannot create order 999821cc-ea01-4dbe-a36e-0a2efd2d898a
+PASS accepted intent 9d047273-afbc-473b-a519-b901841abd02
+PASS durable fingerprint and outcome 9d047273-afbc-473b-a519-b901841abd02
+PASS accepted snapshot equals final order 9d047273-afbc-473b-a519-b901841abd02
+PASS queue timestamps preserve their meanings 9d047273-afbc-473b-a519-b901841abd02
+PASS all new confirmed orders derive from accepted receipts
+PASS durable queue and node history matches exact source rows/events
+PASS worker control exact event a01234e5-7e12-456f-a55a-0cd100ef55d2
+PASS worker control exact event bd9d1c3e-c81c-4d7b-b886-651e0b701f45
+PASS all run HTTP records including failures exactly reach independent history
+PASS unretried probe links source path/time to persisted contract /api/stores/2/products
+PASS unretried probe links source path/time to persisted contract /api/health
+PASS unretried probe links source path/time to persisted contract /api/analytics
+PASS unretried probe links source path/time to persisted contract /api/stores/1/products
+PASS HTTP exposes correlation ID /api/health
+PASS HTTP exposes correlation ID /api/stores/1/orders/c9a83c3d-2a62-4ac2-a88e-430a27dbfe5a
+FAIL response IDs correlate with exact persisted HTTP records
+Traceback (most recent call last):
+  File "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-shop/audit_integrated.py", line 111, in <module>
+    check('response IDs correlate with exact persisted HTTP records',len(correlated)==len(report['correlations']) and all(r['run_id']=='integration-audit' and r['status']==200 and r['route']==('/api/health' if next(x['path'] for x in report['correlations'] if x['id']==str(r['observation_id']))=='/api/health' else '/api/stores/{store_id}/orders/{order_id}') for r in correlated),[{'id':str(r['observation_id']),'route':r['route']} for r in correlated])
+  File "<HOME>/Documents/obsidian-vault.codex-citus-integrated/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-shop/audit_integrated.py", line 32, in check
+    if not valid:raise AssertionError(name)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: response IDs correlate with exact persisted HTTP records
