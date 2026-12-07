@@ -1,0 +1,86 @@
+[
+  {
+    "panel": "Результат независимых проб · 1 / 0",
+    "http_status": 200,
+    "errors": [],
+    "frames": 1
+  },
+  {
+    "panel": "Возраст последнего цикла · сейчас",
+    "http_status": 200,
+    "errors": [],
+    "frames": 1
+  },
+  {
+    "panel": "Интенсивность · запросов/с",
+    "http_status": 200,
+    "errors": [],
+    "frames": 1
+  },
+  {
+    "panel": "Задержка HTTP · p50 и p95",
+    "http_status": 200,
+    "errors": [],
+    "frames": 1
+  },
+  {
+    "panel": "Задержка HTTP · p50 и p95",
+    "http_status": 200,
+    "errors": [],
+    "frames": 1
+  },
+  {
+    "panel": "Исходы и размер выборки за интервал",
+    "http_status": 200,
+    "errors": [],
+    "frames": 1
+  },
+  {
+    "panel": "Последние запросы покупателей · до 200 строк",
+    "http_status": 200,
+    "errors": [],
+    "frames": 1
+  },
+  {
+    "panel": "CPU контейнеров",
+    "http_status": 200,
+    "errors": [],
+    "frames": 1
+  },
+  {
+    "panel": "Память контейнеров",
+    "http_status": 200,
+    "errors": [],
+    "frames": 1
+  },
+  {
+    "panel": "Размещения distributed-таблиц",
+    "http_status": 200,
+    "errors": [],
+    "frames": 1
+  },
+  {
+    "panel": "Копии reference-таблиц",
+    "http_status": 200,
+    "errors": [],
+    "frames": 1
+  },
+  {
+    "panel": "Задержка обработки /api/health",
+    "http_status": 200,
+    "errors": [],
+    "frames": 1
+  },
+  {
+    "panel": "Последняя проба в выбранном интервале",
+    "http_status": 200,
+    "errors": [],
+    "frames": 1
+  },
+  {
+    "panel": "Журнал событий · до 300 строк",
+    "http_status": 200,
+    "errors": [],
+    "frames": 1
+  }
+]

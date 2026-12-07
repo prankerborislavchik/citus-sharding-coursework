@@ -1,0 +1,20 @@
+{
+  "source": "DummyJSON — Muhammad Ovi (Owais)",
+  "commit": "3d78fed5f35b7f1087db1c162edc412f2a736722",
+  "source_url": "https://raw.githubusercontent.com/Ovi/DummyJSON/3d78fed5f35b7f1087db1c162edc412f2a736722/database/products.json",
+  "license_url": "https://raw.githubusercontent.com/Ovi/DummyJSON/3d78fed5f35b7f1087db1c162edc412f2a736722/LICENSE",
+  "fetched_at_utc": "2026-10-20T19:24:08.240530+00:00",
+  "source_sha256": "0df192fe06a36627acb6ffd8cf7d4558557c6bc09c0bd8ee978eb9c1bd2e49a0",
+  "catalog_sha256": "69d81887975f88e0c9d11598f358a1cccc805ac63450283a94ad201fdac16b1c",
+  "products": 194,
+  "categories": 24,
+  "fields": [
+    "id",
+    "title",
+    "description",
+    "category",
+    "price"
+  ],
+  "transformation": "Select five text/numeric fields; format prices as two-decimal strings. No images, reviews or user data.",
+  "currency": "USD is the chosen demo currency; the source does not explicitly establish a currency."
+}

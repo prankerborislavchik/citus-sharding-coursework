@@ -1,0 +1,11 @@
+apiVersion: 1
+providers:
+  - name: citus-observation
+    orgId: 1
+    folder: Курсовая БД
+    type: file
+    disableDeletion: true
+    allowUiUpdates: false
+    updateIntervalSeconds: 30
+    options:
+      path: /var/lib/grafana/dashboards

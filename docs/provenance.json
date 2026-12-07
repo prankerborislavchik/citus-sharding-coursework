@@ -4,7 +4,8 @@
     "full-defense-20261203/bootstrap-source.zip": "3984d0e8d33f8e8d6b8bbecc331db799a1070ee00a4590b3f19291a88c4eba5b",
     "full-defense-20261203/integrated-source.zip": "f4e1c7f99188ebc43093ac1c4b728f77d2d09f793c3961c5a8557568c52bd1f4",
     "integrated-20261023/evidence.zip": "17463d87490eef6f6cebefc20fab98adaa811ab74856b58b24ff264989aa473b",
-    "benchmark-20261023/raw-and-code.zip": "7cd764fa4602a8245cb32a26fdc771fcee983a1013f5488d4bc280a65e07b507"
+    "benchmark-20261023/raw-and-code.zip": "7cd764fa4602a8245cb32a26fdc771fcee983a1013f5488d4bc280a65e07b507",
+    "Наблюдение Citus — комплект.zip": "7d8f7cb15ec0d3c68b6a16713df6aaf78d7f2bb6080e87869f85cb4d4b3e64ac"
   },
   "files": [
     {
@@ -5098,6 +5099,13 @@
       "transforms": []
     },
     {
+      "path": "evidence/integrated/integration/observation-interval.zip",
+      "source": "integrated-20261023/evidence.zip!integration/observation-interval.zip",
+      "source_sha256": "e4f9d38a78a10d18bc0c3a77faa154676c0707e707b1915ab2d0b1013e2b10f9",
+      "sha256": "e4f9d38a78a10d18bc0c3a77faa154676c0707e707b1915ab2d0b1013e2b10f9",
+      "transforms": []
+    },
+    {
       "path": "evidence/integrated/integration/observer-tests.txt",
       "source": "integrated-20261023/evidence.zip!integration/observer-tests.txt",
       "source_sha256": "d63d68f66cc7b6be98c76881d4dfcbe592daf7bfc90a0ac3d7708c98c37a5e9d",
@@ -5181,6 +5189,159 @@
       "transforms": []
     },
     {
+      "path": "evidence/observation-20261022/VERIFICATION.md",
+      "source": "Наблюдение Citus — комплект.zip!evidence/VERIFICATION.md",
+      "source_sha256": "64ae777d358ba292dc2a821e7aa262d238dd1ddcac7dc6d0566b5ded6f7b0f27",
+      "sha256": "64ae777d358ba292dc2a821e7aa262d238dd1ddcac7dc6d0566b5ded6f7b0f27",
+      "transforms": []
+    },
+    {
+      "path": "evidence/observation-20261022/acceptance-interval.zip",
+      "source": "Наблюдение Citus — комплект.zip!evidence/acceptance-interval.zip",
+      "source_sha256": "a909ee64d91b436ffee59e065e7f2127e67fb289b92bc73cb33edcb1acf4db92",
+      "sha256": "a909ee64d91b436ffee59e065e7f2127e67fb289b92bc73cb33edcb1acf4db92",
+      "transforms": []
+    },
+    {
+      "path": "evidence/observation-20261022/acceptance-script.py.txt",
+      "source": "Наблюдение Citus — комплект.zip!evidence/acceptance-script.py",
+      "source_sha256": "5b4231f9f0e303dc95f7f99fe300c97c57fcc36858d075259b6d662fc48f0702",
+      "sha256": "5b4231f9f0e303dc95f7f99fe300c97c57fcc36858d075259b6d662fc48f0702",
+      "transforms": [
+        "store historical container-control script as text"
+      ]
+    },
+    {
+      "path": "evidence/observation-20261022/acceptance.json",
+      "source": "Наблюдение Citus — комплект.zip!evidence/acceptance.json",
+      "source_sha256": "f0c56cb04ce512cc7a5ea273a047dade8f8a97e7558d98af37a6ccecf8adf445",
+      "sha256": "f0c56cb04ce512cc7a5ea273a047dade8f8a97e7558d98af37a6ccecf8adf445",
+      "transforms": []
+    },
+    {
+      "path": "evidence/observation-20261022/check-compose.yaml",
+      "source": "Наблюдение Citus — комплект.zip!evidence/check-compose.yaml",
+      "source_sha256": "95b00af55bde3d85814850e3f294f3e2fadd92108ffb2aa39f932e2e5d28c7b5",
+      "sha256": "95b00af55bde3d85814850e3f294f3e2fadd92108ffb2aa39f932e2e5d28c7b5",
+      "transforms": []
+    },
+    {
+      "path": "evidence/observation-20261022/compose-current.yaml",
+      "source": "Наблюдение Citus — комплект.zip!evidence/compose-current.yaml",
+      "source_sha256": "b801fc279b229287a98e610efe98fb7656bb4b5dbd7b3c19c51d8e17b1ebd4de",
+      "sha256": "b801fc279b229287a98e610efe98fb7656bb4b5dbd7b3c19c51d8e17b1ebd4de",
+      "transforms": []
+    },
+    {
+      "path": "evidence/observation-20261022/control-final.jsonl",
+      "source": "Наблюдение Citus — комплект.zip!evidence/control-final.jsonl",
+      "source_sha256": "6de6c7f2b54f30fb6bb56eca9117507dbdefbb39553b3aa82ffa45fa3270ca5b",
+      "sha256": "6de6c7f2b54f30fb6bb56eca9117507dbdefbb39553b3aa82ffa45fa3270ca5b",
+      "transforms": []
+    },
+    {
+      "path": "evidence/observation-20261022/dashboard-current.json",
+      "source": "Наблюдение Citus — комплект.zip!evidence/dashboard-current.json",
+      "source_sha256": "16c398e5ae332ec3de8b90b52ccc64d69a64ea4bcc28a26474a9f80ce61bad0c",
+      "sha256": "16c398e5ae332ec3de8b90b52ccc64d69a64ea4bcc28a26474a9f80ce61bad0c",
+      "transforms": []
+    },
+    {
+      "path": "evidence/observation-20261022/events.jsonl",
+      "source": "Наблюдение Citus — комплект.zip!evidence/events.jsonl",
+      "source_sha256": "e8f4c88879e32886bd0e14cabf5737f8ddde391960c14f74e2c808106ff00a21",
+      "sha256": "e8f4c88879e32886bd0e14cabf5737f8ddde391960c14f74e2c808106ff00a21",
+      "transforms": []
+    },
+    {
+      "path": "evidence/observation-20261022/grafana-availability.jpg",
+      "source": "Наблюдение Citus — комплект.zip!evidence/grafana-availability.jpg",
+      "source_sha256": "b94ef0a9af987077c4142a02c37d00fb57c7ad04a37fd864a88548e170eb135d",
+      "sha256": "b94ef0a9af987077c4142a02c37d00fb57c7ad04a37fd864a88548e170eb135d",
+      "transforms": []
+    },
+    {
+      "path": "evidence/observation-20261022/grafana-events.jpg",
+      "source": "Наблюдение Citus — комплект.zip!evidence/grafana-events.jpg",
+      "source_sha256": "9f5e9e9aadee2ec0dce32e045c44fd78922fa7a92440b0a7336bdf56a7bf7fa7",
+      "sha256": "9f5e9e9aadee2ec0dce32e045c44fd78922fa7a92440b0a7336bdf56a7bf7fa7",
+      "transforms": []
+    },
+    {
+      "path": "evidence/observation-20261022/grafana-query-check.json",
+      "source": "Наблюдение Citus — комплект.zip!evidence/grafana-query-check.json",
+      "source_sha256": "82a66c88121d0fe0ffa43f6cb5948543faad8d977f0d92b252acdba60996d782",
+      "sha256": "82a66c88121d0fe0ffa43f6cb5948543faad8d977f0d92b252acdba60996d782",
+      "transforms": []
+    },
+    {
+      "path": "evidence/observation-20261022/grafana-resources.jpg",
+      "source": "Наблюдение Citus — комплект.zip!evidence/grafana-resources.jpg",
+      "source_sha256": "40abd473e54608eb9341331836822ab6bb75bcf881340f880026489003bc4c6a",
+      "sha256": "40abd473e54608eb9341331836822ab6bb75bcf881340f880026489003bc4c6a",
+      "transforms": []
+    },
+    {
+      "path": "evidence/observation-20261022/grafana-workload.jpg",
+      "source": "Наблюдение Citus — комплект.zip!evidence/grafana-workload.jpg",
+      "source_sha256": "2e7ca56328af707196c6de4e65bc903b4134dbf93c27ba3838fc98db1faa9629",
+      "sha256": "2e7ca56328af707196c6de4e65bc903b4134dbf93c27ba3838fc98db1faa9629",
+      "transforms": []
+    },
+    {
+      "path": "evidence/observation-20261022/manifest.json",
+      "source": "Наблюдение Citus — комплект.zip!evidence/manifest.json",
+      "source_sha256": "300599e0c69b0d87f09e57d943dc12f1f83c149c9ce335aeca9c8974cfb9bebb",
+      "sha256": "300599e0c69b0d87f09e57d943dc12f1f83c149c9ce335aeca9c8974cfb9bebb",
+      "transforms": []
+    },
+    {
+      "path": "evidence/observation-20261022/metric-definitions.md",
+      "source": "Наблюдение Citus — комплект.zip!evidence/metric-definitions.md",
+      "source_sha256": "be9e7b02d675ffc5b5d7384a829d4cf3e5f6bc303ba1f732034f8bff8af2dee0",
+      "sha256": "be9e7b02d675ffc5b5d7384a829d4cf3e5f6bc303ba1f732034f8bff8af2dee0",
+      "transforms": []
+    },
+    {
+      "path": "evidence/observation-20261022/observation-ui.jpg",
+      "source": "Наблюдение Citus — комплект.zip!evidence/observation-ui.jpg",
+      "source_sha256": "019846442b8e86d714a08e0d4e0b4fd23b25879633bd15d2830b8d481ee79680",
+      "sha256": "019846442b8e86d714a08e0d4e0b4fd23b25879633bd15d2830b8d481ee79680",
+      "transforms": []
+    },
+    {
+      "path": "evidence/observation-20261022/requests.jsonl",
+      "source": "Наблюдение Citus — комплект.zip!evidence/requests.jsonl",
+      "source_sha256": "cd68a7159fa93f5d769230e99168d7e3a3a1ca05cd0d1640fff237d43ce39fe6",
+      "sha256": "cd68a7159fa93f5d769230e99168d7e3a3a1ca05cd0d1640fff237d43ce39fe6",
+      "transforms": []
+    },
+    {
+      "path": "evidence/observation-20261022/samples.jsonl",
+      "source": "Наблюдение Citus — комплект.zip!evidence/samples.jsonl",
+      "source_sha256": "5e85bb818555d04e692068cdb579f625edebfa7662ec84a089cc2fb98b6fbf5f",
+      "sha256": "5e85bb818555d04e692068cdb579f625edebfa7662ec84a089cc2fb98b6fbf5f",
+      "transforms": []
+    },
+    {
+      "path": "evidence/observation-20261022/tests-observation.txt",
+      "source": "Наблюдение Citus — комплект.zip!evidence/tests-observation.txt",
+      "source_sha256": "3bb8c9c1e0b95d11ceaca501d1ee8ac3994c61544addfc0b26c4f78fc1adce2b",
+      "sha256": "74b54fc500d553605e4aaa08fc61f79813a99f2f012b12bfcf7a1a66b90a0ed3",
+      "transforms": [
+        "remove local paths and usernames"
+      ]
+    },
+    {
+      "path": "evidence/observation-20261022/tests-shop.txt",
+      "source": "Наблюдение Citus — комплект.zip!evidence/tests-shop.txt",
+      "source_sha256": "ba8e866ba3f5420c914f964c31bf735b19df7aea2cbd7757a0824f1bf75421df",
+      "sha256": "9fd0284b1394b5062d47f9ca5f52ccff01806a597d2a9880a7009bb692db7c8e",
+      "transforms": [
+        "remove local paths and usernames"
+      ]
+    },
+    {
       "path": "evidence/summary/analysis.md",
       "source": "benchmark-20261023/analysis.md",
       "source_sha256": "a1b4274fd3886277e0bce467236d9e7c039e8fd27f1f49815ecd25e981f3d871",
@@ -5251,13 +5412,72 @@
       "transforms": []
     },
     {
+      "path": "materials/requirements/Дополнительные материалы.pdf",
+      "source": "../sources/2026-10-19/Дополнительные материалы.pdf",
+      "source_sha256": "80f07691416443fd673d10d69f20e9742d8776df817913c59e5c98c1512ec5d7",
+      "sha256": "80f07691416443fd673d10d69f20e9742d8776df817913c59e5c98c1512ec5d7",
+      "transforms": []
+    },
+    {
+      "path": "materials/requirements/Задание — тема 26.md",
+      "source": "../sources/2026-10-19/Обновление тем КР с ТЗ.docx",
+      "source_sha256": "cd6067669f5e56c57ca790c9744e1de50665d3e4e196d31a91e89331b9d2c204",
+      "sha256": "d87fcc91109bcc5cf9a1666b0e416729a062c2a7cefe9f58d10271affd398c73",
+      "transforms": [
+        "extract the selected topic to Markdown"
+      ]
+    },
+    {
+      "path": "materials/requirements/Инструкция по курсовому проектированию.pdf",
+      "source": "../sources/2026-10-19/Инструкция по курсовому проектированию.pdf",
+      "source_sha256": "bec12df7df4237e3d679781509cece667968aee0e913077c5bc3ce6665656077",
+      "sha256": "bec12df7df4237e3d679781509cece667968aee0e913077c5bc3ce6665656077",
+      "transforms": []
+    },
+    {
+      "path": "materials/requirements/Методические указания по курсовой.pdf",
+      "source": "../sources/2026-10-19/Методические указания по курсовой.pdf",
+      "source_sha256": "242460b7b29b76052526864769e6dae7475ff6927e50676858432bae89919f05",
+      "sha256": "242460b7b29b76052526864769e6dae7475ff6927e50676858432bae89919f05",
+      "transforms": []
+    },
+    {
+      "path": "materials/requirements/Обновление тем КР с ТЗ.docx",
+      "source": "../sources/2026-10-19/Обновление тем КР с ТЗ.docx",
+      "source_sha256": "cd6067669f5e56c57ca790c9744e1de50665d3e4e196d31a91e89331b9d2c204",
+      "sha256": "cd6067669f5e56c57ca790c9744e1de50665d3e4e196d31a91e89331b9d2c204",
+      "transforms": []
+    },
+    {
+      "path": "materials/requirements/Оформление письменных работ.pdf",
+      "source": "../sources/2026-10-19/Оформление письменных работ.pdf",
+      "source_sha256": "778641113310fe1fbb69de4c2624c616bbc44bf8d3cc3eca9f3dcac4bec64b10",
+      "sha256": "778641113310fe1fbb69de4c2624c616bbc44bf8d3cc3eca9f3dcac4bec64b10",
+      "transforms": []
+    },
+    {
+      "path": "materials/requirements/Титульный лист и бланк задания.docx",
+      "source": "../sources/2026-10-19/Титульный лист и бланк задания.docx",
+      "source_sha256": "2a023a9b08e3e17253543f4425997e92fed4e9c67ec856efbccb22b4d855adcd",
+      "sha256": "2a023a9b08e3e17253543f4425997e92fed4e9c67ec856efbccb22b4d855adcd",
+      "transforms": []
+    },
+    {
+      "path": "materials/requirements/Шаблон презентации преподавателя.pptx",
+      "source": "../sources/2026-10-19/Шаблон презентации преподавателя.pptx",
+      "source_sha256": "75e986fcadaa3fdadea630c530be6ea6affd4dce04cca19981208bb2d1e0a8d0",
+      "sha256": "75e986fcadaa3fdadea630c530be6ea6affd4dce04cca19981208bb2d1e0a8d0",
+      "transforms": []
+    },
+    {
       "path": "source/benchmark/README.archive.md",
       "source": "benchmark-20261023/raw-and-code.zip!result/citus-benchmark/README.md",
       "source_sha256": "836766a91dfe1c22f53b75529041909f437121b683c4762f88d64e02ee17085e",
-      "sha256": "6a5726aa5bbbd66105064be64fb7a695860694b78fac144126ba9a1002074ef9",
+      "sha256": "c5fbf8f7d9117b7bcf69249479d4b65b074440e360e20c2301e11a8723936b64",
       "transforms": [
         "label incomplete historical benchmark instructions",
-        "rebind or mark unavailable historical links"
+        "rebind or mark unavailable historical links",
+        "update historical notice and local reference links"
       ]
     },
     {
@@ -5279,6 +5499,13 @@
       "source": "benchmark-20261023/raw-and-code.zip!result/citus-benchmark/database.py",
       "source_sha256": "df0c938d9aac6b45e4a0e92c0775d62c5c61330e88a21018028631df12778ade",
       "sha256": "df0c938d9aac6b45e4a0e92c0775d62c5c61330e88a21018028631df12778ade",
+      "transforms": []
+    },
+    {
+      "path": "source/benchmark/empty-init/.gitkeep",
+      "source": "benchmark-20261023/raw-and-code.zip!result/citus-benchmark/empty-init/.gitkeep",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "transforms": []
     },
     {
@@ -5356,6 +5583,71 @@
       "source": "benchmark-20261023/raw-and-code.zip!result/citus-benchmark/sql/worker-settings.sql",
       "source_sha256": "7fc44f013cadcedd2023fc085c7c1ffa20131a24bb33cd33ac52cd72dba3c765",
       "sha256": "7fc44f013cadcedd2023fc085c7c1ffa20131a24bb33cd33ac52cd72dba3c765",
+      "transforms": []
+    },
+    {
+      "path": "source/benchmark/tests/test_cli.py",
+      "source": "benchmark-20261023/raw-and-code.zip!result/citus-benchmark/tests/test_cli.py",
+      "source_sha256": "47e4f2aebca219fc968ca690471c25638544fe730981770de3a8dec907c57909",
+      "sha256": "47e4f2aebca219fc968ca690471c25638544fe730981770de3a8dec907c57909",
+      "transforms": []
+    },
+    {
+      "path": "source/benchmark/tests/test_database.py",
+      "source": "benchmark-20261023/raw-and-code.zip!result/citus-benchmark/tests/test_database.py",
+      "source_sha256": "6c2527b83174f2a24e71677734f30aeb4694dcd1a4a4665637e04842e5729c0c",
+      "sha256": "6c2527b83174f2a24e71677734f30aeb4694dcd1a4a4665637e04842e5729c0c",
+      "transforms": []
+    },
+    {
+      "path": "source/benchmark/tests/test_environment.py",
+      "source": "benchmark-20261023/raw-and-code.zip!result/citus-benchmark/tests/test_environment.py",
+      "source_sha256": "523e04c8645c98e288f543ebbb309608e5862d8710ab34a6801a6ba40644d62b",
+      "sha256": "523e04c8645c98e288f543ebbb309608e5862d8710ab34a6801a6ba40644d62b",
+      "transforms": []
+    },
+    {
+      "path": "source/benchmark/tests/test_generator_evidence.py",
+      "source": "benchmark-20261023/raw-and-code.zip!result/citus-benchmark/tests/test_generator_evidence.py",
+      "source_sha256": "cbeab8f1630e3e2b60ed74dbeea33eef9bd74cc6a184f50097267ba02586d15c",
+      "sha256": "cbeab8f1630e3e2b60ed74dbeea33eef9bd74cc6a184f50097267ba02586d15c",
+      "transforms": []
+    },
+    {
+      "path": "source/benchmark/tests/test_process_clients.py",
+      "source": "benchmark-20261023/raw-and-code.zip!result/citus-benchmark/tests/test_process_clients.py",
+      "source_sha256": "983713b3dfcf5d0a020d57c39a3839ff698e7e52a65a443382c263163ac677d4",
+      "sha256": "983713b3dfcf5d0a020d57c39a3839ff698e7e52a65a443382c263163ac677d4",
+      "transforms": []
+    },
+    {
+      "path": "source/benchmark/tests/test_report.py",
+      "source": "benchmark-20261023/raw-and-code.zip!tests/test_report.py",
+      "source_sha256": "dfc318ea0053edc0ae1784f752b86672738a91cdee579acb5f01f80db8929a24",
+      "sha256": "d57572ad6d37033658084de6f4e56924516ea2218942ad0d8bfe7a021fc937ce",
+      "transforms": [
+        "adapt test path to standalone repository layout"
+      ]
+    },
+    {
+      "path": "source/benchmark/tests/test_resume.py",
+      "source": "benchmark-20261023/raw-and-code.zip!result/citus-benchmark/tests/test_resume.py",
+      "source_sha256": "61400c50c79146d641b4f71e58cf323a8ce0b0e6a8d3466f3d4ea6f6caa8c37d",
+      "sha256": "61400c50c79146d641b4f71e58cf323a8ce0b0e6a8d3466f3d4ea6f6caa8c37d",
+      "transforms": []
+    },
+    {
+      "path": "source/benchmark/tests/test_resume_report.py",
+      "source": "benchmark-20261023/raw-and-code.zip!result/citus-benchmark/tests/test_resume_report.py",
+      "source_sha256": "666e73c6c9717c81c71481eb944b8281a4172d2bc2a1b7cbed1ac9ee08d7dde7",
+      "sha256": "666e73c6c9717c81c71481eb944b8281a4172d2bc2a1b7cbed1ac9ee08d7dde7",
+      "transforms": []
+    },
+    {
+      "path": "source/benchmark/tests/test_switching.py",
+      "source": "benchmark-20261023/raw-and-code.zip!result/citus-benchmark/tests/test_switching.py",
+      "source_sha256": "c20f340356eea10719f0663c019ea19bf528e58b171c0054c0c16b720d917853",
+      "sha256": "c20f340356eea10719f0663c019ea19bf528e58b171c0054c0c16b720d917853",
       "transforms": []
     },
     {
@@ -5568,6 +5860,69 @@
       "source": "full-defense-20261203/bootstrap-source.zip!citus-shop/tests/test_integration.py",
       "source_sha256": "918688c5cff27e29a9214596843f50b2c7800ed28cbe6b0ca8a9396724d0a0d6",
       "sha256": "918688c5cff27e29a9214596843f50b2c7800ed28cbe6b0ca8a9396724d0a0d6",
+      "transforms": []
+    },
+    {
+      "path": "source/citus-shop/data/LICENSE-DummyJSON.txt",
+      "source": "full-defense-20261203/bootstrap-source.zip!citus-shop/data/LICENSE-DummyJSON.txt",
+      "source_sha256": "a154b5c7abadcb881866862014e8e4f27996640bdb32a9c0c37e3eec5d1ada6b",
+      "sha256": "a154b5c7abadcb881866862014e8e4f27996640bdb32a9c0c37e3eec5d1ada6b",
+      "transforms": []
+    },
+    {
+      "path": "source/citus-shop/data/README.md",
+      "source": "full-defense-20261203/bootstrap-source.zip!citus-shop/data/README.md",
+      "source_sha256": "d10e704bec7fec7d05b19068dd811a82ca832cc4e075d00df421348cca6b5599",
+      "sha256": "d10e704bec7fec7d05b19068dd811a82ca832cc4e075d00df421348cca6b5599",
+      "transforms": []
+    },
+    {
+      "path": "source/citus-shop/data/catalog.json",
+      "source": "benchmark-20261023/raw-and-code.zip!result/citus-shop/data/catalog.json",
+      "source_sha256": "69d81887975f88e0c9d11598f358a1cccc805ac63450283a94ad201fdac16b1c",
+      "sha256": "69d81887975f88e0c9d11598f358a1cccc805ac63450283a94ad201fdac16b1c",
+      "transforms": []
+    },
+    {
+      "path": "source/citus-shop/data/provenance.json",
+      "source": "full-defense-20261203/bootstrap-source.zip!citus-shop/data/provenance.json",
+      "source_sha256": "8e40d0ac5f2b7df68ab17a097c287592d48199099151a309d4eef57b4b84757c",
+      "sha256": "8e40d0ac5f2b7df68ab17a097c287592d48199099151a309d4eef57b4b84757c",
+      "transforms": []
+    },
+    {
+      "path": "source/citus-shop/shop/__init__.py",
+      "source": "benchmark-20261023/raw-and-code.zip!result/citus-shop/shop/__init__.py",
+      "source_sha256": "d88c29208b6023c6495f84f245b74d7782d4c72847c25aa3db309cd3327578ba",
+      "sha256": "d88c29208b6023c6495f84f245b74d7782d4c72847c25aa3db309cd3327578ba",
+      "transforms": []
+    },
+    {
+      "path": "source/citus-shop/shop/db.py",
+      "source": "benchmark-20261023/raw-and-code.zip!result/citus-shop/shop/db.py",
+      "source_sha256": "bfc9a1a18b2c260e81755151250c6b2ea10cccf689abc8bad2eda9cb658af765",
+      "sha256": "bfc9a1a18b2c260e81755151250c6b2ea10cccf689abc8bad2eda9cb658af765",
+      "transforms": []
+    },
+    {
+      "path": "source/citus-shop/shop/migration.py",
+      "source": "benchmark-20261023/raw-and-code.zip!result/citus-shop/shop/migration.py",
+      "source_sha256": "49ca2bd519c6bddb8d70e335f2811d595c78c8bb933af222b2f43a32e0d5f80f",
+      "sha256": "49ca2bd519c6bddb8d70e335f2811d595c78c8bb933af222b2f43a32e0d5f80f",
+      "transforms": []
+    },
+    {
+      "path": "source/citus-shop/sql/foreign_keys.sql",
+      "source": "benchmark-20261023/raw-and-code.zip!result/citus-shop/sql/foreign_keys.sql",
+      "source_sha256": "43eb30e82e3cc60c5d9dd13c665ab5803477416296464d14cab24fb2e0244f16",
+      "sha256": "43eb30e82e3cc60c5d9dd13c665ab5803477416296464d14cab24fb2e0244f16",
+      "transforms": []
+    },
+    {
+      "path": "source/citus-shop/sql/schema.sql",
+      "source": "benchmark-20261023/raw-and-code.zip!result/citus-shop/sql/schema.sql",
+      "source_sha256": "851f0f4bec7a8e870ba1b4fcef8eec342221d944def1ff62ca1ffcbc2743c60f",
+      "sha256": "851f0f4bec7a8e870ba1b4fcef8eec342221d944def1ff62ca1ffcbc2743c60f",
       "transforms": []
     },
     {
@@ -6210,11 +6565,463 @@
       "source_sha256": "25713bf64d6df47edc3e31c4c1db66242607944504a1c9506e9b7ad15ca1e34f",
       "sha256": "25713bf64d6df47edc3e31c4c1db66242607944504a1c9506e9b7ad15ca1e34f",
       "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/MANIFEST.json",
+      "source": "Наблюдение Citus — комплект.zip!MANIFEST.json",
+      "source_sha256": "aecba75dad64396517d9491ce2585bdd59c35ac5279af2849965bfcfc652fbd8",
+      "sha256": "aecba75dad64396517d9491ce2585bdd59c35ac5279af2849965bfcfc652fbd8",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-observability/.gitignore",
+      "source": "Наблюдение Citus — комплект.zip!citus-observability/.gitignore",
+      "source_sha256": "66e50b54c9c881a00a1eb5c58afcd7b358aa313ca48e64b2bd3fa973246aa3fa",
+      "sha256": "66e50b54c9c881a00a1eb5c58afcd7b358aa313ca48e64b2bd3fa973246aa3fa",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-observability/README.md",
+      "source": "Наблюдение Citus — комплект.zip!citus-observability/README.md",
+      "source_sha256": "3bfa31bd7ed4dae1a782b35e1321d769c761b44887ad1379839312bd9744f778",
+      "sha256": "3bfa31bd7ed4dae1a782b35e1321d769c761b44887ad1379839312bd9744f778",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-observability/VERIFICATION.md",
+      "source": "Наблюдение Citus — комплект.zip!citus-observability/VERIFICATION.md",
+      "source_sha256": "64ae777d358ba292dc2a821e7aa262d238dd1ddcac7dc6d0566b5ded6f7b0f27",
+      "sha256": "64ae777d358ba292dc2a821e7aa262d238dd1ddcac7dc6d0566b5ded6f7b0f27",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-observability/compose.yaml",
+      "source": "Наблюдение Citus — комплект.zip!citus-observability/compose.yaml",
+      "source_sha256": "b801fc279b229287a98e610efe98fb7656bb4b5dbd7b3c19c51d8e17b1ebd4de",
+      "sha256": "b801fc279b229287a98e610efe98fb7656bb4b5dbd7b3c19c51d8e17b1ebd4de",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-observability/grafana/dashboards/citus-observation.json",
+      "source": "Наблюдение Citus — комплект.zip!citus-observability/grafana/dashboards/citus-observation.json",
+      "source_sha256": "16c398e5ae332ec3de8b90b52ccc64d69a64ea4bcc28a26474a9f80ce61bad0c",
+      "sha256": "16c398e5ae332ec3de8b90b52ccc64d69a64ea4bcc28a26474a9f80ce61bad0c",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-observability/grafana/provisioning/dashboards/observation.yaml",
+      "source": "Наблюдение Citus — комплект.zip!citus-observability/grafana/provisioning/dashboards/observation.yaml",
+      "source_sha256": "35b87cb7a87611dd3d1e74c93fa57ef75e71cc7e262e159b4d392dc30dc5cfe4",
+      "sha256": "35b87cb7a87611dd3d1e74c93fa57ef75e71cc7e262e159b4d392dc30dc5cfe4",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-observability/grafana/provisioning/datasources/observation.yaml",
+      "source": "Наблюдение Citus — комплект.zip!citus-observability/grafana/provisioning/datasources/observation.yaml",
+      "source_sha256": "3513f0f3b4f171be38a86a33aeaaa8da1e23ea8618b48a6685e7299f8ad5555c",
+      "sha256": "3513f0f3b4f171be38a86a33aeaaa8da1e23ea8618b48a6685e7299f8ad5555c",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-observability/manage.py",
+      "source": "Наблюдение Citus — комплект.zip!citus-observability/manage.py",
+      "source_sha256": "cdb47defb0ee46e6c08b1aa0915e733a4de948ae2d65f550adfac9da268d4a3c",
+      "sha256": "cdb47defb0ee46e6c08b1aa0915e733a4de948ae2d65f550adfac9da268d4a3c",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-observability/metric-definitions.md",
+      "source": "Наблюдение Citus — комплект.zip!citus-observability/metric-definitions.md",
+      "source_sha256": "be9e7b02d675ffc5b5d7384a829d4cf3e5f6bc303ba1f732034f8bff8af2dee0",
+      "sha256": "be9e7b02d675ffc5b5d7384a829d4cf3e5f6bc303ba1f732034f8bff8af2dee0",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-observability/mypy.ini",
+      "source": "Наблюдение Citus — комплект.zip!citus-observability/mypy.ini",
+      "source_sha256": "98319391602bc9bffd72639a6224578464115d4e1f7559dbb8619fdea31ffd93",
+      "sha256": "98319391602bc9bffd72639a6224578464115d4e1f7559dbb8619fdea31ffd93",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-observability/observer/__init__.py",
+      "source": "Наблюдение Citus — комплект.zip!citus-observability/observer/__init__.py",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-observability/observer/api.py",
+      "source": "Наблюдение Citus — комплект.zip!citus-observability/observer/api.py",
+      "source_sha256": "4bf005f6a7c909a9c66eff4c8c181ce034709f40b3c24cb783cd9c9da3c3da3c",
+      "sha256": "4bf005f6a7c909a9c66eff4c8c181ce034709f40b3c24cb783cd9c9da3c3da3c",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-observability/observer/collector.py",
+      "source": "Наблюдение Citus — комплект.zip!citus-observability/observer/collector.py",
+      "source_sha256": "96cd792f5c5fb27f2130451b1c5e7e638b6cea0654c4ef717620d6b5bc551d50",
+      "sha256": "96cd792f5c5fb27f2130451b1c5e7e638b6cea0654c4ef717620d6b5bc551d50",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-observability/observer/config.py",
+      "source": "Наблюдение Citus — комплект.zip!citus-observability/observer/config.py",
+      "source_sha256": "bc5f4e38faec0e0e289da5a3eaf6567e9b052d20d3c19394cfe18e62af1f6a24",
+      "sha256": "bc5f4e38faec0e0e289da5a3eaf6567e9b052d20d3c19394cfe18e62af1f6a24",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-observability/observer/ingest.py",
+      "source": "Наблюдение Citus — комплект.zip!citus-observability/observer/ingest.py",
+      "source_sha256": "b68a69050b7a215567207d5202a7d42f703d8607217a16dfa6a1569c174bbb70",
+      "sha256": "b68a69050b7a215567207d5202a7d42f703d8607217a16dfa6a1569c174bbb70",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-observability/observer/schema.sql",
+      "source": "Наблюдение Citus — комплект.zip!citus-observability/observer/schema.sql",
+      "source_sha256": "c2d5aeb2e3232c9016554d7da50f5228f287e95203dec13ac0499291f1d44065",
+      "sha256": "c2d5aeb2e3232c9016554d7da50f5228f287e95203dec13ac0499291f1d44065",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-observability/observer/store.py",
+      "source": "Наблюдение Citus — комплект.zip!citus-observability/observer/store.py",
+      "source_sha256": "a2187d94cc899cc13f1770f33681a2b771690bd259497850f5eb2bd1bcf47f07",
+      "sha256": "a2187d94cc899cc13f1770f33681a2b771690bd259497850f5eb2bd1bcf47f07",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-observability/requirements-dev.txt",
+      "source": "Наблюдение Citus — комплект.zip!citus-observability/requirements-dev.txt",
+      "source_sha256": "af9d27928527943ce76fd90fc17728150d4d209acf1d7275c6c29798601d9d27",
+      "sha256": "af9d27928527943ce76fd90fc17728150d4d209acf1d7275c6c29798601d9d27",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-observability/requirements.txt",
+      "source": "Наблюдение Citus — комплект.zip!citus-observability/requirements.txt",
+      "source_sha256": "904b2153f333c1d278844a5bf425b71a81e652348b56441c514b77906f5f8bce",
+      "sha256": "904b2153f333c1d278844a5bf425b71a81e652348b56441c514b77906f5f8bce",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-observability/static/app.js",
+      "source": "Наблюдение Citus — комплект.zip!citus-observability/static/app.js",
+      "source_sha256": "5dcd5a683b71ab7f9aa169a1e9461fcd350a83a189bdd19dce0c476d57cbeb4b",
+      "sha256": "5dcd5a683b71ab7f9aa169a1e9461fcd350a83a189bdd19dce0c476d57cbeb4b",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-observability/static/index.html",
+      "source": "Наблюдение Citus — комплект.zip!citus-observability/static/index.html",
+      "source_sha256": "5b6fb33c57e4acba2cec040e7fdb0aa20842bb9db810c587145611a62b64f163",
+      "sha256": "5b6fb33c57e4acba2cec040e7fdb0aa20842bb9db810c587145611a62b64f163",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-observability/static/styles.css",
+      "source": "Наблюдение Citus — комплект.zip!citus-observability/static/styles.css",
+      "source_sha256": "73d900fb9de092cd2e7d868b8c437f3256456c49ba39b8d62019b9e54d88f90e",
+      "sha256": "73d900fb9de092cd2e7d868b8c437f3256456c49ba39b8d62019b9e54d88f90e",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-observability/tests/__init__.py",
+      "source": "Наблюдение Citus — комплект.zip!citus-observability/tests/__init__.py",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-observability/tests/test_api.py",
+      "source": "Наблюдение Citus — комплект.zip!citus-observability/tests/test_api.py",
+      "source_sha256": "9d5b70c41c8fbf6a93455a8346588fcc32e2d0829aa1eba3ec4c901836b1ea80",
+      "sha256": "9d5b70c41c8fbf6a93455a8346588fcc32e2d0829aa1eba3ec4c901836b1ea80",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-observability/tests/test_collector.py",
+      "source": "Наблюдение Citus — комплект.zip!citus-observability/tests/test_collector.py",
+      "source_sha256": "4f53dd0c51b817adab248cef75d09692cfccf197d5ca44f848e4b73344ad1b1d",
+      "sha256": "4f53dd0c51b817adab248cef75d09692cfccf197d5ca44f848e4b73344ad1b1d",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-observability/tests/test_ingest_isolation.py",
+      "source": "Наблюдение Citus — комплект.zip!citus-observability/tests/test_ingest_isolation.py",
+      "source_sha256": "7f532d58599c66f3ea58a33593562c7eaa344af314723570d6378e53aadaf185",
+      "sha256": "7f532d58599c66f3ea58a33593562c7eaa344af314723570d6378e53aadaf185",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-observability/tests/test_manager.py",
+      "source": "Наблюдение Citus — комплект.zip!citus-observability/tests/test_manager.py",
+      "source_sha256": "b2e651cd9b6850a64eca87007cc64f3ecfa23694e6db53c3b0ceea4685ce6872",
+      "sha256": "b2e651cd9b6850a64eca87007cc64f3ecfa23694e6db53c3b0ceea4685ce6872",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-observability/workload.py",
+      "source": "Наблюдение Citus — комплект.zip!citus-observability/workload.py",
+      "source_sha256": "740d32e443c885634e6cfd9db6c53977ec172e1b765e591ea4a4232bb10ac460",
+      "sha256": "740d32e443c885634e6cfd9db6c53977ec172e1b765e591ea4a4232bb10ac460",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-pilot/.gitignore",
+      "source": "Наблюдение Citus — комплект.zip!citus-pilot/.gitignore",
+      "source_sha256": "1829a5b88181bab5d00af815e40b2fd97e09725ce7a4458f9ffe077dd93f39ac",
+      "sha256": "1829a5b88181bab5d00af815e40b2fd97e09725ce7a4458f9ffe077dd93f39ac",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-pilot/README.md",
+      "source": "Наблюдение Citus — комплект.zip!citus-pilot/README.md",
+      "source_sha256": "a42ef2f65cb069fb513e747107090360a535baaeb95f10fc48bd75496891ba74",
+      "sha256": "516380fbdbd1a93a08b293d0ac1fdb362ee95a391cb1fa280b5822c38b435f1c",
+      "transforms": [
+        "update historical notice and local reference links"
+      ]
+    },
+    {
+      "path": "source/observation-20261022/citus-pilot/compose.yaml",
+      "source": "Наблюдение Citus — комплект.zip!citus-pilot/compose.yaml",
+      "source_sha256": "4926e19edf55e7ec2c6931234c2db418cd131f28aced09a86fca2b0ade526f0a",
+      "sha256": "4926e19edf55e7ec2c6931234c2db418cd131f28aced09a86fca2b0ade526f0a",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-pilot/pilot.py",
+      "source": "Наблюдение Citus — комплект.zip!citus-pilot/pilot.py",
+      "source_sha256": "422723355524e5022587f3ed74eec54014e47189f8ef009df1fcf86b25e7695a",
+      "sha256": "422723355524e5022587f3ed74eec54014e47189f8ef009df1fcf86b25e7695a",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-pilot/sql/bootstrap.sql",
+      "source": "Наблюдение Citus — комплект.zip!citus-pilot/sql/bootstrap.sql",
+      "source_sha256": "a5cb7c7b68aca3a5f728415bdf53e49a296c0cf697262007d6c0e5f4a8ada510",
+      "sha256": "a5cb7c7b68aca3a5f728415bdf53e49a296c0cf697262007d6c0e5f4a8ada510",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-pilot/sql/check.sql",
+      "source": "Наблюдение Citus — комплект.zip!citus-pilot/sql/check.sql",
+      "source_sha256": "0aa3798a81b2cdaec7b04a24030fec203306222aff4e4b1494b3c8676651adc7",
+      "sha256": "0aa3798a81b2cdaec7b04a24030fec203306222aff4e4b1494b3c8676651adc7",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-shop/.gitignore",
+      "source": "Наблюдение Citus — комплект.zip!citus-shop/.gitignore",
+      "source_sha256": "7784bfcb0fa883ba1c7b6d2becc6c47e4152e7c2df7b14f5fa8b62cde70ba643",
+      "sha256": "7784bfcb0fa883ba1c7b6d2becc6c47e4152e7c2df7b14f5fa8b62cde70ba643",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-shop/README.md",
+      "source": "Наблюдение Citus — комплект.zip!citus-shop/README.md",
+      "source_sha256": "9e8a7cbecf7ef07eb412847399f8b155dd92ff3a739872ec560c587da01fac21",
+      "sha256": "32d8eab07a6a1577261cb6de900ea66dac4e9c95219561bad35f65ed2e9e2d38",
+      "transforms": [
+        "remove local paths and usernames",
+        "update historical notice and local reference links"
+      ]
+    },
+    {
+      "path": "source/observation-20261022/citus-shop/data/LICENSE-DummyJSON.txt",
+      "source": "Наблюдение Citus — комплект.zip!citus-shop/data/LICENSE-DummyJSON.txt",
+      "source_sha256": "a154b5c7abadcb881866862014e8e4f27996640bdb32a9c0c37e3eec5d1ada6b",
+      "sha256": "a154b5c7abadcb881866862014e8e4f27996640bdb32a9c0c37e3eec5d1ada6b",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-shop/data/README.md",
+      "source": "Наблюдение Citus — комплект.zip!citus-shop/data/README.md",
+      "source_sha256": "d10e704bec7fec7d05b19068dd811a82ca832cc4e075d00df421348cca6b5599",
+      "sha256": "d10e704bec7fec7d05b19068dd811a82ca832cc4e075d00df421348cca6b5599",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-shop/data/catalog.json",
+      "source": "Наблюдение Citus — комплект.zip!citus-shop/data/catalog.json",
+      "source_sha256": "69d81887975f88e0c9d11598f358a1cccc805ac63450283a94ad201fdac16b1c",
+      "sha256": "69d81887975f88e0c9d11598f358a1cccc805ac63450283a94ad201fdac16b1c",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-shop/data/provenance.json",
+      "source": "Наблюдение Citus — комплект.zip!citus-shop/data/provenance.json",
+      "source_sha256": "8e40d0ac5f2b7df68ab17a097c287592d48199099151a309d4eef57b4b84757c",
+      "sha256": "8e40d0ac5f2b7df68ab17a097c287592d48199099151a309d4eef57b4b84757c",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-shop/manage.py",
+      "source": "Наблюдение Citus — комплект.zip!citus-shop/manage.py",
+      "source_sha256": "7ef44606cda2825e2050965bebff04784a453e1b6a7f4de5eb5c69b87a1c938e",
+      "sha256": "7ef44606cda2825e2050965bebff04784a453e1b6a7f4de5eb5c69b87a1c938e",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-shop/requirements.txt",
+      "source": "Наблюдение Citus — комплект.zip!citus-shop/requirements.txt",
+      "source_sha256": "8faf776d7194c13132a2967ac3d83542191ae766c4a35cae13aa9c19d11dd175",
+      "sha256": "8faf776d7194c13132a2967ac3d83542191ae766c4a35cae13aa9c19d11dd175",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-shop/shop/OBSERVATION.md",
+      "source": "Наблюдение Citus — комплект.zip!citus-shop/shop/OBSERVATION.md",
+      "source_sha256": "adb90b89648e2d848002f7beecc0fba0920bb34152610027bba14574baaf45ca",
+      "sha256": "adb90b89648e2d848002f7beecc0fba0920bb34152610027bba14574baaf45ca",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-shop/shop/__init__.py",
+      "source": "Наблюдение Citus — комплект.zip!citus-shop/shop/__init__.py",
+      "source_sha256": "d88c29208b6023c6495f84f245b74d7782d4c72847c25aa3db309cd3327578ba",
+      "sha256": "d88c29208b6023c6495f84f245b74d7782d4c72847c25aa3db309cd3327578ba",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-shop/shop/api.py",
+      "source": "Наблюдение Citus — комплект.zip!citus-shop/shop/api.py",
+      "source_sha256": "f55f32606b8bf9ed4a862600d124d060c1a76db2bd08a48b9b98e74cfee1823e",
+      "sha256": "f55f32606b8bf9ed4a862600d124d060c1a76db2bd08a48b9b98e74cfee1823e",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-shop/shop/db.py",
+      "source": "Наблюдение Citus — комплект.zip!citus-shop/shop/db.py",
+      "source_sha256": "d80cc17a4c48f2956fa31d8bf9e8925fbee2d8e7dd24a9008a4a736f014398bb",
+      "sha256": "d80cc17a4c48f2956fa31d8bf9e8925fbee2d8e7dd24a9008a4a736f014398bb",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-shop/shop/migration.py",
+      "source": "Наблюдение Citus — комплект.zip!citus-shop/shop/migration.py",
+      "source_sha256": "49ca2bd519c6bddb8d70e335f2811d595c78c8bb933af222b2f43a32e0d5f80f",
+      "sha256": "49ca2bd519c6bddb8d70e335f2811d595c78c8bb933af222b2f43a32e0d5f80f",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-shop/shop/observation.py",
+      "source": "Наблюдение Citus — комплект.zip!citus-shop/shop/observation.py",
+      "source_sha256": "2c08b4cc1592d82737fc21d69147d7ff87e2688c69558bc245cbc79c767e97cd",
+      "sha256": "2c08b4cc1592d82737fc21d69147d7ff87e2688c69558bc245cbc79c767e97cd",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-shop/shop/service.py",
+      "source": "Наблюдение Citus — комплект.zip!citus-shop/shop/service.py",
+      "source_sha256": "f97207c514142eb517d443435c9b67fc34f874831b446576ab4b16b7a2edfe75",
+      "sha256": "f97207c514142eb517d443435c9b67fc34f874831b446576ab4b16b7a2edfe75",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-shop/shop/verification.py",
+      "source": "Наблюдение Citus — комплект.zip!citus-shop/shop/verification.py",
+      "source_sha256": "f5ceb81516056a2ffdc64964063117194e44dbd28e477ed00bfc23aeffc7f5eb",
+      "sha256": "f5ceb81516056a2ffdc64964063117194e44dbd28e477ed00bfc23aeffc7f5eb",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-shop/sql/foreign_keys.sql",
+      "source": "Наблюдение Citus — комплект.zip!citus-shop/sql/foreign_keys.sql",
+      "source_sha256": "43eb30e82e3cc60c5d9dd13c665ab5803477416296464d14cab24fb2e0244f16",
+      "sha256": "43eb30e82e3cc60c5d9dd13c665ab5803477416296464d14cab24fb2e0244f16",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-shop/sql/schema.sql",
+      "source": "Наблюдение Citus — комплект.zip!citus-shop/sql/schema.sql",
+      "source_sha256": "851f0f4bec7a8e870ba1b4fcef8eec342221d944def1ff62ca1ffcbc2743c60f",
+      "sha256": "851f0f4bec7a8e870ba1b4fcef8eec342221d944def1ff62ca1ffcbc2743c60f",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-shop/sql/showcase.sql",
+      "source": "Наблюдение Citus — комплект.zip!citus-shop/sql/showcase.sql",
+      "source_sha256": "4312816523ecc96cae7f5d50161d02daed906917bbbfde69bcc4681bd6ab7ca6",
+      "sha256": "4312816523ecc96cae7f5d50161d02daed906917bbbfde69bcc4681bd6ab7ca6",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-shop/static/app.js",
+      "source": "Наблюдение Citus — комплект.zip!citus-shop/static/app.js",
+      "source_sha256": "6169d945d7e209cfa431c157495310353e9cb5fbec86db62d8fd5eaaeeba7453",
+      "sha256": "6169d945d7e209cfa431c157495310353e9cb5fbec86db62d8fd5eaaeeba7453",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-shop/static/index.html",
+      "source": "Наблюдение Citus — комплект.zip!citus-shop/static/index.html",
+      "source_sha256": "d378ed06948e5f89d7228c723a1104ea5113688f90bded86ac4254a99d2dcab6",
+      "sha256": "d378ed06948e5f89d7228c723a1104ea5113688f90bded86ac4254a99d2dcab6",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-shop/static/style.css",
+      "source": "Наблюдение Citus — комплект.zip!citus-shop/static/style.css",
+      "source_sha256": "f6ba7a9725bb369b2c73b7c34309f43c5c0c0df7b28c2d4ec4c62ad1188d3bd2",
+      "sha256": "f6ba7a9725bb369b2c73b7c34309f43c5c0c0df7b28c2d4ec4c62ad1188d3bd2",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-shop/tests/__init__.py",
+      "source": "Наблюдение Citus — комплект.zip!citus-shop/tests/__init__.py",
+      "source_sha256": "fe1f7d4473d67a621e5c3fdd22ea4aedf39b30d32a2ce9c3e2cc9a7da4fa27bd",
+      "sha256": "fe1f7d4473d67a621e5c3fdd22ea4aedf39b30d32a2ce9c3e2cc9a7da4fa27bd",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-shop/tests/test_integration.py",
+      "source": "Наблюдение Citus — комплект.zip!citus-shop/tests/test_integration.py",
+      "source_sha256": "918688c5cff27e29a9214596843f50b2c7800ed28cbe6b0ca8a9396724d0a0d6",
+      "sha256": "918688c5cff27e29a9214596843f50b2c7800ed28cbe6b0ca8a9396724d0a0d6",
+      "transforms": []
+    },
+    {
+      "path": "source/observation-20261022/citus-shop/tests/test_observation.py",
+      "source": "Наблюдение Citus — комплект.zip!citus-shop/tests/test_observation.py",
+      "source_sha256": "c702035e72b230f24c2b6720ce6b656cc0d60e4e5afcb09ed8df84bb0f2a6eae",
+      "sha256": "c702035e72b230f24c2b6720ce6b656cc0d60e4e5afcb09ed8df84bb0f2a6eae",
+      "transforms": []
+    },
+    {
+      "path": "Отчёт.docx",
+      "source": "full-report-20261207/Отчёт.docx",
+      "source_sha256": "f1c40c2bb2c889882c57c9b80d1dbcc65ce0d43d8dc7b32bd555aa59f5350a6d",
+      "sha256": "f1c40c2bb2c889882c57c9b80d1dbcc65ce0d43d8dc7b32bd555aa59f5350a6d",
+      "transforms": []
+    },
+    {
+      "path": "Отчёт.pdf",
+      "source": "full-report-20261207/Отчёт.pdf",
+      "source_sha256": "6983bd9a6666df60f6df6ba115b2f1b73812c7f90c62357dd7b342b560a65667",
+      "sha256": "6983bd9a6666df60f6df6ba115b2f1b73812c7f90c62357dd7b342b560a65667",
+      "transforms": []
+    },
+    {
+      "path": "Презентация.pdf",
+      "source": "full-defense-20261203/full-defense.pdf",
+      "source_sha256": "37c84eab90b6eb0abf59535d5cb6af608a9d867c4b1e4431626efcfef2a91490",
+      "sha256": "37c84eab90b6eb0abf59535d5cb6af608a9d867c4b1e4431626efcfef2a91490",
+      "transforms": []
+    },
+    {
+      "path": "Презентация.pptx",
+      "source": "full-defense-20261203/full-defense.pptx",
+      "source_sha256": "a8e867b25c917176f7d4d79ccbb78aabd9cc948bddc6034c7d6c7bd9f7948a28",
+      "sha256": "a8e867b25c917176f7d4d79ccbb78aabd9cc948bddc6034c7d6c7bd9f7948a28",
+      "transforms": []
     }
   ],
   "omissions": [
-    "The signed final individual report remains deferred to task 11 after task 09; an explicitly labelled draft is included.",
-    "integrated evidence nested observation export: requires separate privacy review",
+    "The current individual report is included; the signed title and assignment sheets remain to be added in task 11 after task 09.",
     "DBeaver screenshot: unrelated connection tabs",
     "benchmark investigation into other host services and matplotlib cache"
   ]

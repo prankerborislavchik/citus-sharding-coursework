@@ -1,0 +1,24 @@
+{
+  "format_version": 1,
+  "journal_import_before_snapshot": {
+    "read": 0,
+    "invalid": 0,
+    "pending_bytes": 0
+  },
+  "interval": {
+    "id": "b9c8fae0-33e4-4b8a-8f1b-398f36e9bf1d",
+    "name": "A5 · нагрузка, независимость, разрыв",
+    "start_at": "2026-10-22 20:55:44.235789+00:00",
+    "end_at": "2026-10-22 20:56:50.503170+00:00",
+    "created_at": "2026-10-22 20:56:50.510938+00:00"
+  },
+  "exported_at": "2026-10-22 20:56:50.543048+00:00",
+  "range": "[start_at, end_at)",
+  "request_time": "started_at",
+  "counts": {
+    "requests": 54,
+    "samples": 202,
+    "events": 31
+  },
+  "snapshot": "Immutable first export of observations already ingested. Late arrivals are not added to this archive."
+}

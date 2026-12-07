@@ -1,0 +1,7 @@
+{
+  "code_commit": "f19af9c596393c804fd0c0041dcd48d1437a52b5",
+  "base_commit": "70695effa81b2569768eaedfbb9ad51a339bf32b",
+  "entrypoint": "citus-observability/README.md",
+  "runtime_secrets_included": false,
+  "preserved_interval_sha256": "a909ee64d91b436ffee59e065e7f2127e67fb289b92bc73cb33edcb1acf4db92"
+}

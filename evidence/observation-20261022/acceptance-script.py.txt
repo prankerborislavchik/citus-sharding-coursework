@@ -1,0 +1,97 @@
+import sys, os, time, json, subprocess, hashlib
+from pathlib import Path
+from datetime import datetime, timezone
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+import manage
+manage.load_environment()
+from observer.config import Settings, ROOT, private_values
+from observer.store import Store
+import httpx, psycopg
+sys.path.insert(0,str(ROOT.parent/'citus-shop'))
+from shop.observation import ObservationJournal, emit_event
+store=Store(Settings.load()); journal=ObservationJournal(str(store.settings.spool_path))
+report={'started_at':datetime.now(timezone.utc).isoformat(),'cluster':'coursework-observation-check','coordinator_port':60432,'checks':{}}
+client=httpx.Client(timeout=20,trust_env=False)
+def event(kind,message,**metadata):
+    emit_event(journal,source='acceptance',event_type=kind,message=message,metadata=metadata)
+def phase(name,fn):
+    print(name,flush=True); event('command_started',name)
+    try: result=fn()
+    except BaseException:
+        event('command_failed',name);raise
+    event('command_succeeded',name)
+    (ROOT/'state/acceptance-progress.json').write_text(json.dumps(report,ensure_ascii=False,indent=2,default=str))
+    return result
+
+def last(target,metric):
+    with store.connect() as conn:
+        return conn.execute('SELECT value,status,observed_at,details FROM observation.samples WHERE target=%s AND metric=%s ORDER BY observed_at DESC LIMIT 1',(target,metric)).fetchone()
+def wait_probe(target,metric,value):
+    deadline=time.monotonic()+40
+    while time.monotonic()<deadline:
+        row=last(target,metric)
+        if row and row['value']==value and (datetime.now(timezone.utc)-row['observed_at']).total_seconds()<10:return row
+        time.sleep(1)
+    raise AssertionError((target,metric,value,last(target,metric)))
+def docker(*args):
+    subprocess.run(['docker',*args],check=True,capture_output=True)
+def historical_query():
+    r=client.get('http://127.0.0.1:3005/api/dashboards/uid/citus-observation');r.raise_for_status()
+    q={'refId':'A','datasource':{'type':'grafana-postgresql-datasource','uid':'observation-postgres'},'rawSql':'SELECT count(*) AS requests FROM observation.requests','format':'table'}
+    r=client.post('http://127.0.0.1:3005/api/ds/query',json={'queries':[q],'from':'now-1h','to':'now'});r.raise_for_status()
+    assert not r.json()['results']['A'].get('error')
+    return {'dashboard':200,'history_query':200,'history_requests':r.json()['results']['A']['frames'][0]['data']['values'][0][0]}
+
+wait_probe('shop','http_up',1)
+phase('Остановка проверочного web-приложения',lambda:manage.stop_process('shop'))
+report['checks']['web_down']=wait_probe('shop','http_up',0)
+report['checks']['history_during_web_down']=historical_query()
+assert client.get('http://127.0.0.1:8015/api/status').status_code==200
+phase('Возврат проверочного web-приложения',lambda:manage.start_process('shop',8005,'http://127.0.0.1:8005/api/health'))
+wait_probe('shop','http_up',1)
+phase('Остановка проверочного координатора',lambda:docker('stop','coursework-observation-check-coordinator-1'))
+report['checks']['coordinator_down']=wait_probe('coordinator','sql_up',0)
+report['checks']['worker_during_coordinator_down']=wait_probe('worker-1','sql_up',1)
+time.sleep(5)
+report['checks']['coordinator_cpu_down']=last('coordinator','cpu_percent')
+assert report['checks']['coordinator_cpu_down']['value'] is None
+report['checks']['history_during_coordinator_down']=historical_query()
+r=client.get('http://127.0.0.1:8005/api/stores');assert r.status_code==503
+report['checks']['failed_shop_request']={'status':r.status_code,'observation_id':r.headers.get('X-Observation-ID')}
+phase('Возврат проверочного координатора',lambda:docker('start','coursework-observation-check-coordinator-1'))
+wait_probe('coordinator','sql_up',1);wait_probe('shop','http_up',1)
+phase('Пауза службы наблюдения для проверки разрыва',lambda:manage.stop_process('serve'))
+gap_start=datetime.now(timezone.utc); time.sleep(18)
+report['checks']['grafana_during_collector_gap']=historical_query()
+phase('Возврат службы наблюдения',lambda:manage.start_process('serve',8015,'http://127.0.0.1:8015/api/status'))
+time.sleep(7)
+with store.connect() as conn:
+    report['checks']['collector_gap_seconds']=conn.execute("SELECT max(extract(epoch FROM observed_at-prev)) AS n FROM (SELECT observed_at,lag(observed_at) OVER(ORDER BY observed_at) prev FROM observation.samples WHERE metric='collector_up') s").fetchone()['n']
+assert report['checks']['collector_gap_seconds']>15
+controls=[json.loads(line) for line in (ROOT/'state/control-final.jsonl').read_text().splitlines()]
+run_id=controls[0]['run_id']
+with store.connect() as conn:
+    rows=conn.execute('SELECT observation_id,status,run_id,duration_ms FROM observation.requests WHERE run_id=%s',(run_id,)).fetchall()
+received={str(row['observation_id']):row for row in rows}
+assert len(rows)==len(controls)
+assert all(received[row['observation_id']]['status']==row['status'] for row in controls)
+report['checks']['control_correlation']={'run_id':run_id,'sent':len(controls),'recorded':len(rows),'matching_statuses':True,'codes':{str(code):sum(row['status']==code for row in controls) for code in sorted({row['status'] for row in controls})}}
+start=controls[0]['started_at']; end=datetime.now(timezone.utc).isoformat()
+r=client.post('http://127.0.0.1:8015/api/intervals',json={'name':'A5 · нагрузка, независимость, разрыв','start_at':start,'end_at':end});r.raise_for_status();interval=r.json()
+archive=client.get(f"http://127.0.0.1:8015/api/intervals/{interval['id']}/export");archive.raise_for_status()
+(ROOT/'state/acceptance-interval.zip').write_bytes(archive.content)
+report['interval']=interval;report['archive_sha256']=hashlib.sha256(archive.content).hexdigest()
+phase('Штатный перезапуск наблюдения с сохранением томов',lambda:subprocess.run([sys.executable,str(ROOT/'manage.py'),'stop'],check=True))
+phase('Запуск после штатного перезапуска',lambda:subprocess.run([sys.executable,str(ROOT/'manage.py'),'up'],check=True))
+restored=client.get(f"http://127.0.0.1:8015/api/intervals/{interval['id']}/export");restored.raise_for_status();assert restored.content==archive.content
+report['checks']['restart_archive_identical']=True
+values=private_values(ROOT/'.env')
+reader=psycopg.conninfo.make_conninfo(store.settings.dsn,user='grafana_reader',password=values['OBS_GRAFANA_PASSWORD'])
+with psycopg.connect(reader,autocommit=True) as conn:
+    conn.execute('SELECT count(*) FROM observation.samples').fetchone()
+    try:conn.execute("INSERT INTO observation.samples(observed_at,target,metric,unit,status,cycle_id) VALUES(now(),'x','x','x','x',gen_random_uuid())")
+    except psycopg.errors.InsufficientPrivilege: report['checks']['grafana_reader_cannot_write']=True
+    else:raise AssertionError('reader may write')
+report['finished_at']=datetime.now(timezone.utc).isoformat()
+(ROOT/'state/acceptance.json').write_text(json.dumps(report,ensure_ascii=False,indent=2,default=str))
+print(json.dumps(report,ensure_ascii=False,indent=2,default=str),flush=True)

@@ -1,0 +1,20 @@
+<HOME>/Documents/obsidian-vault.codex-citus-observability/university/courses/database-technologies/offerings/2026-autumn/assignments/coursework/result/citus-observability/.venv/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_empty_history_is_explicit (test_api.ObservationAPI.test_empty_history_is_explicit) ... ok
+test_first_export_imports_already_completed_requests (test_api.ObservationAPI.test_first_export_imports_already_completed_requests) ... ok
+test_journal_import_is_idempotent_and_waits_for_complete_lines (test_api.ObservationAPI.test_journal_import_is_idempotent_and_waits_for_complete_lines) ... ok
+test_manual_annotation_is_preserved_and_invalid_ranges_rejected (test_api.ObservationAPI.test_manual_annotation_is_preserved_and_invalid_ranges_rejected) ... ok
+test_saved_interval_survives_restart_and_exports_immutable_snapshot (test_api.ObservationAPI.test_saved_interval_survives_restart_and_exports_immutable_snapshot) ... ok
+test_cycle_persists_failed_probes_and_unknown_resources_without_erasing_history (test_collector.CollectorIntegrationTests.test_cycle_persists_failed_probes_and_unknown_resources_without_erasing_history) ... ok
+test_http_state_transition_is_recorded_as_observation_not_manual_action (test_collector.CollectorIntegrationTests.test_http_state_transition_is_recorded_as_observation_not_manual_action) ... ok
+test_stopped_container_fails_its_probe_without_zero_resource_samples (test_collector.CollectorIntegrationTests.test_stopped_container_fails_its_probe_without_zero_resource_samples) ... ok
+test_stopped_loop_does_not_collect_or_change_history (test_collector.CollectorIntegrationTests.test_stopped_loop_does_not_collect_or_change_history) ... ok
+test_unavailable_history_is_reported_without_exposing_credentials (test_collector.CollectorIntegrationTests.test_unavailable_history_is_reported_without_exposing_credentials) ... ok
+test_history_lock_cannot_block_the_api_journal_writer (test_ingest_isolation.JournalIsolationTests.test_history_lock_cannot_block_the_api_journal_writer) ... ok
+test_invalid_json_values_are_skipped_without_poisoning_following_records (test_ingest_isolation.JournalIsolationTests.test_invalid_json_values_are_skipped_without_poisoning_following_records) ... ok
+test_exited_unreaped_child_is_not_a_live_owned_process (test_manager.ProcessIdentityTests.test_exited_unreaped_child_is_not_a_live_owned_process) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 52.411s
+
+OK
