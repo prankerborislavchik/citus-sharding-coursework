@@ -41,7 +41,6 @@
 0cd7818cb72a24a5045e26c8cfa37b5d2510b5508292d72da103487ccab79314  evidence/integrated/integration/audit-execution.log
 0cfdf19cc09be07df689dc082a5c92c00e22e2fcfac003e42a6bfcdb248412e8  evidence/benchmark/attempts/measured/postgres-9600-8-insert-r1/0001/runs/postgres-9600-8-insert-r1.json
 0d4f2e97ee63ead33b6b1554879f609f8aa5b7955ca93c02b095e7fe154f8b5d  evidence/benchmark/attempts/measured/citus-9600-1-insert-r5/0001/quiet-window.jsonl
-0d79558de07b3120a9c75edc4e335c975b11325cdd80ac8745a70d284c8fe905  docs/report-draft/README.md
 0dc5fd62e1ccaf5701e98c97afe00a644a6ffa087ff1e49dc75a2191ae357359  evidence/benchmark/attempts/measured/citus-96000-8-recent-r1/0001/runs/citus-96000-8-recent-r1.json
 0f174c74a169641f5e9bf6871faea80040a3038e7941baa2bad6baa94abcbd58  evidence/integrated/integration/ui-order.json
 0f3e5859c08caaea6685aae13c4d85b4e38a78d011f0c8230a2ef7c4a99af0bf  evidence/benchmark/attempts/measured/citus-96000-1-insert-r1/0001/quiet-window.jsonl
@@ -59,6 +58,7 @@
 12f71de6227f44c78d75bb1b4655f132c37967bf151a5b0231c3347d97397b89  evidence/benchmark/attempts/measured/postgres-9600-8-recent-r5/0001/quiet-window.jsonl
 1308d1d9e1bef2d6d91c8c33f91397b3c4563a516f5a70188511cc1d4fb5de02  evidence/benchmark/attempts/measured/postgres-96000-8-insert-r4/0001/warmups/postgres-96000-8-insert-r4.json
 13751e6a106606261868082319638e4dbfabd29931303adc138b204eebdb6450  evidence/benchmark/attempts/measured/citus-9600-1-recent-r5/0001/runs/citus-9600-1-recent-r5.csv
+13a62d1443c055cf0b13004df3fa5662af4d28478bfdc38510025c387a812364  docs/report-draft/report.md
 144cd3005ee2e8a4417fa2672958a326964f6c675ac157d7ee7f7f7457c428b5  source/integrated/citus-shop/shop/migration.py
 14573be8dde57db99ff6abf81a7e8e142926465dbbb025c3c454533a107a71b2  evidence/benchmark/attempts/measured/citus-9600-1-recent-r4/0001/quiet-window.jsonl
 14a72ce743f5801790ac322a76d0d63efaef7da892c6172c9cccaed0b1623207  evidence/benchmark/attempts/measured/citus-9600-8-recent-r1/0001/runs/citus-9600-8-recent-r1.csv
@@ -203,7 +203,6 @@
 38aee49ee60472578434ddafba1bce2d8f06b0ca3df9d67f6396ea7967b82aee  docs/VERIFICATION.md
 38e8fb06a6301801d01810167ac5b90ac14cccf983af29236f32b491f49faeb0  evidence/benchmark/attempts/measured/postgres-96000-8-insert-r4/0001/quiet-window.jsonl
 393f896341bb5bcb6f68f000aa4dc08d0906365aacda7ee7e1aeb5c1fbaf8fd6  evidence/benchmark/attempts/measured/citus-96000-1-aggregate-r2/0001/runs/citus-96000-1-aggregate-r2.csv
-39afa9068f42ce2a8eaba1f4099b48754c66eed28020e312d864a1fa4dc2c56d  docs/provenance.json
 3aa33a0bdc8e1578cd44e0107f1abb28044427db8d8b54ed5c9dddc4d8184bb7  evidence/benchmark/attempts/measured/citus-9600-1-aggregate-r2/0001/runs/citus-9600-1-aggregate-r2.csv
 3aa83870211a8dcbb9b43e6cb4f6a84deaf1ad1d70b246f02273a8e798b62a1b  evidence/benchmark/attempts/measured/citus-96000-1-recent-r5/0001/warmups/citus-96000-1-recent-r5.json
 3aefac54c9d27067ad5ae5246ce2c066a3e71f659b4e898c543c070de0100c02  evidence/benchmark/attempts/measured/citus-96000-8-recent-r2/0001/runs/citus-96000-8-recent-r2.json
@@ -217,13 +216,11 @@
 3d55786fddc5f4281f16fcee25c0739bd3630ff05c37cd226e77424402f3f56a  evidence/benchmark/attempts/measured/postgres-96000-8-insert-r3/0001/runs/postgres-96000-8-insert-r3.csv
 3dc8926bd328d26e5cc1ffe07925e9b22820359cf1c8c923a569a3e181828b4e  evidence/chapter/failure-result.md
 3df752c65ac545941847a82f46b806a2b09f99cc3dd3bf0bd2ed5e3b3235b528  evidence/integrated/integration/queue-observation-tests.txt
-3e41c7af1a0a1635c1707db1496e1a19ecfdd3e5213528b04b3d085f69eb49af  README.md
 3e7460953dbe77841ee0c51ddcdae75456e44dddc53ad85835daf222987296b4  evidence/benchmark/attempts/measured/postgres-96000-1-aggregate-r4/0001/runs/postgres-96000-1-aggregate-r4.json
 3ed719164a750398311cdac93db0ddd8865ef915576c5a51ddce6b6cd5d06773  source/bootstrap/citus-shop/README.md
 3fa235222954fc1392f7c23ab447fed471347ce5ca4e887aa5a7331757e8eb2e  evidence/benchmark/attempts/measured/citus-9600-8-aggregate-r2/0001/runs/citus-9600-8-aggregate-r2.csv
 3fb5548794eb66d3f85feaf72e4df10e58f29ec67b1e72b90b2905d0859c2832  evidence/benchmark/attempts/measured/postgres-9600-8-aggregate-r1/0001/runs/postgres-9600-8-aggregate-r1.csv
 403b122c5f2821ef162d65e10f8ca0079644c841c0bd39aa95c17826d8349173  evidence/chapter/operations.json
-4046cb90794bb41c36da1756bbdea1c7ce6c26a109dddc0fb8421c071bc24a9e  docs/report-draft/report.md
 40888ab602d2dc28baded98aceedfc39ef500521ec33c323ef95eb38bf10ba94  evidence/benchmark/attempts/measured/postgres-9600-1-aggregate-r3/0001/runs/postgres-9600-1-aggregate-r3.json
 40abd473e54608eb9341331836822ab6bb75bcf881340f880026489003bc4c6a  evidence/observation-20261022/grafana-resources.jpg
 411cf9e3ef295605082f3232ff26b59ab5e1a98521a951a97e51afba99e5255d  evidence/benchmark/attempts/measured/citus-9600-8-insert-r5/0001/warmups/citus-9600-8-insert-r5.json
@@ -323,6 +320,7 @@
 558fbb89334f96ff8c0384a1bd76524e033b6c02625cf85dde0b4a5c943dc1b1  source/integrated/citus-shop/shop/runtime.py
 559d85a4eb320817bafc48818dc2bb1a875a1226a720af7ce1daecde28a67207  materials/requirements/README.md
 55fc7a6203d4793fb0b25764cd1cd41aface4db865fe1cd2f7d0e5198ca5b3c7  evidence/benchmark/attempts/measured/postgres-9600-1-aggregate-r4/0001/warmups/postgres-9600-1-aggregate-r4.json
+561bde0a7480159f5de7a5cd668cbf1a6a6f86b18e82932a5bab2afe5743fa64  README.md
 5665e1cbd2eb89ec19b9bebeaddbeed866f1fc590e80f14da0e081dfd100dee9  evidence/benchmark/attempts/measured/citus-96000-1-recent-r1/0001/runs/citus-96000-1-recent-r1.csv
 56a7ba2a720017aee81cc027be4d13eae4e9621def2ae989cb40c259ae8f2da8  evidence/benchmark/attempts/measured/citus-96000-1-aggregate-r4/0001/runs/citus-96000-1-aggregate-r4.csv
 571b78298d81d45ad9bcfe710807c74c5b6838c1ffa861fcdda46114b78e6c38  evidence/benchmark/NOTE.md
@@ -407,8 +405,7 @@
 68813ec79875f6b44f5c0516d6d577499c4e74466f0c3ee601f3d6d5b8c7b508  evidence/benchmark/attempts/measured/citus-9600-1-aggregate-r5/0001/quiet-window.jsonl
 69508bd742086741fa3a248a85fee56fe8f484a5d5ee1c67a2a43deb8e5e6991  evidence/integrated/integration/final-ledger-execution.log
 6956fabc1ad98cbefb583a670e52e08f7d2f3aded9259dac7bec47875ec0d2dc  docs/defense/first/Суть курсовой.md
-6983bd9a6666df60f6df6ba115b2f1b73812c7f90c62357dd7b342b560a65667  docs/report-draft/coursework-draft.pdf
-6983bd9a6666df60f6df6ba115b2f1b73812c7f90c62357dd7b342b560a65667  Отчёт.pdf
+69b958bb682ab5ff372567fbc9d415baeb49071d5b4b02fc9adb9affd3d2c712  docs/report-draft/README.md
 69d81887975f88e0c9d11598f358a1cccc805ac63450283a94ad201fdac16b1c  source/bootstrap/citus-shop/data/catalog.json
 69d81887975f88e0c9d11598f358a1cccc805ac63450283a94ad201fdac16b1c  source/citus-shop/data/catalog.json
 69d81887975f88e0c9d11598f358a1cccc805ac63450283a94ad201fdac16b1c  source/integrated/citus-shop/data/catalog.json
@@ -516,6 +513,7 @@
 826edd03c21a71eef1c51df7d14b683b203580c6a51697cdd06d5428f8a739cb  evidence/benchmark/attempts/measured/citus-96000-8-insert-r2/0001/quiet-window.jsonl
 8295e1f3f423cd9cea3515f75acdb711a23598af4faa531a664841bbd843c889  evidence/benchmark/attempts/measured/postgres-9600-1-aggregate-r4/0001/quiet-window.jsonl
 82a66c88121d0fe0ffa43f6cb5948543faad8d977f0d92b252acdba60996d782  evidence/observation-20261022/grafana-query-check.json
+82f6a9b0d772795406eebb351e274453aeb26f45bb65f43f6221053ce00ffc74  docs/chapters/chapter-02-latest.md
 8469300ed6466e2839e052b5611ba9a757139354634948755fe940eff06cc9e7  evidence/benchmark/attempts/measured/citus-96000-1-aggregate-r5/0001/runs/citus-96000-1-aggregate-r5.json
 847a8a33e4a219eebcc64fc35848808e1acc2716e501a5c20ccc0c3f8ec0d574  evidence/benchmark/attempts/measured/citus-9600-8-recent-r1/0001/warmups/citus-9600-8-recent-r1.json
 8495f37d6f50a54562aaaaf934404946bd457d39efc2324a4b2b33c33f8434ae  evidence/integrated/independent/screenshots/10-grafana-events-final.png
@@ -614,6 +612,8 @@
 9ab79a0a33e86dad6c43f0f905085c198fcc4a2f9d3ef5c5c17aa5026acc1168  evidence/benchmark/attempts/measured/citus-9600-8-recent-r5/0001/runs/citus-9600-8-recent-r5.csv
 9ab8d21eaaec47c88bf7afbf65bfd72d54020cc12c4f7686172d5b3e1e81e71d  source/integrated/citus-shop/README.md
 9bc34422d0a11c9e9fc01a3cd1b5a84b83ac417f92a161e01db436f4920e6cc1  source/integrated/citus-observability/static/app.js
+9bc9934a053b36453a57057d85f74d7881be726ab2b1ce2ce943d930ed6aa1c8  docs/report-draft/coursework-draft.docx
+9bc9934a053b36453a57057d85f74d7881be726ab2b1ce2ce943d930ed6aa1c8  Отчёт.docx
 9be0c16da5a41859a030abc490959044bff855c5ea519dc5990ba29c69204949  evidence/benchmark/attempts/measured/postgres-96000-1-aggregate-r1/0001/warmups/postgres-96000-1-aggregate-r1.json
 9bf60b04ccd4cfef8c6ea7e19a08abf5304d88708488cbdd4fc4eb43802a48f8  evidence/benchmark/attempts/measured/postgres-9600-8-recent-r5/0001/runs/postgres-9600-8-recent-r5.json
 9c528ae4e1ce5744ea06ec7c8ee6e258e9f271dd1b04dea2156915c976cdf1f1  evidence/benchmark/attempts/measured/citus-96000-1-insert-r2/0001/runs/citus-96000-1-insert-r2.json
@@ -718,7 +718,6 @@ b10dff22de03172b2990bac84ace482b52e7ca6305d2c725d4f7e6c26eaa6307  evidence/bench
 b1417d7f37218479126f0d19d7f11ff76afe74773b9881e595d4a741edabcfc8  source/integrated/citus-shop/shop/failure_verification.py
 b148f6e7e7697244c33d9f0e2f50520926a5860f75216f33d49864f3aab0b7b6  source/integrated/citus-shop/tests/receipt-state.test.cjs
 b1d73512f347823ab58a233035940a28325fca2cdfe1456b75feb307f9ccac97  evidence/benchmark/attempts/measured/postgres-9600-8-aggregate-r5/0001/warmups/postgres-9600-8-aggregate-r5.json
-b224ab25ccd7dc7fa3c173d3ecee2cbffa353814d312922bd1c82baba176b1fb  docs/chapters/chapter-01-latest.md
 b2753e4f5bcd4a95e0f44f835cba972d4df74e0eb5910c4658f1d54b98058437  evidence/integrated/integration/audit-execution-5.log
 b2e651cd9b6850a64eca87007cc64f3ecfa23694e6db53c3b0ceea4685ce6872  source/observation-20261022/citus-observability/tests/test_manager.py
 b33aba535db15ca92f77a9deb32e973db47b807a7528b5f075177af25258d413  evidence/benchmark/attempts/measured/citus-96000-8-aggregate-r5/0001/warmups/citus-96000-8-aggregate-r5.json
@@ -727,6 +726,7 @@ b38bafb5a6e52fd74d555b23070973b8b86d1f759b3439dabb9a8fe375a24e1c  docs/defense/f
 b3e3f73416010ebe4e8e5e1bc3262abf2a34cdf29183fc65d96118b1547014b5  evidence/benchmark/attempts/calibration/postgres-9600-1-insert-r1/0001/runs/postgres-9600-1-insert-r1.json
 b4b2a409cdd0c1e21aaecaa76831715a208f4a4556d3bcba6a98e0cd8c41da0b  evidence/benchmark/attempts/calibration/postgres-96000-1-aggregate-r1/0001/warmups/postgres-96000-1-aggregate-r1.json
 b4c44eb2554f2be505ca8bddb99f9a2849ed50ae041f8f7e9900fa2837f43b63  evidence/benchmark/attempts/measured/postgres-96000-1-insert-r1/0001/warmups/postgres-96000-1-insert-r1.json
+b55c21c455a29637cb2b4eee4e3dd500ee4cd05e135a662691463bf4c1578aa8  docs/provenance.json
 b57e8e281647d9e2e9aa68e1ddbc9f29807735acee30f859540f7ea60bde09a8  evidence/benchmark/attempts/measured/citus-96000-1-aggregate-r1/0001/quiet-window.jsonl
 b5a65394f3a4c8e9811260a70193b1df9c1803b827968cf55b9fb0cac7b073dc  evidence/benchmark/attempts/measured/citus-96000-8-aggregate-r1/0001/warmups/citus-96000-8-aggregate-r1.json
 b5d2fe62bae05675252b9695d4a7430a06b8490c47c62fdac003d7250ee18302  evidence/benchmark/attempts/measured/postgres-96000-1-insert-r1/0001/runs/postgres-96000-1-insert-r1.json
@@ -742,6 +742,8 @@ b94ef0a9af987077c4142a02c37d00fb57c7ad04a37fd864a88548e170eb135d  evidence/obser
 b981b4cbcd91a541974bf7b9734c0ea8f6b9a8063c129c3ac8575d954981324e  evidence/benchmark/attempts/measured/postgres-9600-1-recent-r1/0001/warmups/postgres-9600-1-recent-r1.json
 ba1a132fbba63b2d8d405901c518d1824423c9114b2582bb37cf7b2cdd680c30  evidence/integrated/integration/observer-tests.txt
 ba2efcaa220c8521e355fbf0d56cedaae8d8b71b430e893e0d594ca242ca68a2  source/integrated/citus-shop/docs/ui-checks.md
+ba8543fc343e03f91098b9c879c613daa47a78c260d71b46e2244c49e011b553  docs/report-draft/coursework-draft.pdf
+ba8543fc343e03f91098b9c879c613daa47a78c260d71b46e2244c49e011b553  Отчёт.pdf
 ba954fd71ab7f4675f4d227c35f5b0a20c47597e6e448a115a17f32fc6b7c979  evidence/benchmark/attempts/measured/postgres-96000-8-recent-r4/0001/quiet-window.jsonl
 baad32a6206153be18b5ca6a61c0f17e0668b34e4c1e9daf0ae4ec2d6f82c56a  evidence/benchmark/attempts/measured/citus-96000-8-aggregate-r2/0001/quiet-window.jsonl
 bad7ec4d748ffa9694fd3ac356ec8b4470408d0d7ac374e7047fc0f089a0267a  evidence/benchmark/attempts/measured/citus-9600-8-insert-r1/0001/runs/citus-9600-8-insert-r1.csv
@@ -813,6 +815,7 @@ ccf2c3b309a006a732109c2ebf5848be77fa444fbb25ac30adc4e26df9d64b21  evidence/bench
 cd27edd3c680e527d1edb27c0e05548223dea1eb77e944526df6df59942db2e3  evidence/benchmark/attempts/measured/postgres-9600-8-recent-r5/0002/quiet-window.jsonl
 cd6067669f5e56c57ca790c9744e1de50665d3e4e196d31a91e89331b9d2c204  materials/requirements/Обновление тем КР с ТЗ.docx
 cd68a7159fa93f5d769230e99168d7e3a3a1ca05cd0d1640fff237d43ce39fe6  evidence/observation-20261022/requests.jsonl
+cd6d93fc0b144b7c5963305bf39ab30d717cd451955003daa3a6ecd2266b85aa  docs/chapters/chapter-01-latest.md
 cdb47defb0ee46e6c08b1aa0915e733a4de948ae2d65f550adfac9da268d4a3c  source/observation-20261022/citus-observability/manage.py
 cdf88db4863d795cf7d8c356924e30fa7dc9309a74e3d6847d9396e9b76149e9  evidence/benchmark/attempts/measured/citus-96000-1-aggregate-r5/0001/warmups/citus-96000-1-aggregate-r5.json
 ce0973519e0d230b3c5ba592f389023d82f49459f2e137039552a088396bc887  evidence/benchmark/attempts/measured/citus-96000-1-insert-r1/0001/runs/citus-96000-1-insert-r1.csv
@@ -951,11 +954,8 @@ f0c56cb04ce512cc7a5ea273a047dade8f8a97e7558d98af37a6ccecf8adf445  evidence/obser
 f109b002c0eb1326f79e54e612af6e253f6f50b8614f06747dcaccd2f065dd59  source/integrated/citus-shop/static/queue.js
 f171171123953f37ee5e34ecd4011c54277fa7eb5b118fa630d11dec79a2520d  evidence/benchmark/attempts/measured/citus-96000-8-insert-r4/0001/runs/citus-96000-8-insert-r4.csv
 f1b84d08b8a0ba22debab12ffca525dff6dc939e1ae6dc82c617002c740a07df  evidence/benchmark/attempts/measured/postgres-96000-1-aggregate-r3/0001/warmups/postgres-96000-1-aggregate-r3.json
-f1c40c2bb2c889882c57c9b80d1dbcc65ce0d43d8dc7b32bd555aa59f5350a6d  docs/report-draft/coursework-draft.docx
-f1c40c2bb2c889882c57c9b80d1dbcc65ce0d43d8dc7b32bd555aa59f5350a6d  Отчёт.docx
 f1f6a5a9c23eb5439af89720947ef9e2402d28ec78a49e8186a2841f8de17a90  evidence/benchmark/attempts/measured/citus-96000-1-aggregate-r5/0001/quiet-window.jsonl
 f2d8a787627e3b0ace6ee9abac30dd0de57577c1ee1255a41f04212ffb242f21  evidence/integrated/integration/server.json
-f31fcc971710f8e46b3f6246ac03a9875b8854090fe6a03418fbe4ad996059b3  docs/chapters/chapter-02-latest.md
 f55f32606b8bf9ed4a862600d124d060c1a76db2bd08a48b9b98e74cfee1823e  source/observation-20261022/citus-shop/shop/api.py
 f5660caca62099299a18a4fde372c9a477a07be826899a79e2b68f8629e2c561  evidence/benchmark/attempts/calibration/citus-96000-1-recent-r1/0001/warmups/citus-96000-1-recent-r1.json
 f5b943521ff72723ce977ec5a0c5927ba40adf6a3493b0f9ec569d7179e5680f  evidence/benchmark/attempts/measured/postgres-96000-8-recent-r1/0001/warmups/postgres-96000-8-recent-r1.json

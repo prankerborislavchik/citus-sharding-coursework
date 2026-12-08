@@ -53,10 +53,10 @@
     {
       "path": "docs/chapters/chapter-01-latest.md",
       "source": "full-report-20261207/report.md",
-      "source_sha256": "4046cb90794bb41c36da1756bbdea1c7ce6c26a109dddc0fb8421c071bc24a9e",
-      "sha256": "b224ab25ccd7dc7fa3c173d3ecee2cbffa353814d312922bd1c82baba176b1fb",
+      "source_sha256": "13a62d1443c055cf0b13004df3fa5662af4d28478bfdc38510025c387a812364",
+      "sha256": "cd6d93fc0b144b7c5963305bf39ab30d717cd451955003daa3a6ecd2266b85aa",
       "transforms": [
-        "extract selected section from 7 December report draft"
+        "extract selected section from 8 December report"
       ]
     },
     {
@@ -83,10 +83,10 @@
     {
       "path": "docs/chapters/chapter-02-latest.md",
       "source": "full-report-20261207/report.md",
-      "source_sha256": "4046cb90794bb41c36da1756bbdea1c7ce6c26a109dddc0fb8421c071bc24a9e",
-      "sha256": "f31fcc971710f8e46b3f6246ac03a9875b8854090fe6a03418fbe4ad996059b3",
+      "source_sha256": "13a62d1443c055cf0b13004df3fa5662af4d28478bfdc38510025c387a812364",
+      "sha256": "82f6a9b0d772795406eebb351e274453aeb26f45bb65f43f6221053ce00ffc74",
       "transforms": [
-        "extract selected section from 7 December report draft"
+        "extract selected section from 8 December report"
       ]
     },
     {
@@ -120,10 +120,10 @@
     {
       "path": "docs/chapters/references-latest.md",
       "source": "full-report-20261207/report.md",
-      "source_sha256": "4046cb90794bb41c36da1756bbdea1c7ce6c26a109dddc0fb8421c071bc24a9e",
+      "source_sha256": "13a62d1443c055cf0b13004df3fa5662af4d28478bfdc38510025c387a812364",
       "sha256": "0fa6c0a3088f43fc33ee99d5f3b9068c9e10ffbe93f239ae459c2915d4f1a4cd",
       "transforms": [
-        "extract selected section from 7 December report draft"
+        "extract selected section from 8 December report"
       ]
     },
     {
@@ -254,22 +254,22 @@
     {
       "path": "docs/report-draft/coursework-draft.docx",
       "source": "full-report-20261207/Отчёт.docx",
-      "source_sha256": "f1c40c2bb2c889882c57c9b80d1dbcc65ce0d43d8dc7b32bd555aa59f5350a6d",
-      "sha256": "f1c40c2bb2c889882c57c9b80d1dbcc65ce0d43d8dc7b32bd555aa59f5350a6d",
+      "source_sha256": "9bc9934a053b36453a57057d85f74d7881be726ab2b1ce2ce943d930ed6aa1c8",
+      "sha256": "9bc9934a053b36453a57057d85f74d7881be726ab2b1ce2ce943d930ed6aa1c8",
       "transforms": []
     },
     {
       "path": "docs/report-draft/coursework-draft.pdf",
       "source": "full-report-20261207/Отчёт.pdf",
-      "source_sha256": "6983bd9a6666df60f6df6ba115b2f1b73812c7f90c62357dd7b342b560a65667",
-      "sha256": "6983bd9a6666df60f6df6ba115b2f1b73812c7f90c62357dd7b342b560a65667",
+      "source_sha256": "ba8543fc343e03f91098b9c879c613daa47a78c260d71b46e2244c49e011b553",
+      "sha256": "ba8543fc343e03f91098b9c879c613daa47a78c260d71b46e2244c49e011b553",
       "transforms": []
     },
     {
       "path": "docs/report-draft/report.md",
       "source": "full-report-20261207/report.md",
-      "source_sha256": "4046cb90794bb41c36da1756bbdea1c7ce6c26a109dddc0fb8421c071bc24a9e",
-      "sha256": "4046cb90794bb41c36da1756bbdea1c7ce6c26a109dddc0fb8421c071bc24a9e",
+      "source_sha256": "13a62d1443c055cf0b13004df3fa5662af4d28478bfdc38510025c387a812364",
+      "sha256": "13a62d1443c055cf0b13004df3fa5662af4d28478bfdc38510025c387a812364",
       "transforms": []
     },
     {
@@ -6994,15 +6994,15 @@
     {
       "path": "Отчёт.docx",
       "source": "full-report-20261207/Отчёт.docx",
-      "source_sha256": "f1c40c2bb2c889882c57c9b80d1dbcc65ce0d43d8dc7b32bd555aa59f5350a6d",
-      "sha256": "f1c40c2bb2c889882c57c9b80d1dbcc65ce0d43d8dc7b32bd555aa59f5350a6d",
+      "source_sha256": "9bc9934a053b36453a57057d85f74d7881be726ab2b1ce2ce943d930ed6aa1c8",
+      "sha256": "9bc9934a053b36453a57057d85f74d7881be726ab2b1ce2ce943d930ed6aa1c8",
       "transforms": []
     },
     {
       "path": "Отчёт.pdf",
       "source": "full-report-20261207/Отчёт.pdf",
-      "source_sha256": "6983bd9a6666df60f6df6ba115b2f1b73812c7f90c62357dd7b342b560a65667",
-      "sha256": "6983bd9a6666df60f6df6ba115b2f1b73812c7f90c62357dd7b342b560a65667",
+      "source_sha256": "ba8543fc343e03f91098b9c879c613daa47a78c260d71b46e2244c49e011b553",
+      "sha256": "ba8543fc343e03f91098b9c879c613daa47a78c260d71b46e2244c49e011b553",
       "transforms": []
     },
     {
